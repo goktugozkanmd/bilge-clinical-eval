@@ -1,16 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this benchmark, dataset, or evaluation code, please cite it as below."
-title: "Independent Clinical and Pharmacovigilance Evaluation of Turkey's BİLGE LLM Family (TR-ClinRAG-Bench & TR-MedTok-Audit)"
+message: "If you use this benchmark, technical report, dataset, or evaluation code, please cite it as below."
+title: "Turkish Medical Tokenization and Clinical Passage Retrieval in the Bilge Model Family (TR-ClinRAG-Bench & TR-MedTok-Audit)"
 type: software
 authors:
   - family-names: "Ozkan"
     given-names: "Goktug"
+    orcid: "https://orcid.org/0000-0002-5022-9124"
     affiliation: "Internal Medicine Specialist, MD"
 date-released: "2026-12-11"
 version: "1.0.0"
+doi: "10.17605/OSF.IO/A5UBF"
 license: MIT
 repository-code: "https://github.com/goktugozkanmd/bilge-clinical-eval"
-url: "https://huggingface.co/spaces/goktugozkanmd/bilge-klinik-degerlendirme"
+url: "https://osf.io/a5ubf/"
 keywords:
   - turkish-llm
   - clinical-ai

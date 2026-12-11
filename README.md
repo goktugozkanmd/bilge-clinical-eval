@@ -1,9 +1,11 @@
 # BİLGE Sağlıkta Ne Kadar Hazır? · Independent Clinical Evaluation of Turkey's BİLGE LLM Family
 
+[![DOI](https://img.shields.io/badge/DOI-10.17605%2FOSF.IO%2FA5UBF-164e87.svg)](https://doi.org/10.17605/OSF.IO/A5UBF) [![Technical Report PDF](https://img.shields.io/badge/Technical%20Report-4--Page%20PDF-0f2942.svg)](report/Ozkan_2026_BILGE_Clinical_Evaluation_Technical_Report.pdf) [![License: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE) [![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](NOTICE)
+
 > **Bilge ile geliştirilmiştir — https://bilge.gov.tr/license**  
 > **Built with Bilge — https://bilge.gov.tr/license**
 
-**Yazar / Author:** Uzm. Dr. Göktuğ Özkan (Internal Medicine Specialist, MD) · [LinkedIn](https://linkedin.com/in/goktugozkanmd) · [Applied Clinical Informatics (PMID: 42874665)](https://pubmed.ncbi.nlm.nih.gov/42874665/) · [GitHub](https://github.com/goktugozkanmd/bilge-clinical-eval)
+**Yazar / Author:** Uzm. Dr. Göktuğ Özkan (Internal Medicine Specialist, MD) · [ORCID](https://orcid.org/0000-0002-5022-9124) · [LinkedIn](https://linkedin.com/in/goktugozkanmd) · [Applied Clinical Informatics (PMID: 42874665)](https://pubmed.ncbi.nlm.nih.gov/42874665/) · [OSF DOI: 10.17605/OSF.IO/A5UBF](https://doi.org/10.17605/OSF.IO/A5UBF) · [4-Page Technical Report (PDF)](report/Ozkan_2026_BILGE_Clinical_Evaluation_Technical_Report.pdf) · [Official Model Discussion #1](https://huggingface.co/BILGEM-AI/Bilge-embedding-1B/discussions/1)
 
 > **Bağımsızlık & Sorumluluk Bildirimi / Disclaimer:** Bu çalışma bağımsız akademik değerlendirmedir; TÜBİTAK veya TÜBİTAK BİLGEM tarafından onaylanmamış, desteklenmemiş veya belgelendirilmemiştir. Tıbbi tavsiye veya klinik karar aracı değildir. Sıfır gerçek hasta verisi içerir; `TurKMedBench` ham vakaları kullanılmamıştır.
 
