@@ -1,0 +1,8 @@
+Built with Bilge — https://bilge.gov.tr/license
+Bilge ile geliştirilmiştir — https://bilge.gov.tr/license
+
+Independent Research Evaluation Notice:
+This repository contains independent benchmarking code, synthetic non-patient Turkish clinical evaluation datasets (CC BY 4.0), and empirical evaluation results produced by Goktug Ozkan, MD. This project is NOT affiliated with, endorsed by, sponsored by, certified by, or verified by TÜBİTAK or TÜBİTAK BİLGEM.
+
+Medical Research Disclaimer:
+All datasets and demos in this repository are strictly for scientific benchmarking and research evaluation. They do NOT constitute medical advice, clinical diagnosis, or treatment recommendations.

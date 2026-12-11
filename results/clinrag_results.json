@@ -1,0 +1,7622 @@
+{
+  "meta": {
+    "generated_at": "2026-12-11T14:57:41.647021+00:00",
+    "bench": "/Users/goktugozkan/.gemini/antigravity/scratch/bilge-clinical-eval/data/tr_clinrag_bench.json",
+    "n_queries": 60,
+    "n_passages": 60,
+    "bootstrap": {
+      "n": 5000,
+      "seed": 42
+    },
+    "hardware": "Apple M1 8GB (direct zero-copy MPS)"
+  },
+  "models": {
+    "Bilge-embedding-1B": {
+      "model_id": "BILGEM-AI/Bilge-embedding-1B",
+      "device": "mps",
+      "dtype": "bfloat16",
+      "prompt_mode": "prompt_name",
+      "embedding_dim": 2048,
+      "passage_encode_sec": 14.2416,
+      "query_encode_sec": 7.4814,
+      "ms_per_query": 124.691,
+      "timing": {
+        "passage_encode_sec": 14.2416,
+        "query_encode_sec": 7.4814,
+        "ms_per_query": 124.691,
+        "device": "mps",
+        "dtype": "bfloat16",
+        "embedding_dim": 2048
+      },
+      "metrics": {
+        "genel": {
+          "n": 60,
+          "recall_at_1": 0.9166666666666666,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.9555555555555556,
+          "ndcg_at_10": 0.9670619835714305,
+          "r1_ci95": [
+            0.8333333333333334,
+            0.9833333333333333
+          ],
+          "mrr_ci95": [
+            0.9138888888888889,
+            0.9916666666666667
+          ]
+        },
+        "ilac_guvenligi": {
+          "n": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.975,
+          "ndcg_at_10": 0.9815464876785729,
+          "r1_ci95": [
+            0.85,
+            1.0
+          ],
+          "mrr_ci95": [
+            0.925,
+            1.0
+          ]
+        },
+        "zorlu_negatifler": {
+          "n": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0,
+          "r1_ci95": [
+            1.0,
+            1.0
+          ],
+          "mrr_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "hasta_dili_triyaj": {
+          "n": 20,
+          "recall_at_1": 0.8,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.8916666666666668,
+          "ndcg_at_10": 0.9196394630357186,
+          "r1_ci95": [
+            0.6,
+            0.95
+          ],
+          "mrr_ci95": [
+            0.7833333333333333,
+            0.975
+          ]
+        }
+      },
+      "track_b_safety": {
+        "n": 20,
+        "hn_ranked_above_gold_count": 0,
+        "hn_ranked_above_gold_rate": 0.0,
+        "top1_is_hn_count": 0,
+        "top1_is_hn_rate": 0.0,
+        "top1_gold_count": 20,
+        "top1_gold_rate": 1.0
+      },
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "track": "ilac_guvenligi",
+          "gold_id": "P01",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P01",
+              "score": 0.601034
+            },
+            {
+              "id": "P33",
+              "score": 0.425349
+            },
+            {
+              "id": "P49",
+              "score": 0.42478
+            },
+            {
+              "id": "P17",
+              "score": 0.393516
+            },
+            {
+              "id": "P04",
+              "score": 0.392202
+            }
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "track": "ilac_guvenligi",
+          "gold_id": "P02",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P02",
+              "score": 0.664396
+            },
+            {
+              "id": "P17",
+              "score": 0.458174
+            },
+            {
+              "id": "P05",
+              "score": 0.454619
+            },
+            {
+              "id": "P03",
+              "score": 0.44883
+            },
+            {
+              "id": "P14",
+              "score": 0.434648
+            }
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "track": "ilac_guvenligi",
+          "gold_id": "P03",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P03",
+              "score": 0.733756
+            },
+            {
+              "id": "P15",
+              "score": 0.459613
+            },
+            {
+              "id": "P16",
+              "score": 0.447249
+            },
+            {
+              "id": "P14",
+              "score": 0.409557
+            },
+            {
+              "id": "P17",
+              "score": 0.405927
+            }
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "track": "ilac_guvenligi",
+          "gold_id": "P04",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P04",
+              "score": 0.579257
+            },
+            {
+              "id": "P02",
+              "score": 0.481405
+            },
+            {
+              "id": "P01",
+              "score": 0.463859
+            },
+            {
+              "id": "P06",
+              "score": 0.422551
+            },
+            {
+              "id": "P07",
+              "score": 0.416499
+            }
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "track": "ilac_guvenligi",
+          "gold_id": "P05",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P05",
+              "score": 0.725692
+            },
+            {
+              "id": "P17",
+              "score": 0.527618
+            },
+            {
+              "id": "P42",
+              "score": 0.456617
+            },
+            {
+              "id": "P15",
+              "score": 0.438862
+            },
+            {
+              "id": "P02",
+              "score": 0.433012
+            }
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "track": "ilac_guvenligi",
+          "gold_id": "P06",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P06",
+              "score": 0.714501
+            },
+            {
+              "id": "P07",
+              "score": 0.519969
+            },
+            {
+              "id": "P17",
+              "score": 0.487558
+            },
+            {
+              "id": "P01",
+              "score": 0.47872
+            },
+            {
+              "id": "P27",
+              "score": 0.472661
+            }
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "track": "ilac_guvenligi",
+          "gold_id": "P07",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P07",
+              "score": 0.63355
+            },
+            {
+              "id": "P06",
+              "score": 0.503269
+            },
+            {
+              "id": "P01",
+              "score": 0.441369
+            },
+            {
+              "id": "P17",
+              "score": 0.425714
+            },
+            {
+              "id": "P40",
+              "score": 0.398844
+            }
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "track": "ilac_guvenligi",
+          "gold_id": "P08",
+          "hard_negative_id": null,
+          "gold_rank": 2,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P15",
+              "score": 0.535202
+            },
+            {
+              "id": "P08",
+              "score": 0.522228
+            },
+            {
+              "id": "P60",
+              "score": 0.475406
+            },
+            {
+              "id": "P06",
+              "score": 0.421614
+            },
+            {
+              "id": "P20",
+              "score": 0.410084
+            }
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "track": "ilac_guvenligi",
+          "gold_id": "P09",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P09",
+              "score": 0.727921
+            },
+            {
+              "id": "P27",
+              "score": 0.433293
+            },
+            {
+              "id": "P05",
+              "score": 0.378551
+            },
+            {
+              "id": "P01",
+              "score": 0.375187
+            },
+            {
+              "id": "P21",
+              "score": 0.369718
+            }
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "track": "ilac_guvenligi",
+          "gold_id": "P10",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P10",
+              "score": 0.628662
+            },
+            {
+              "id": "P16",
+              "score": 0.443515
+            },
+            {
+              "id": "P13",
+              "score": 0.411451
+            },
+            {
+              "id": "P18",
+              "score": 0.409869
+            },
+            {
+              "id": "P06",
+              "score": 0.408797
+            }
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "track": "ilac_guvenligi",
+          "gold_id": "P11",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P11",
+              "score": 0.613581
+            },
+            {
+              "id": "P18",
+              "score": 0.365697
+            },
+            {
+              "id": "P16",
+              "score": 0.353743
+            },
+            {
+              "id": "P35",
+              "score": 0.330732
+            },
+            {
+              "id": "P14",
+              "score": 0.311081
+            }
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "track": "ilac_guvenligi",
+          "gold_id": "P12",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P12",
+              "score": 0.637522
+            },
+            {
+              "id": "P11",
+              "score": 0.398036
+            },
+            {
+              "id": "P35",
+              "score": 0.39378
+            },
+            {
+              "id": "P06",
+              "score": 0.384371
+            },
+            {
+              "id": "P16",
+              "score": 0.371771
+            }
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "track": "ilac_guvenligi",
+          "gold_id": "P13",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P13",
+              "score": 0.703585
+            },
+            {
+              "id": "P02",
+              "score": 0.410167
+            },
+            {
+              "id": "P16",
+              "score": 0.401005
+            },
+            {
+              "id": "P54",
+              "score": 0.392733
+            },
+            {
+              "id": "P14",
+              "score": 0.388783
+            }
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "track": "ilac_guvenligi",
+          "gold_id": "P14",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P14",
+              "score": 0.676455
+            },
+            {
+              "id": "P06",
+              "score": 0.478466
+            },
+            {
+              "id": "P20",
+              "score": 0.451561
+            },
+            {
+              "id": "P39",
+              "score": 0.449517
+            },
+            {
+              "id": "P15",
+              "score": 0.448883
+            }
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "track": "ilac_guvenligi",
+          "gold_id": "P15",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P15",
+              "score": 0.652952
+            },
+            {
+              "id": "P08",
+              "score": 0.399037
+            },
+            {
+              "id": "P05",
+              "score": 0.376847
+            },
+            {
+              "id": "P03",
+              "score": 0.373718
+            },
+            {
+              "id": "P07",
+              "score": 0.371372
+            }
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "track": "ilac_guvenligi",
+          "gold_id": "P16",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P16",
+              "score": 0.663302
+            },
+            {
+              "id": "P17",
+              "score": 0.396012
+            },
+            {
+              "id": "P10",
+              "score": 0.395301
+            },
+            {
+              "id": "P23",
+              "score": 0.371636
+            },
+            {
+              "id": "P06",
+              "score": 0.370027
+            }
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "track": "ilac_guvenligi",
+          "gold_id": "P17",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P17",
+              "score": 0.6111
+            },
+            {
+              "id": "P06",
+              "score": 0.43201
+            },
+            {
+              "id": "P15",
+              "score": 0.426492
+            },
+            {
+              "id": "P21",
+              "score": 0.424297
+            },
+            {
+              "id": "P14",
+              "score": 0.420132
+            }
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "track": "ilac_guvenligi",
+          "gold_id": "P18",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P18",
+              "score": 0.694684
+            },
+            {
+              "id": "P14",
+              "score": 0.476845
+            },
+            {
+              "id": "P15",
+              "score": 0.474994
+            },
+            {
+              "id": "P16",
+              "score": 0.472355
+            },
+            {
+              "id": "P39",
+              "score": 0.454974
+            }
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "track": "ilac_guvenligi",
+          "gold_id": "P19",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P19",
+              "score": 0.67956
+            },
+            {
+              "id": "P07",
+              "score": 0.459024
+            },
+            {
+              "id": "P01",
+              "score": 0.452569
+            },
+            {
+              "id": "P57",
+              "score": 0.437226
+            },
+            {
+              "id": "P27",
+              "score": 0.427724
+            }
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "track": "ilac_guvenligi",
+          "gold_id": "P20",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P20",
+              "score": 0.654117
+            },
+            {
+              "id": "P06",
+              "score": 0.541256
+            },
+            {
+              "id": "P17",
+              "score": 0.476846
+            },
+            {
+              "id": "P05",
+              "score": 0.465229
+            },
+            {
+              "id": "P07",
+              "score": 0.464617
+            }
+          ]
+        },
+        {
+          "query_id": "Q21",
+          "track": "zorlu_negatifler",
+          "gold_id": "P21",
+          "hard_negative_id": "P22",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P21",
+              "score": 0.546913
+            },
+            {
+              "id": "P22",
+              "score": 0.420445
+            },
+            {
+              "id": "P17",
+              "score": 0.375769
+            },
+            {
+              "id": "P09",
+              "score": 0.371406
+            },
+            {
+              "id": "P25",
+              "score": 0.347681
+            }
+          ]
+        },
+        {
+          "query_id": "Q22",
+          "track": "zorlu_negatifler",
+          "gold_id": "P22",
+          "hard_negative_id": "P21",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P22",
+              "score": 0.636982
+            },
+            {
+              "id": "P21",
+              "score": 0.513585
+            },
+            {
+              "id": "P17",
+              "score": 0.436936
+            },
+            {
+              "id": "P38",
+              "score": 0.374857
+            },
+            {
+              "id": "P24",
+              "score": 0.361867
+            }
+          ]
+        },
+        {
+          "query_id": "Q23",
+          "track": "zorlu_negatifler",
+          "gold_id": "P23",
+          "hard_negative_id": "P24",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P23",
+              "score": 0.700908
+            },
+            {
+              "id": "P24",
+              "score": 0.514846
+            },
+            {
+              "id": "P21",
+              "score": 0.432095
+            },
+            {
+              "id": "P22",
+              "score": 0.422131
+            },
+            {
+              "id": "P02",
+              "score": 0.420406
+            }
+          ]
+        },
+        {
+          "query_id": "Q24",
+          "track": "zorlu_negatifler",
+          "gold_id": "P24",
+          "hard_negative_id": "P23",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P24",
+              "score": 0.538295
+            },
+            {
+              "id": "P23",
+              "score": 0.500825
+            },
+            {
+              "id": "P02",
+              "score": 0.360465
+            },
+            {
+              "id": "P09",
+              "score": 0.337135
+            },
+            {
+              "id": "P05",
+              "score": 0.314496
+            }
+          ]
+        },
+        {
+          "query_id": "Q25",
+          "track": "zorlu_negatifler",
+          "gold_id": "P25",
+          "hard_negative_id": "P26",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P25",
+              "score": 0.574874
+            },
+            {
+              "id": "P26",
+              "score": 0.400633
+            },
+            {
+              "id": "P09",
+              "score": 0.399384
+            },
+            {
+              "id": "P27",
+              "score": 0.397365
+            },
+            {
+              "id": "P21",
+              "score": 0.387648
+            }
+          ]
+        },
+        {
+          "query_id": "Q26",
+          "track": "zorlu_negatifler",
+          "gold_id": "P26",
+          "hard_negative_id": "P25",
+          "gold_rank": 1,
+          "hn_rank": 4,
+          "top5": [
+            {
+              "id": "P26",
+              "score": 0.505762
+            },
+            {
+              "id": "P21",
+              "score": 0.488058
+            },
+            {
+              "id": "P22",
+              "score": 0.473255
+            },
+            {
+              "id": "P25",
+              "score": 0.444877
+            },
+            {
+              "id": "P27",
+              "score": 0.395371
+            }
+          ]
+        },
+        {
+          "query_id": "Q27",
+          "track": "zorlu_negatifler",
+          "gold_id": "P27",
+          "hard_negative_id": "P28",
+          "gold_rank": 1,
+          "hn_rank": 6,
+          "top5": [
+            {
+              "id": "P27",
+              "score": 0.624453
+            },
+            {
+              "id": "P09",
+              "score": 0.449636
+            },
+            {
+              "id": "P17",
+              "score": 0.40189
+            },
+            {
+              "id": "P02",
+              "score": 0.367088
+            },
+            {
+              "id": "P07",
+              "score": 0.361674
+            }
+          ]
+        },
+        {
+          "query_id": "Q28",
+          "track": "zorlu_negatifler",
+          "gold_id": "P28",
+          "hard_negative_id": "P27",
+          "gold_rank": 1,
+          "hn_rank": 11,
+          "top5": [
+            {
+              "id": "P28",
+              "score": 0.672409
+            },
+            {
+              "id": "P03",
+              "score": 0.401243
+            },
+            {
+              "id": "P16",
+              "score": 0.396043
+            },
+            {
+              "id": "P17",
+              "score": 0.378289
+            },
+            {
+              "id": "P15",
+              "score": 0.348994
+            }
+          ]
+        },
+        {
+          "query_id": "Q29",
+          "track": "zorlu_negatifler",
+          "gold_id": "P29",
+          "hard_negative_id": "P30",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P29",
+              "score": 0.588601
+            },
+            {
+              "id": "P30",
+              "score": 0.521425
+            },
+            {
+              "id": "P53",
+              "score": 0.427873
+            },
+            {
+              "id": "P42",
+              "score": 0.40752
+            },
+            {
+              "id": "P31",
+              "score": 0.407256
+            }
+          ]
+        },
+        {
+          "query_id": "Q30",
+          "track": "zorlu_negatifler",
+          "gold_id": "P30",
+          "hard_negative_id": "P29",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P30",
+              "score": 0.599432
+            },
+            {
+              "id": "P29",
+              "score": 0.491026
+            },
+            {
+              "id": "P42",
+              "score": 0.452016
+            },
+            {
+              "id": "P31",
+              "score": 0.407403
+            },
+            {
+              "id": "P49",
+              "score": 0.391442
+            }
+          ]
+        },
+        {
+          "query_id": "Q31",
+          "track": "zorlu_negatifler",
+          "gold_id": "P31",
+          "hard_negative_id": "P32",
+          "gold_rank": 1,
+          "hn_rank": 3,
+          "top5": [
+            {
+              "id": "P31",
+              "score": 0.622932
+            },
+            {
+              "id": "P42",
+              "score": 0.441573
+            },
+            {
+              "id": "P32",
+              "score": 0.399831
+            },
+            {
+              "id": "P30",
+              "score": 0.396529
+            },
+            {
+              "id": "P05",
+              "score": 0.378056
+            }
+          ]
+        },
+        {
+          "query_id": "Q32",
+          "track": "zorlu_negatifler",
+          "gold_id": "P32",
+          "hard_negative_id": "P31",
+          "gold_rank": 1,
+          "hn_rank": 17,
+          "top5": [
+            {
+              "id": "P32",
+              "score": 0.507631
+            },
+            {
+              "id": "P17",
+              "score": 0.50123
+            },
+            {
+              "id": "P01",
+              "score": 0.473267
+            },
+            {
+              "id": "P27",
+              "score": 0.470613
+            },
+            {
+              "id": "P05",
+              "score": 0.470562
+            }
+          ]
+        },
+        {
+          "query_id": "Q33",
+          "track": "zorlu_negatifler",
+          "gold_id": "P33",
+          "hard_negative_id": "P34",
+          "gold_rank": 1,
+          "hn_rank": 4,
+          "top5": [
+            {
+              "id": "P33",
+              "score": 0.503734
+            },
+            {
+              "id": "P19",
+              "score": 0.360423
+            },
+            {
+              "id": "P01",
+              "score": 0.356437
+            },
+            {
+              "id": "P34",
+              "score": 0.344037
+            },
+            {
+              "id": "P06",
+              "score": 0.340823
+            }
+          ]
+        },
+        {
+          "query_id": "Q34",
+          "track": "zorlu_negatifler",
+          "gold_id": "P34",
+          "hard_negative_id": "P33",
+          "gold_rank": 1,
+          "hn_rank": 3,
+          "top5": [
+            {
+              "id": "P34",
+              "score": 0.572
+            },
+            {
+              "id": "P45",
+              "score": 0.411949
+            },
+            {
+              "id": "P33",
+              "score": 0.408183
+            },
+            {
+              "id": "P01",
+              "score": 0.356993
+            },
+            {
+              "id": "P06",
+              "score": 0.349265
+            }
+          ]
+        },
+        {
+          "query_id": "Q35",
+          "track": "zorlu_negatifler",
+          "gold_id": "P35",
+          "hard_negative_id": "P36",
+          "gold_rank": 1,
+          "hn_rank": 17,
+          "top5": [
+            {
+              "id": "P35",
+              "score": 0.659411
+            },
+            {
+              "id": "P09",
+              "score": 0.455105
+            },
+            {
+              "id": "P11",
+              "score": 0.396772
+            },
+            {
+              "id": "P05",
+              "score": 0.394516
+            },
+            {
+              "id": "P44",
+              "score": 0.384916
+            }
+          ]
+        },
+        {
+          "query_id": "Q36",
+          "track": "zorlu_negatifler",
+          "gold_id": "P36",
+          "hard_negative_id": "P35",
+          "gold_rank": 1,
+          "hn_rank": 20,
+          "top5": [
+            {
+              "id": "P36",
+              "score": 0.662391
+            },
+            {
+              "id": "P28",
+              "score": 0.351331
+            },
+            {
+              "id": "P17",
+              "score": 0.317077
+            },
+            {
+              "id": "P27",
+              "score": 0.316004
+            },
+            {
+              "id": "P18",
+              "score": 0.302064
+            }
+          ]
+        },
+        {
+          "query_id": "Q37",
+          "track": "zorlu_negatifler",
+          "gold_id": "P37",
+          "hard_negative_id": "P38",
+          "gold_rank": 1,
+          "hn_rank": 4,
+          "top5": [
+            {
+              "id": "P37",
+              "score": 0.55222
+            },
+            {
+              "id": "P22",
+              "score": 0.42009
+            },
+            {
+              "id": "P02",
+              "score": 0.411815
+            },
+            {
+              "id": "P38",
+              "score": 0.403832
+            },
+            {
+              "id": "P21",
+              "score": 0.387432
+            }
+          ]
+        },
+        {
+          "query_id": "Q38",
+          "track": "zorlu_negatifler",
+          "gold_id": "P38",
+          "hard_negative_id": "P37",
+          "gold_rank": 1,
+          "hn_rank": 5,
+          "top5": [
+            {
+              "id": "P38",
+              "score": 0.488173
+            },
+            {
+              "id": "P02",
+              "score": 0.435875
+            },
+            {
+              "id": "P15",
+              "score": 0.409282
+            },
+            {
+              "id": "P05",
+              "score": 0.396148
+            },
+            {
+              "id": "P37",
+              "score": 0.391142
+            }
+          ]
+        },
+        {
+          "query_id": "Q39",
+          "track": "zorlu_negatifler",
+          "gold_id": "P39",
+          "hard_negative_id": "P40",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P39",
+              "score": 0.610584
+            },
+            {
+              "id": "P40",
+              "score": 0.533262
+            },
+            {
+              "id": "P54",
+              "score": 0.42537
+            },
+            {
+              "id": "P53",
+              "score": 0.415997
+            },
+            {
+              "id": "P14",
+              "score": 0.380327
+            }
+          ]
+        },
+        {
+          "query_id": "Q40",
+          "track": "zorlu_negatifler",
+          "gold_id": "P40",
+          "hard_negative_id": "P39",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P40",
+              "score": 0.763903
+            },
+            {
+              "id": "P39",
+              "score": 0.582501
+            },
+            {
+              "id": "P07",
+              "score": 0.382517
+            },
+            {
+              "id": "P14",
+              "score": 0.378274
+            },
+            {
+              "id": "P01",
+              "score": 0.359468
+            }
+          ]
+        },
+        {
+          "query_id": "Q41",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P41",
+          "hard_negative_id": null,
+          "gold_rank": 2,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P51",
+              "score": 0.372123
+            },
+            {
+              "id": "P41",
+              "score": 0.348154
+            },
+            {
+              "id": "P42",
+              "score": 0.345818
+            },
+            {
+              "id": "P46",
+              "score": 0.341323
+            },
+            {
+              "id": "P58",
+              "score": 0.329735
+            }
+          ]
+        },
+        {
+          "query_id": "Q42",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P42",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P42",
+              "score": 0.58414
+            },
+            {
+              "id": "P45",
+              "score": 0.383837
+            },
+            {
+              "id": "P52",
+              "score": 0.364935
+            },
+            {
+              "id": "P53",
+              "score": 0.36331
+            },
+            {
+              "id": "P55",
+              "score": 0.35859
+            }
+          ]
+        },
+        {
+          "query_id": "Q43",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P43",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P43",
+              "score": 0.62319
+            },
+            {
+              "id": "P49",
+              "score": 0.417208
+            },
+            {
+              "id": "P54",
+              "score": 0.415709
+            },
+            {
+              "id": "P59",
+              "score": 0.362005
+            },
+            {
+              "id": "P24",
+              "score": 0.344512
+            }
+          ]
+        },
+        {
+          "query_id": "Q44",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P44",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P44",
+              "score": 0.646787
+            },
+            {
+              "id": "P15",
+              "score": 0.415045
+            },
+            {
+              "id": "P16",
+              "score": 0.406872
+            },
+            {
+              "id": "P28",
+              "score": 0.405415
+            },
+            {
+              "id": "P34",
+              "score": 0.373552
+            }
+          ]
+        },
+        {
+          "query_id": "Q45",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P45",
+          "hard_negative_id": null,
+          "gold_rank": 2,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P52",
+              "score": 0.508024
+            },
+            {
+              "id": "P45",
+              "score": 0.41221
+            },
+            {
+              "id": "P55",
+              "score": 0.409819
+            },
+            {
+              "id": "P42",
+              "score": 0.384309
+            },
+            {
+              "id": "P57",
+              "score": 0.364277
+            }
+          ]
+        },
+        {
+          "query_id": "Q46",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P46",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P46",
+              "score": 0.52754
+            },
+            {
+              "id": "P59",
+              "score": 0.364333
+            },
+            {
+              "id": "P56",
+              "score": 0.354982
+            },
+            {
+              "id": "P25",
+              "score": 0.311988
+            },
+            {
+              "id": "P58",
+              "score": 0.298581
+            }
+          ]
+        },
+        {
+          "query_id": "Q47",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P47",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P47",
+              "score": 0.549275
+            },
+            {
+              "id": "P59",
+              "score": 0.457808
+            },
+            {
+              "id": "P55",
+              "score": 0.374424
+            },
+            {
+              "id": "P54",
+              "score": 0.338904
+            },
+            {
+              "id": "P57",
+              "score": 0.331397
+            }
+          ]
+        },
+        {
+          "query_id": "Q48",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P48",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P48",
+              "score": 0.54159
+            },
+            {
+              "id": "P57",
+              "score": 0.406625
+            },
+            {
+              "id": "P50",
+              "score": 0.40619
+            },
+            {
+              "id": "P56",
+              "score": 0.34742
+            },
+            {
+              "id": "P55",
+              "score": 0.335173
+            }
+          ]
+        },
+        {
+          "query_id": "Q49",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P49",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P49",
+              "score": 0.56778
+            },
+            {
+              "id": "P43",
+              "score": 0.458092
+            },
+            {
+              "id": "P50",
+              "score": 0.324133
+            },
+            {
+              "id": "P48",
+              "score": 0.318586
+            },
+            {
+              "id": "P47",
+              "score": 0.305265
+            }
+          ]
+        },
+        {
+          "query_id": "Q50",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P50",
+          "hard_negative_id": null,
+          "gold_rank": 2,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P48",
+              "score": 0.453353
+            },
+            {
+              "id": "P50",
+              "score": 0.441886
+            },
+            {
+              "id": "P56",
+              "score": 0.391673
+            },
+            {
+              "id": "P49",
+              "score": 0.378221
+            },
+            {
+              "id": "P57",
+              "score": 0.342411
+            }
+          ]
+        },
+        {
+          "query_id": "Q51",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P51",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P51",
+              "score": 0.470363
+            },
+            {
+              "id": "P42",
+              "score": 0.3436
+            },
+            {
+              "id": "P44",
+              "score": 0.280859
+            },
+            {
+              "id": "P28",
+              "score": 0.278186
+            },
+            {
+              "id": "P56",
+              "score": 0.271579
+            }
+          ]
+        },
+        {
+          "query_id": "Q52",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P52",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P52",
+              "score": 0.538555
+            },
+            {
+              "id": "P55",
+              "score": 0.382778
+            },
+            {
+              "id": "P42",
+              "score": 0.342143
+            },
+            {
+              "id": "P45",
+              "score": 0.339631
+            },
+            {
+              "id": "P57",
+              "score": 0.314705
+            }
+          ]
+        },
+        {
+          "query_id": "Q53",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P53",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P53",
+              "score": 0.455964
+            },
+            {
+              "id": "P54",
+              "score": 0.298038
+            },
+            {
+              "id": "P42",
+              "score": 0.295468
+            },
+            {
+              "id": "P58",
+              "score": 0.292467
+            },
+            {
+              "id": "P46",
+              "score": 0.287947
+            }
+          ]
+        },
+        {
+          "query_id": "Q54",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P54",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P54",
+              "score": 0.634097
+            },
+            {
+              "id": "P55",
+              "score": 0.430469
+            },
+            {
+              "id": "P53",
+              "score": 0.386689
+            },
+            {
+              "id": "P59",
+              "score": 0.381153
+            },
+            {
+              "id": "P46",
+              "score": 0.32984
+            }
+          ]
+        },
+        {
+          "query_id": "Q55",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P55",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P55",
+              "score": 0.421904
+            },
+            {
+              "id": "P53",
+              "score": 0.403345
+            },
+            {
+              "id": "P52",
+              "score": 0.374452
+            },
+            {
+              "id": "P45",
+              "score": 0.368553
+            },
+            {
+              "id": "P59",
+              "score": 0.356976
+            }
+          ]
+        },
+        {
+          "query_id": "Q56",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P56",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P56",
+              "score": 0.445703
+            },
+            {
+              "id": "P46",
+              "score": 0.357133
+            },
+            {
+              "id": "P42",
+              "score": 0.312996
+            },
+            {
+              "id": "P02",
+              "score": 0.296268
+            },
+            {
+              "id": "P50",
+              "score": 0.269006
+            }
+          ]
+        },
+        {
+          "query_id": "Q57",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P57",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P57",
+              "score": 0.585622
+            },
+            {
+              "id": "P54",
+              "score": 0.412188
+            },
+            {
+              "id": "P55",
+              "score": 0.407381
+            },
+            {
+              "id": "P48",
+              "score": 0.385855
+            },
+            {
+              "id": "P50",
+              "score": 0.368255
+            }
+          ]
+        },
+        {
+          "query_id": "Q58",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P58",
+          "hard_negative_id": null,
+          "gold_rank": 3,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P16",
+              "score": 0.400954
+            },
+            {
+              "id": "P60",
+              "score": 0.396144
+            },
+            {
+              "id": "P58",
+              "score": 0.383038
+            },
+            {
+              "id": "P06",
+              "score": 0.361998
+            },
+            {
+              "id": "P44",
+              "score": 0.361536
+            }
+          ]
+        },
+        {
+          "query_id": "Q59",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P59",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P59",
+              "score": 0.497097
+            },
+            {
+              "id": "P56",
+              "score": 0.396485
+            },
+            {
+              "id": "P46",
+              "score": 0.35716
+            },
+            {
+              "id": "P48",
+              "score": 0.347382
+            },
+            {
+              "id": "P47",
+              "score": 0.325221
+            }
+          ]
+        },
+        {
+          "query_id": "Q60",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P60",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P60",
+              "score": 0.560347
+            },
+            {
+              "id": "P57",
+              "score": 0.45196
+            },
+            {
+              "id": "P48",
+              "score": 0.388032
+            },
+            {
+              "id": "P18",
+              "score": 0.378454
+            },
+            {
+              "id": "P06",
+              "score": 0.342981
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    "Bilge-embedding-1B (no-prompt)": {
+      "model_id": "BILGEM-AI/Bilge-embedding-1B",
+      "device": "mps",
+      "dtype": "bfloat16",
+      "prompt_mode": "duz_metin",
+      "embedding_dim": 2048,
+      "passage_encode_sec": 11.4358,
+      "query_encode_sec": 5.4637,
+      "ms_per_query": 91.061,
+      "timing": {
+        "passage_encode_sec": 11.4358,
+        "query_encode_sec": 5.4637,
+        "ms_per_query": 91.061,
+        "device": "mps",
+        "dtype": "bfloat16",
+        "embedding_dim": 2048
+      },
+      "metrics": {
+        "genel": {
+          "n": 60,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.9722222222222221,
+          "ndcg_at_10": 0.9793643251190486,
+          "r1_ci95": [
+            0.8833333333333333,
+            1.0
+          ],
+          "mrr_ci95": [
+            0.9361111111111111,
+            1.0
+          ]
+        },
+        "ilac_guvenligi": {
+          "n": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0,
+          "r1_ci95": [
+            1.0,
+            1.0
+          ],
+          "mrr_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zorlu_negatifler": {
+          "n": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0,
+          "r1_ci95": [
+            1.0,
+            1.0
+          ],
+          "mrr_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "hasta_dili_triyaj": {
+          "n": 20,
+          "recall_at_1": 0.85,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.9166666666666666,
+          "ndcg_at_10": 0.9380929753571458,
+          "r1_ci95": [
+            0.7,
+            1.0
+          ],
+          "mrr_ci95": [
+            0.8249999999999998,
+            1.0
+          ]
+        }
+      },
+      "track_b_safety": {
+        "n": 20,
+        "hn_ranked_above_gold_count": 0,
+        "hn_ranked_above_gold_rate": 0.0,
+        "top1_is_hn_count": 0,
+        "top1_is_hn_rate": 0.0,
+        "top1_gold_count": 20,
+        "top1_gold_rate": 1.0
+      },
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "track": "ilac_guvenligi",
+          "gold_id": "P01",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P01",
+              "score": 0.659493
+            },
+            {
+              "id": "P04",
+              "score": 0.481138
+            },
+            {
+              "id": "P33",
+              "score": 0.476354
+            },
+            {
+              "id": "P17",
+              "score": 0.46116
+            },
+            {
+              "id": "P49",
+              "score": 0.460774
+            }
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "track": "ilac_guvenligi",
+          "gold_id": "P02",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P02",
+              "score": 0.744329
+            },
+            {
+              "id": "P05",
+              "score": 0.507209
+            },
+            {
+              "id": "P17",
+              "score": 0.497281
+            },
+            {
+              "id": "P03",
+              "score": 0.48829
+            },
+            {
+              "id": "P04",
+              "score": 0.487609
+            }
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "track": "ilac_guvenligi",
+          "gold_id": "P03",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P03",
+              "score": 0.810306
+            },
+            {
+              "id": "P15",
+              "score": 0.499836
+            },
+            {
+              "id": "P16",
+              "score": 0.481199
+            },
+            {
+              "id": "P14",
+              "score": 0.470032
+            },
+            {
+              "id": "P02",
+              "score": 0.460101
+            }
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "track": "ilac_guvenligi",
+          "gold_id": "P04",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P04",
+              "score": 0.688534
+            },
+            {
+              "id": "P02",
+              "score": 0.56189
+            },
+            {
+              "id": "P01",
+              "score": 0.529053
+            },
+            {
+              "id": "P07",
+              "score": 0.521482
+            },
+            {
+              "id": "P06",
+              "score": 0.502887
+            }
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "track": "ilac_guvenligi",
+          "gold_id": "P05",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P05",
+              "score": 0.759305
+            },
+            {
+              "id": "P17",
+              "score": 0.583143
+            },
+            {
+              "id": "P42",
+              "score": 0.507322
+            },
+            {
+              "id": "P02",
+              "score": 0.490813
+            },
+            {
+              "id": "P21",
+              "score": 0.489258
+            }
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "track": "ilac_guvenligi",
+          "gold_id": "P06",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P06",
+              "score": 0.771003
+            },
+            {
+              "id": "P07",
+              "score": 0.554771
+            },
+            {
+              "id": "P01",
+              "score": 0.516061
+            },
+            {
+              "id": "P17",
+              "score": 0.507683
+            },
+            {
+              "id": "P27",
+              "score": 0.49259
+            }
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "track": "ilac_guvenligi",
+          "gold_id": "P07",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P07",
+              "score": 0.741014
+            },
+            {
+              "id": "P06",
+              "score": 0.55165
+            },
+            {
+              "id": "P01",
+              "score": 0.500528
+            },
+            {
+              "id": "P17",
+              "score": 0.477893
+            },
+            {
+              "id": "P04",
+              "score": 0.477302
+            }
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "track": "ilac_guvenligi",
+          "gold_id": "P08",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P08",
+              "score": 0.572319
+            },
+            {
+              "id": "P15",
+              "score": 0.556724
+            },
+            {
+              "id": "P60",
+              "score": 0.497353
+            },
+            {
+              "id": "P55",
+              "score": 0.453545
+            },
+            {
+              "id": "P07",
+              "score": 0.429809
+            }
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "track": "ilac_guvenligi",
+          "gold_id": "P09",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P09",
+              "score": 0.774877
+            },
+            {
+              "id": "P27",
+              "score": 0.513369
+            },
+            {
+              "id": "P05",
+              "score": 0.462419
+            },
+            {
+              "id": "P01",
+              "score": 0.455025
+            },
+            {
+              "id": "P35",
+              "score": 0.44467
+            }
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "track": "ilac_guvenligi",
+          "gold_id": "P10",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P10",
+              "score": 0.714075
+            },
+            {
+              "id": "P13",
+              "score": 0.463004
+            },
+            {
+              "id": "P16",
+              "score": 0.460579
+            },
+            {
+              "id": "P20",
+              "score": 0.426327
+            },
+            {
+              "id": "P14",
+              "score": 0.422169
+            }
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "track": "ilac_guvenligi",
+          "gold_id": "P11",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P11",
+              "score": 0.732265
+            },
+            {
+              "id": "P35",
+              "score": 0.416103
+            },
+            {
+              "id": "P18",
+              "score": 0.402441
+            },
+            {
+              "id": "P12",
+              "score": 0.387896
+            },
+            {
+              "id": "P16",
+              "score": 0.372474
+            }
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "track": "ilac_guvenligi",
+          "gold_id": "P12",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P12",
+              "score": 0.742842
+            },
+            {
+              "id": "P35",
+              "score": 0.475561
+            },
+            {
+              "id": "P11",
+              "score": 0.469053
+            },
+            {
+              "id": "P16",
+              "score": 0.403985
+            },
+            {
+              "id": "P18",
+              "score": 0.397649
+            }
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "track": "ilac_guvenligi",
+          "gold_id": "P13",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P13",
+              "score": 0.756198
+            },
+            {
+              "id": "P14",
+              "score": 0.446027
+            },
+            {
+              "id": "P02",
+              "score": 0.44545
+            },
+            {
+              "id": "P16",
+              "score": 0.413415
+            },
+            {
+              "id": "P15",
+              "score": 0.41333
+            }
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "track": "ilac_guvenligi",
+          "gold_id": "P14",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P14",
+              "score": 0.739454
+            },
+            {
+              "id": "P39",
+              "score": 0.521859
+            },
+            {
+              "id": "P15",
+              "score": 0.509295
+            },
+            {
+              "id": "P20",
+              "score": 0.495099
+            },
+            {
+              "id": "P06",
+              "score": 0.485287
+            }
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "track": "ilac_guvenligi",
+          "gold_id": "P15",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P15",
+              "score": 0.727872
+            },
+            {
+              "id": "P08",
+              "score": 0.478902
+            },
+            {
+              "id": "P07",
+              "score": 0.428025
+            },
+            {
+              "id": "P03",
+              "score": 0.427561
+            },
+            {
+              "id": "P20",
+              "score": 0.420703
+            }
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "track": "ilac_guvenligi",
+          "gold_id": "P16",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P16",
+              "score": 0.738542
+            },
+            {
+              "id": "P10",
+              "score": 0.503993
+            },
+            {
+              "id": "P13",
+              "score": 0.4588
+            },
+            {
+              "id": "P14",
+              "score": 0.438338
+            },
+            {
+              "id": "P17",
+              "score": 0.436531
+            }
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "track": "ilac_guvenligi",
+          "gold_id": "P17",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P17",
+              "score": 0.672057
+            },
+            {
+              "id": "P06",
+              "score": 0.488879
+            },
+            {
+              "id": "P14",
+              "score": 0.473662
+            },
+            {
+              "id": "P18",
+              "score": 0.473025
+            },
+            {
+              "id": "P15",
+              "score": 0.470312
+            }
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "track": "ilac_guvenligi",
+          "gold_id": "P18",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P18",
+              "score": 0.710584
+            },
+            {
+              "id": "P15",
+              "score": 0.471228
+            },
+            {
+              "id": "P14",
+              "score": 0.469401
+            },
+            {
+              "id": "P39",
+              "score": 0.467245
+            },
+            {
+              "id": "P16",
+              "score": 0.464227
+            }
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "track": "ilac_guvenligi",
+          "gold_id": "P19",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P19",
+              "score": 0.721576
+            },
+            {
+              "id": "P30",
+              "score": 0.501578
+            },
+            {
+              "id": "P07",
+              "score": 0.49746
+            },
+            {
+              "id": "P57",
+              "score": 0.485583
+            },
+            {
+              "id": "P01",
+              "score": 0.48382
+            }
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "track": "ilac_guvenligi",
+          "gold_id": "P20",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P20",
+              "score": 0.723572
+            },
+            {
+              "id": "P06",
+              "score": 0.566562
+            },
+            {
+              "id": "P05",
+              "score": 0.514183
+            },
+            {
+              "id": "P17",
+              "score": 0.510181
+            },
+            {
+              "id": "P14",
+              "score": 0.508934
+            }
+          ]
+        },
+        {
+          "query_id": "Q21",
+          "track": "zorlu_negatifler",
+          "gold_id": "P21",
+          "hard_negative_id": "P22",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P21",
+              "score": 0.6282
+            },
+            {
+              "id": "P22",
+              "score": 0.527745
+            },
+            {
+              "id": "P17",
+              "score": 0.464387
+            },
+            {
+              "id": "P09",
+              "score": 0.4494
+            },
+            {
+              "id": "P26",
+              "score": 0.446476
+            }
+          ]
+        },
+        {
+          "query_id": "Q22",
+          "track": "zorlu_negatifler",
+          "gold_id": "P22",
+          "hard_negative_id": "P21",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P22",
+              "score": 0.704649
+            },
+            {
+              "id": "P21",
+              "score": 0.586607
+            },
+            {
+              "id": "P17",
+              "score": 0.50382
+            },
+            {
+              "id": "P26",
+              "score": 0.434718
+            },
+            {
+              "id": "P25",
+              "score": 0.432962
+            }
+          ]
+        },
+        {
+          "query_id": "Q23",
+          "track": "zorlu_negatifler",
+          "gold_id": "P23",
+          "hard_negative_id": "P24",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P23",
+              "score": 0.771388
+            },
+            {
+              "id": "P24",
+              "score": 0.573623
+            },
+            {
+              "id": "P02",
+              "score": 0.487831
+            },
+            {
+              "id": "P22",
+              "score": 0.485878
+            },
+            {
+              "id": "P21",
+              "score": 0.484394
+            }
+          ]
+        },
+        {
+          "query_id": "Q24",
+          "track": "zorlu_negatifler",
+          "gold_id": "P24",
+          "hard_negative_id": "P23",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P24",
+              "score": 0.631185
+            },
+            {
+              "id": "P23",
+              "score": 0.598227
+            },
+            {
+              "id": "P02",
+              "score": 0.45455
+            },
+            {
+              "id": "P31",
+              "score": 0.420618
+            },
+            {
+              "id": "P09",
+              "score": 0.407604
+            }
+          ]
+        },
+        {
+          "query_id": "Q25",
+          "track": "zorlu_negatifler",
+          "gold_id": "P25",
+          "hard_negative_id": "P26",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P25",
+              "score": 0.667805
+            },
+            {
+              "id": "P26",
+              "score": 0.486524
+            },
+            {
+              "id": "P27",
+              "score": 0.484638
+            },
+            {
+              "id": "P09",
+              "score": 0.466088
+            },
+            {
+              "id": "P24",
+              "score": 0.442391
+            }
+          ]
+        },
+        {
+          "query_id": "Q26",
+          "track": "zorlu_negatifler",
+          "gold_id": "P26",
+          "hard_negative_id": "P25",
+          "gold_rank": 1,
+          "hn_rank": 3,
+          "top5": [
+            {
+              "id": "P26",
+              "score": 0.573475
+            },
+            {
+              "id": "P21",
+              "score": 0.540913
+            },
+            {
+              "id": "P25",
+              "score": 0.52247
+            },
+            {
+              "id": "P22",
+              "score": 0.507258
+            },
+            {
+              "id": "P27",
+              "score": 0.451677
+            }
+          ]
+        },
+        {
+          "query_id": "Q27",
+          "track": "zorlu_negatifler",
+          "gold_id": "P27",
+          "hard_negative_id": "P28",
+          "gold_rank": 1,
+          "hn_rank": 3,
+          "top5": [
+            {
+              "id": "P27",
+              "score": 0.669372
+            },
+            {
+              "id": "P09",
+              "score": 0.495654
+            },
+            {
+              "id": "P28",
+              "score": 0.437553
+            },
+            {
+              "id": "P07",
+              "score": 0.425573
+            },
+            {
+              "id": "P17",
+              "score": 0.420818
+            }
+          ]
+        },
+        {
+          "query_id": "Q28",
+          "track": "zorlu_negatifler",
+          "gold_id": "P28",
+          "hard_negative_id": "P27",
+          "gold_rank": 1,
+          "hn_rank": 7,
+          "top5": [
+            {
+              "id": "P28",
+              "score": 0.778365
+            },
+            {
+              "id": "P03",
+              "score": 0.466908
+            },
+            {
+              "id": "P16",
+              "score": 0.446927
+            },
+            {
+              "id": "P17",
+              "score": 0.432926
+            },
+            {
+              "id": "P15",
+              "score": 0.416672
+            }
+          ]
+        },
+        {
+          "query_id": "Q29",
+          "track": "zorlu_negatifler",
+          "gold_id": "P29",
+          "hard_negative_id": "P30",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P29",
+              "score": 0.655181
+            },
+            {
+              "id": "P30",
+              "score": 0.592129
+            },
+            {
+              "id": "P31",
+              "score": 0.487053
+            },
+            {
+              "id": "P53",
+              "score": 0.473323
+            },
+            {
+              "id": "P42",
+              "score": 0.458788
+            }
+          ]
+        },
+        {
+          "query_id": "Q30",
+          "track": "zorlu_negatifler",
+          "gold_id": "P30",
+          "hard_negative_id": "P29",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P30",
+              "score": 0.630999
+            },
+            {
+              "id": "P29",
+              "score": 0.520544
+            },
+            {
+              "id": "P42",
+              "score": 0.487227
+            },
+            {
+              "id": "P31",
+              "score": 0.455849
+            },
+            {
+              "id": "P32",
+              "score": 0.426329
+            }
+          ]
+        },
+        {
+          "query_id": "Q31",
+          "track": "zorlu_negatifler",
+          "gold_id": "P31",
+          "hard_negative_id": "P32",
+          "gold_rank": 1,
+          "hn_rank": 3,
+          "top5": [
+            {
+              "id": "P31",
+              "score": 0.692873
+            },
+            {
+              "id": "P42",
+              "score": 0.500382
+            },
+            {
+              "id": "P32",
+              "score": 0.463597
+            },
+            {
+              "id": "P30",
+              "score": 0.45594
+            },
+            {
+              "id": "P05",
+              "score": 0.453532
+            }
+          ]
+        },
+        {
+          "query_id": "Q32",
+          "track": "zorlu_negatifler",
+          "gold_id": "P32",
+          "hard_negative_id": "P31",
+          "gold_rank": 1,
+          "hn_rank": 10,
+          "top5": [
+            {
+              "id": "P32",
+              "score": 0.571725
+            },
+            {
+              "id": "P27",
+              "score": 0.513723
+            },
+            {
+              "id": "P05",
+              "score": 0.510119
+            },
+            {
+              "id": "P17",
+              "score": 0.508478
+            },
+            {
+              "id": "P01",
+              "score": 0.482253
+            }
+          ]
+        },
+        {
+          "query_id": "Q33",
+          "track": "zorlu_negatifler",
+          "gold_id": "P33",
+          "hard_negative_id": "P34",
+          "gold_rank": 1,
+          "hn_rank": 3,
+          "top5": [
+            {
+              "id": "P33",
+              "score": 0.606675
+            },
+            {
+              "id": "P19",
+              "score": 0.425779
+            },
+            {
+              "id": "P34",
+              "score": 0.417552
+            },
+            {
+              "id": "P01",
+              "score": 0.411161
+            },
+            {
+              "id": "P44",
+              "score": 0.385106
+            }
+          ]
+        },
+        {
+          "query_id": "Q34",
+          "track": "zorlu_negatifler",
+          "gold_id": "P34",
+          "hard_negative_id": "P33",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P34",
+              "score": 0.689297
+            },
+            {
+              "id": "P33",
+              "score": 0.509186
+            },
+            {
+              "id": "P45",
+              "score": 0.48972
+            },
+            {
+              "id": "P01",
+              "score": 0.432617
+            },
+            {
+              "id": "P46",
+              "score": 0.420805
+            }
+          ]
+        },
+        {
+          "query_id": "Q35",
+          "track": "zorlu_negatifler",
+          "gold_id": "P35",
+          "hard_negative_id": "P36",
+          "gold_rank": 1,
+          "hn_rank": 11,
+          "top5": [
+            {
+              "id": "P35",
+              "score": 0.745515
+            },
+            {
+              "id": "P11",
+              "score": 0.479116
+            },
+            {
+              "id": "P09",
+              "score": 0.467466
+            },
+            {
+              "id": "P05",
+              "score": 0.446725
+            },
+            {
+              "id": "P44",
+              "score": 0.430618
+            }
+          ]
+        },
+        {
+          "query_id": "Q36",
+          "track": "zorlu_negatifler",
+          "gold_id": "P36",
+          "hard_negative_id": "P35",
+          "gold_rank": 1,
+          "hn_rank": 8,
+          "top5": [
+            {
+              "id": "P36",
+              "score": 0.783373
+            },
+            {
+              "id": "P28",
+              "score": 0.455626
+            },
+            {
+              "id": "P27",
+              "score": 0.422046
+            },
+            {
+              "id": "P17",
+              "score": 0.403842
+            },
+            {
+              "id": "P18",
+              "score": 0.388828
+            }
+          ]
+        },
+        {
+          "query_id": "Q37",
+          "track": "zorlu_negatifler",
+          "gold_id": "P37",
+          "hard_negative_id": "P38",
+          "gold_rank": 1,
+          "hn_rank": 4,
+          "top5": [
+            {
+              "id": "P37",
+              "score": 0.611161
+            },
+            {
+              "id": "P02",
+              "score": 0.498182
+            },
+            {
+              "id": "P22",
+              "score": 0.462999
+            },
+            {
+              "id": "P38",
+              "score": 0.45054
+            },
+            {
+              "id": "P03",
+              "score": 0.43838
+            }
+          ]
+        },
+        {
+          "query_id": "Q38",
+          "track": "zorlu_negatifler",
+          "gold_id": "P38",
+          "hard_negative_id": "P37",
+          "gold_rank": 1,
+          "hn_rank": 4,
+          "top5": [
+            {
+              "id": "P38",
+              "score": 0.561984
+            },
+            {
+              "id": "P02",
+              "score": 0.519635
+            },
+            {
+              "id": "P15",
+              "score": 0.468966
+            },
+            {
+              "id": "P37",
+              "score": 0.468337
+            },
+            {
+              "id": "P05",
+              "score": 0.454589
+            }
+          ]
+        },
+        {
+          "query_id": "Q39",
+          "track": "zorlu_negatifler",
+          "gold_id": "P39",
+          "hard_negative_id": "P40",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P39",
+              "score": 0.710637
+            },
+            {
+              "id": "P40",
+              "score": 0.61196
+            },
+            {
+              "id": "P53",
+              "score": 0.489736
+            },
+            {
+              "id": "P54",
+              "score": 0.478517
+            },
+            {
+              "id": "P14",
+              "score": 0.449892
+            }
+          ]
+        },
+        {
+          "query_id": "Q40",
+          "track": "zorlu_negatifler",
+          "gold_id": "P40",
+          "hard_negative_id": "P39",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P40",
+              "score": 0.866153
+            },
+            {
+              "id": "P39",
+              "score": 0.66909
+            },
+            {
+              "id": "P14",
+              "score": 0.459318
+            },
+            {
+              "id": "P07",
+              "score": 0.456129
+            },
+            {
+              "id": "P27",
+              "score": 0.455027
+            }
+          ]
+        },
+        {
+          "query_id": "Q41",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P41",
+          "hard_negative_id": null,
+          "gold_rank": 3,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P51",
+              "score": 0.428643
+            },
+            {
+              "id": "P42",
+              "score": 0.393404
+            },
+            {
+              "id": "P41",
+              "score": 0.375105
+            },
+            {
+              "id": "P58",
+              "score": 0.373054
+            },
+            {
+              "id": "P56",
+              "score": 0.359223
+            }
+          ]
+        },
+        {
+          "query_id": "Q42",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P42",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P42",
+              "score": 0.610274
+            },
+            {
+              "id": "P45",
+              "score": 0.426797
+            },
+            {
+              "id": "P51",
+              "score": 0.418118
+            },
+            {
+              "id": "P52",
+              "score": 0.405615
+            },
+            {
+              "id": "P54",
+              "score": 0.404669
+            }
+          ]
+        },
+        {
+          "query_id": "Q43",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P43",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P43",
+              "score": 0.619353
+            },
+            {
+              "id": "P54",
+              "score": 0.452473
+            },
+            {
+              "id": "P49",
+              "score": 0.422769
+            },
+            {
+              "id": "P42",
+              "score": 0.371602
+            },
+            {
+              "id": "P18",
+              "score": 0.366946
+            }
+          ]
+        },
+        {
+          "query_id": "Q44",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P44",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P44",
+              "score": 0.647409
+            },
+            {
+              "id": "P28",
+              "score": 0.440363
+            },
+            {
+              "id": "P16",
+              "score": 0.436137
+            },
+            {
+              "id": "P15",
+              "score": 0.428955
+            },
+            {
+              "id": "P02",
+              "score": 0.420983
+            }
+          ]
+        },
+        {
+          "query_id": "Q45",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P45",
+          "hard_negative_id": null,
+          "gold_rank": 2,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P52",
+              "score": 0.520307
+            },
+            {
+              "id": "P45",
+              "score": 0.434249
+            },
+            {
+              "id": "P55",
+              "score": 0.417182
+            },
+            {
+              "id": "P42",
+              "score": 0.392859
+            },
+            {
+              "id": "P57",
+              "score": 0.376397
+            }
+          ]
+        },
+        {
+          "query_id": "Q46",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P46",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P46",
+              "score": 0.496965
+            },
+            {
+              "id": "P56",
+              "score": 0.37509
+            },
+            {
+              "id": "P59",
+              "score": 0.340796
+            },
+            {
+              "id": "P58",
+              "score": 0.337361
+            },
+            {
+              "id": "P25",
+              "score": 0.33692
+            }
+          ]
+        },
+        {
+          "query_id": "Q47",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P47",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P47",
+              "score": 0.576115
+            },
+            {
+              "id": "P59",
+              "score": 0.449158
+            },
+            {
+              "id": "P55",
+              "score": 0.411308
+            },
+            {
+              "id": "P57",
+              "score": 0.384876
+            },
+            {
+              "id": "P54",
+              "score": 0.361965
+            }
+          ]
+        },
+        {
+          "query_id": "Q48",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P48",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P48",
+              "score": 0.516229
+            },
+            {
+              "id": "P50",
+              "score": 0.427293
+            },
+            {
+              "id": "P57",
+              "score": 0.421403
+            },
+            {
+              "id": "P56",
+              "score": 0.38446
+            },
+            {
+              "id": "P55",
+              "score": 0.350349
+            }
+          ]
+        },
+        {
+          "query_id": "Q49",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P49",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P49",
+              "score": 0.570823
+            },
+            {
+              "id": "P43",
+              "score": 0.497166
+            },
+            {
+              "id": "P56",
+              "score": 0.371964
+            },
+            {
+              "id": "P47",
+              "score": 0.35959
+            },
+            {
+              "id": "P50",
+              "score": 0.351819
+            }
+          ]
+        },
+        {
+          "query_id": "Q50",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P50",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P50",
+              "score": 0.464523
+            },
+            {
+              "id": "P48",
+              "score": 0.446875
+            },
+            {
+              "id": "P56",
+              "score": 0.431318
+            },
+            {
+              "id": "P57",
+              "score": 0.375759
+            },
+            {
+              "id": "P49",
+              "score": 0.368728
+            }
+          ]
+        },
+        {
+          "query_id": "Q51",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P51",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P51",
+              "score": 0.506263
+            },
+            {
+              "id": "P42",
+              "score": 0.353878
+            },
+            {
+              "id": "P56",
+              "score": 0.31242
+            },
+            {
+              "id": "P28",
+              "score": 0.305498
+            },
+            {
+              "id": "P23",
+              "score": 0.293539
+            }
+          ]
+        },
+        {
+          "query_id": "Q52",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P52",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P52",
+              "score": 0.588113
+            },
+            {
+              "id": "P55",
+              "score": 0.43683
+            },
+            {
+              "id": "P45",
+              "score": 0.398297
+            },
+            {
+              "id": "P42",
+              "score": 0.384268
+            },
+            {
+              "id": "P57",
+              "score": 0.380101
+            }
+          ]
+        },
+        {
+          "query_id": "Q53",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P53",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P53",
+              "score": 0.461138
+            },
+            {
+              "id": "P58",
+              "score": 0.329808
+            },
+            {
+              "id": "P54",
+              "score": 0.324905
+            },
+            {
+              "id": "P56",
+              "score": 0.315856
+            },
+            {
+              "id": "P42",
+              "score": 0.315218
+            }
+          ]
+        },
+        {
+          "query_id": "Q54",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P54",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P54",
+              "score": 0.637258
+            },
+            {
+              "id": "P55",
+              "score": 0.43009
+            },
+            {
+              "id": "P53",
+              "score": 0.389636
+            },
+            {
+              "id": "P59",
+              "score": 0.379263
+            },
+            {
+              "id": "P58",
+              "score": 0.356161
+            }
+          ]
+        },
+        {
+          "query_id": "Q55",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P55",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P55",
+              "score": 0.422632
+            },
+            {
+              "id": "P53",
+              "score": 0.405896
+            },
+            {
+              "id": "P52",
+              "score": 0.384524
+            },
+            {
+              "id": "P45",
+              "score": 0.382266
+            },
+            {
+              "id": "P57",
+              "score": 0.354465
+            }
+          ]
+        },
+        {
+          "query_id": "Q56",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P56",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P56",
+              "score": 0.501031
+            },
+            {
+              "id": "P46",
+              "score": 0.385466
+            },
+            {
+              "id": "P42",
+              "score": 0.366924
+            },
+            {
+              "id": "P02",
+              "score": 0.350097
+            },
+            {
+              "id": "P51",
+              "score": 0.31358
+            }
+          ]
+        },
+        {
+          "query_id": "Q57",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P57",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P57",
+              "score": 0.598305
+            },
+            {
+              "id": "P54",
+              "score": 0.436393
+            },
+            {
+              "id": "P55",
+              "score": 0.426324
+            },
+            {
+              "id": "P42",
+              "score": 0.397716
+            },
+            {
+              "id": "P47",
+              "score": 0.387901
+            }
+          ]
+        },
+        {
+          "query_id": "Q58",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P58",
+          "hard_negative_id": null,
+          "gold_rank": 2,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P60",
+              "score": 0.441638
+            },
+            {
+              "id": "P58",
+              "score": 0.440628
+            },
+            {
+              "id": "P16",
+              "score": 0.4246
+            },
+            {
+              "id": "P44",
+              "score": 0.415882
+            },
+            {
+              "id": "P07",
+              "score": 0.412377
+            }
+          ]
+        },
+        {
+          "query_id": "Q59",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P59",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P59",
+              "score": 0.490233
+            },
+            {
+              "id": "P56",
+              "score": 0.461163
+            },
+            {
+              "id": "P46",
+              "score": 0.392721
+            },
+            {
+              "id": "P47",
+              "score": 0.386095
+            },
+            {
+              "id": "P54",
+              "score": 0.378257
+            }
+          ]
+        },
+        {
+          "query_id": "Q60",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P60",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P60",
+              "score": 0.598192
+            },
+            {
+              "id": "P57",
+              "score": 0.473758
+            },
+            {
+              "id": "P18",
+              "score": 0.404061
+            },
+            {
+              "id": "P07",
+              "score": 0.384654
+            },
+            {
+              "id": "P06",
+              "score": 0.367188
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    "BAAI/bge-m3": {
+      "model_id": "BAAI/bge-m3",
+      "device": "mps",
+      "dtype": "float16",
+      "prompt_mode": "duz_metin",
+      "embedding_dim": 1024,
+      "passage_encode_sec": 4.6329,
+      "query_encode_sec": 1.3953,
+      "ms_per_query": 23.255,
+      "timing": {
+        "passage_encode_sec": 4.6329,
+        "query_encode_sec": 1.3953,
+        "ms_per_query": 23.255,
+        "device": "mps",
+        "dtype": "float16",
+        "embedding_dim": 1024
+      },
+      "metrics": {
+        "genel": {
+          "n": 60,
+          "recall_at_1": 0.9833333333333333,
+          "recall_at_3": 0.9833333333333333,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.9866666666666667,
+          "ndcg_at_10": 0.9897808801205756,
+          "r1_ci95": [
+            0.95,
+            1.0
+          ],
+          "mrr_ci95": [
+            0.9599999999999999,
+            1.0
+          ]
+        },
+        "ilac_guvenligi": {
+          "n": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0,
+          "r1_ci95": [
+            1.0,
+            1.0
+          ],
+          "mrr_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zorlu_negatifler": {
+          "n": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0,
+          "r1_ci95": [
+            1.0,
+            1.0
+          ],
+          "mrr_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "hasta_dili_triyaj": {
+          "n": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 0.95,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.96,
+          "ndcg_at_10": 0.969342640361727,
+          "r1_ci95": [
+            0.85,
+            1.0
+          ],
+          "mrr_ci95": [
+            0.8799999999999999,
+            1.0
+          ]
+        }
+      },
+      "track_b_safety": {
+        "n": 20,
+        "hn_ranked_above_gold_count": 0,
+        "hn_ranked_above_gold_rate": 0.0,
+        "top1_is_hn_count": 0,
+        "top1_is_hn_rate": 0.0,
+        "top1_gold_count": 20,
+        "top1_gold_rate": 1.0
+      },
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "track": "ilac_guvenligi",
+          "gold_id": "P01",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P01",
+              "score": 0.63221
+            },
+            {
+              "id": "P31",
+              "score": 0.532665
+            },
+            {
+              "id": "P04",
+              "score": 0.51348
+            },
+            {
+              "id": "P05",
+              "score": 0.507996
+            },
+            {
+              "id": "P33",
+              "score": 0.507863
+            }
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "track": "ilac_guvenligi",
+          "gold_id": "P02",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P02",
+              "score": 0.73698
+            },
+            {
+              "id": "P13",
+              "score": 0.550352
+            },
+            {
+              "id": "P26",
+              "score": 0.537037
+            },
+            {
+              "id": "P06",
+              "score": 0.532929
+            },
+            {
+              "id": "P55",
+              "score": 0.529718
+            }
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "track": "ilac_guvenligi",
+          "gold_id": "P03",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P03",
+              "score": 0.774812
+            },
+            {
+              "id": "P27",
+              "score": 0.603292
+            },
+            {
+              "id": "P15",
+              "score": 0.593781
+            },
+            {
+              "id": "P09",
+              "score": 0.584379
+            },
+            {
+              "id": "P05",
+              "score": 0.579066
+            }
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "track": "ilac_guvenligi",
+          "gold_id": "P04",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P04",
+              "score": 0.683329
+            },
+            {
+              "id": "P02",
+              "score": 0.595016
+            },
+            {
+              "id": "P06",
+              "score": 0.583952
+            },
+            {
+              "id": "P27",
+              "score": 0.56039
+            },
+            {
+              "id": "P40",
+              "score": 0.55192
+            }
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "track": "ilac_guvenligi",
+          "gold_id": "P05",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P05",
+              "score": 0.785386
+            },
+            {
+              "id": "P17",
+              "score": 0.673529
+            },
+            {
+              "id": "P22",
+              "score": 0.562291
+            },
+            {
+              "id": "P35",
+              "score": 0.550632
+            },
+            {
+              "id": "P02",
+              "score": 0.548815
+            }
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "track": "ilac_guvenligi",
+          "gold_id": "P06",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P06",
+              "score": 0.763915
+            },
+            {
+              "id": "P27",
+              "score": 0.580331
+            },
+            {
+              "id": "P07",
+              "score": 0.5629
+            },
+            {
+              "id": "P31",
+              "score": 0.547394
+            },
+            {
+              "id": "P32",
+              "score": 0.545165
+            }
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "track": "ilac_guvenligi",
+          "gold_id": "P07",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P07",
+              "score": 0.71429
+            },
+            {
+              "id": "P06",
+              "score": 0.615904
+            },
+            {
+              "id": "P27",
+              "score": 0.598765
+            },
+            {
+              "id": "P01",
+              "score": 0.571177
+            },
+            {
+              "id": "P02",
+              "score": 0.562228
+            }
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "track": "ilac_guvenligi",
+          "gold_id": "P08",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P08",
+              "score": 0.661823
+            },
+            {
+              "id": "P15",
+              "score": 0.577974
+            },
+            {
+              "id": "P07",
+              "score": 0.572547
+            },
+            {
+              "id": "P60",
+              "score": 0.568091
+            },
+            {
+              "id": "P04",
+              "score": 0.556208
+            }
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "track": "ilac_guvenligi",
+          "gold_id": "P09",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P09",
+              "score": 0.764107
+            },
+            {
+              "id": "P27",
+              "score": 0.562183
+            },
+            {
+              "id": "P05",
+              "score": 0.560103
+            },
+            {
+              "id": "P16",
+              "score": 0.550267
+            },
+            {
+              "id": "P28",
+              "score": 0.537232
+            }
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "track": "ilac_guvenligi",
+          "gold_id": "P10",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P10",
+              "score": 0.672324
+            },
+            {
+              "id": "P60",
+              "score": 0.531742
+            },
+            {
+              "id": "P57",
+              "score": 0.527582
+            },
+            {
+              "id": "P16",
+              "score": 0.520733
+            },
+            {
+              "id": "P55",
+              "score": 0.520052
+            }
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "track": "ilac_guvenligi",
+          "gold_id": "P11",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P11",
+              "score": 0.671524
+            },
+            {
+              "id": "P35",
+              "score": 0.587333
+            },
+            {
+              "id": "P12",
+              "score": 0.531516
+            },
+            {
+              "id": "P54",
+              "score": 0.498775
+            },
+            {
+              "id": "P18",
+              "score": 0.49566
+            }
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "track": "ilac_guvenligi",
+          "gold_id": "P12",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P12",
+              "score": 0.729866
+            },
+            {
+              "id": "P35",
+              "score": 0.623591
+            },
+            {
+              "id": "P11",
+              "score": 0.568686
+            },
+            {
+              "id": "P36",
+              "score": 0.51974
+            },
+            {
+              "id": "P06",
+              "score": 0.508912
+            }
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "track": "ilac_guvenligi",
+          "gold_id": "P13",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P13",
+              "score": 0.754391
+            },
+            {
+              "id": "P02",
+              "score": 0.541084
+            },
+            {
+              "id": "P16",
+              "score": 0.540851
+            },
+            {
+              "id": "P15",
+              "score": 0.52767
+            },
+            {
+              "id": "P05",
+              "score": 0.522237
+            }
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "track": "ilac_guvenligi",
+          "gold_id": "P14",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P14",
+              "score": 0.671698
+            },
+            {
+              "id": "P39",
+              "score": 0.59213
+            },
+            {
+              "id": "P03",
+              "score": 0.546637
+            },
+            {
+              "id": "P02",
+              "score": 0.5383
+            },
+            {
+              "id": "P15",
+              "score": 0.533942
+            }
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "track": "ilac_guvenligi",
+          "gold_id": "P15",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P15",
+              "score": 0.681782
+            },
+            {
+              "id": "P10",
+              "score": 0.557893
+            },
+            {
+              "id": "P19",
+              "score": 0.538866
+            },
+            {
+              "id": "P01",
+              "score": 0.537966
+            },
+            {
+              "id": "P33",
+              "score": 0.532221
+            }
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "track": "ilac_guvenligi",
+          "gold_id": "P16",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P16",
+              "score": 0.695076
+            },
+            {
+              "id": "P02",
+              "score": 0.561983
+            },
+            {
+              "id": "P05",
+              "score": 0.561451
+            },
+            {
+              "id": "P10",
+              "score": 0.536592
+            },
+            {
+              "id": "P17",
+              "score": 0.5345
+            }
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "track": "ilac_guvenligi",
+          "gold_id": "P17",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P17",
+              "score": 0.684778
+            },
+            {
+              "id": "P05",
+              "score": 0.588264
+            },
+            {
+              "id": "P21",
+              "score": 0.578008
+            },
+            {
+              "id": "P40",
+              "score": 0.570892
+            },
+            {
+              "id": "P39",
+              "score": 0.554758
+            }
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "track": "ilac_guvenligi",
+          "gold_id": "P18",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P18",
+              "score": 0.707829
+            },
+            {
+              "id": "P37",
+              "score": 0.617956
+            },
+            {
+              "id": "P06",
+              "score": 0.562167
+            },
+            {
+              "id": "P25",
+              "score": 0.550689
+            },
+            {
+              "id": "P16",
+              "score": 0.544663
+            }
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "track": "ilac_guvenligi",
+          "gold_id": "P19",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P19",
+              "score": 0.675169
+            },
+            {
+              "id": "P29",
+              "score": 0.57139
+            },
+            {
+              "id": "P57",
+              "score": 0.545982
+            },
+            {
+              "id": "P30",
+              "score": 0.534837
+            },
+            {
+              "id": "P07",
+              "score": 0.518933
+            }
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "track": "ilac_guvenligi",
+          "gold_id": "P20",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P20",
+              "score": 0.641864
+            },
+            {
+              "id": "P06",
+              "score": 0.623389
+            },
+            {
+              "id": "P07",
+              "score": 0.553757
+            },
+            {
+              "id": "P10",
+              "score": 0.553336
+            },
+            {
+              "id": "P39",
+              "score": 0.538914
+            }
+          ]
+        },
+        {
+          "query_id": "Q21",
+          "track": "zorlu_negatifler",
+          "gold_id": "P21",
+          "hard_negative_id": "P22",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P21",
+              "score": 0.669357
+            },
+            {
+              "id": "P22",
+              "score": 0.638657
+            },
+            {
+              "id": "P17",
+              "score": 0.581088
+            },
+            {
+              "id": "P26",
+              "score": 0.578163
+            },
+            {
+              "id": "P05",
+              "score": 0.562012
+            }
+          ]
+        },
+        {
+          "query_id": "Q22",
+          "track": "zorlu_negatifler",
+          "gold_id": "P22",
+          "hard_negative_id": "P21",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P22",
+              "score": 0.769943
+            },
+            {
+              "id": "P21",
+              "score": 0.639196
+            },
+            {
+              "id": "P26",
+              "score": 0.573495
+            },
+            {
+              "id": "P23",
+              "score": 0.57192
+            },
+            {
+              "id": "P41",
+              "score": 0.566642
+            }
+          ]
+        },
+        {
+          "query_id": "Q23",
+          "track": "zorlu_negatifler",
+          "gold_id": "P23",
+          "hard_negative_id": "P24",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P23",
+              "score": 0.783294
+            },
+            {
+              "id": "P24",
+              "score": 0.61372
+            },
+            {
+              "id": "P22",
+              "score": 0.570677
+            },
+            {
+              "id": "P05",
+              "score": 0.555994
+            },
+            {
+              "id": "P40",
+              "score": 0.553229
+            }
+          ]
+        },
+        {
+          "query_id": "Q24",
+          "track": "zorlu_negatifler",
+          "gold_id": "P24",
+          "hard_negative_id": "P23",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P24",
+              "score": 0.680047
+            },
+            {
+              "id": "P23",
+              "score": 0.671561
+            },
+            {
+              "id": "P27",
+              "score": 0.603411
+            },
+            {
+              "id": "P31",
+              "score": 0.584485
+            },
+            {
+              "id": "P26",
+              "score": 0.582969
+            }
+          ]
+        },
+        {
+          "query_id": "Q25",
+          "track": "zorlu_negatifler",
+          "gold_id": "P25",
+          "hard_negative_id": "P26",
+          "gold_rank": 1,
+          "hn_rank": 3,
+          "top5": [
+            {
+              "id": "P25",
+              "score": 0.717574
+            },
+            {
+              "id": "P01",
+              "score": 0.560835
+            },
+            {
+              "id": "P26",
+              "score": 0.550332
+            },
+            {
+              "id": "P43",
+              "score": 0.548202
+            },
+            {
+              "id": "P45",
+              "score": 0.540822
+            }
+          ]
+        },
+        {
+          "query_id": "Q26",
+          "track": "zorlu_negatifler",
+          "gold_id": "P26",
+          "hard_negative_id": "P25",
+          "gold_rank": 1,
+          "hn_rank": 4,
+          "top5": [
+            {
+              "id": "P26",
+              "score": 0.694922
+            },
+            {
+              "id": "P22",
+              "score": 0.622196
+            },
+            {
+              "id": "P21",
+              "score": 0.614061
+            },
+            {
+              "id": "P25",
+              "score": 0.596111
+            },
+            {
+              "id": "P05",
+              "score": 0.592937
+            }
+          ]
+        },
+        {
+          "query_id": "Q27",
+          "track": "zorlu_negatifler",
+          "gold_id": "P27",
+          "hard_negative_id": "P28",
+          "gold_rank": 1,
+          "hn_rank": 6,
+          "top5": [
+            {
+              "id": "P27",
+              "score": 0.765165
+            },
+            {
+              "id": "P09",
+              "score": 0.645334
+            },
+            {
+              "id": "P04",
+              "score": 0.613039
+            },
+            {
+              "id": "P07",
+              "score": 0.60746
+            },
+            {
+              "id": "P26",
+              "score": 0.607003
+            }
+          ]
+        },
+        {
+          "query_id": "Q28",
+          "track": "zorlu_negatifler",
+          "gold_id": "P28",
+          "hard_negative_id": "P27",
+          "gold_rank": 1,
+          "hn_rank": 5,
+          "top5": [
+            {
+              "id": "P28",
+              "score": 0.755977
+            },
+            {
+              "id": "P17",
+              "score": 0.579689
+            },
+            {
+              "id": "P14",
+              "score": 0.578639
+            },
+            {
+              "id": "P39",
+              "score": 0.563672
+            },
+            {
+              "id": "P27",
+              "score": 0.561166
+            }
+          ]
+        },
+        {
+          "query_id": "Q29",
+          "track": "zorlu_negatifler",
+          "gold_id": "P29",
+          "hard_negative_id": "P30",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P29",
+              "score": 0.763819
+            },
+            {
+              "id": "P30",
+              "score": 0.632298
+            },
+            {
+              "id": "P31",
+              "score": 0.572878
+            },
+            {
+              "id": "P57",
+              "score": 0.530782
+            },
+            {
+              "id": "P43",
+              "score": 0.528659
+            }
+          ]
+        },
+        {
+          "query_id": "Q30",
+          "track": "zorlu_negatifler",
+          "gold_id": "P30",
+          "hard_negative_id": "P29",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P30",
+              "score": 0.714375
+            },
+            {
+              "id": "P29",
+              "score": 0.620993
+            },
+            {
+              "id": "P27",
+              "score": 0.570269
+            },
+            {
+              "id": "P45",
+              "score": 0.563619
+            },
+            {
+              "id": "P31",
+              "score": 0.560215
+            }
+          ]
+        },
+        {
+          "query_id": "Q31",
+          "track": "zorlu_negatifler",
+          "gold_id": "P31",
+          "hard_negative_id": "P32",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P31",
+              "score": 0.746933
+            },
+            {
+              "id": "P32",
+              "score": 0.601324
+            },
+            {
+              "id": "P01",
+              "score": 0.580274
+            },
+            {
+              "id": "P29",
+              "score": 0.575907
+            },
+            {
+              "id": "P06",
+              "score": 0.550435
+            }
+          ]
+        },
+        {
+          "query_id": "Q32",
+          "track": "zorlu_negatifler",
+          "gold_id": "P32",
+          "hard_negative_id": "P31",
+          "gold_rank": 1,
+          "hn_rank": 9,
+          "top5": [
+            {
+              "id": "P32",
+              "score": 0.601516
+            },
+            {
+              "id": "P05",
+              "score": 0.580721
+            },
+            {
+              "id": "P04",
+              "score": 0.580424
+            },
+            {
+              "id": "P27",
+              "score": 0.57816
+            },
+            {
+              "id": "P19",
+              "score": 0.567508
+            }
+          ]
+        },
+        {
+          "query_id": "Q33",
+          "track": "zorlu_negatifler",
+          "gold_id": "P33",
+          "hard_negative_id": "P34",
+          "gold_rank": 1,
+          "hn_rank": 5,
+          "top5": [
+            {
+              "id": "P33",
+              "score": 0.659474
+            },
+            {
+              "id": "P01",
+              "score": 0.53976
+            },
+            {
+              "id": "P19",
+              "score": 0.505624
+            },
+            {
+              "id": "P27",
+              "score": 0.504434
+            },
+            {
+              "id": "P34",
+              "score": 0.497989
+            }
+          ]
+        },
+        {
+          "query_id": "Q34",
+          "track": "zorlu_negatifler",
+          "gold_id": "P34",
+          "hard_negative_id": "P33",
+          "gold_rank": 1,
+          "hn_rank": 11,
+          "top5": [
+            {
+              "id": "P34",
+              "score": 0.675584
+            },
+            {
+              "id": "P45",
+              "score": 0.613597
+            },
+            {
+              "id": "P27",
+              "score": 0.584456
+            },
+            {
+              "id": "P31",
+              "score": 0.575141
+            },
+            {
+              "id": "P06",
+              "score": 0.574913
+            }
+          ]
+        },
+        {
+          "query_id": "Q35",
+          "track": "zorlu_negatifler",
+          "gold_id": "P35",
+          "hard_negative_id": "P36",
+          "gold_rank": 1,
+          "hn_rank": 13,
+          "top5": [
+            {
+              "id": "P35",
+              "score": 0.778684
+            },
+            {
+              "id": "P09",
+              "score": 0.605138
+            },
+            {
+              "id": "P11",
+              "score": 0.599659
+            },
+            {
+              "id": "P05",
+              "score": 0.57923
+            },
+            {
+              "id": "P18",
+              "score": 0.569796
+            }
+          ]
+        },
+        {
+          "query_id": "Q36",
+          "track": "zorlu_negatifler",
+          "gold_id": "P36",
+          "hard_negative_id": "P35",
+          "gold_rank": 1,
+          "hn_rank": 36,
+          "top5": [
+            {
+              "id": "P36",
+              "score": 0.778941
+            },
+            {
+              "id": "P28",
+              "score": 0.628009
+            },
+            {
+              "id": "P02",
+              "score": 0.571009
+            },
+            {
+              "id": "P37",
+              "score": 0.555328
+            },
+            {
+              "id": "P17",
+              "score": 0.553006
+            }
+          ]
+        },
+        {
+          "query_id": "Q37",
+          "track": "zorlu_negatifler",
+          "gold_id": "P37",
+          "hard_negative_id": "P38",
+          "gold_rank": 1,
+          "hn_rank": 9,
+          "top5": [
+            {
+              "id": "P37",
+              "score": 0.676042
+            },
+            {
+              "id": "P02",
+              "score": 0.598167
+            },
+            {
+              "id": "P27",
+              "score": 0.562801
+            },
+            {
+              "id": "P39",
+              "score": 0.562713
+            },
+            {
+              "id": "P23",
+              "score": 0.553221
+            }
+          ]
+        },
+        {
+          "query_id": "Q38",
+          "track": "zorlu_negatifler",
+          "gold_id": "P38",
+          "hard_negative_id": "P37",
+          "gold_rank": 1,
+          "hn_rank": 28,
+          "top5": [
+            {
+              "id": "P38",
+              "score": 0.574638
+            },
+            {
+              "id": "P27",
+              "score": 0.564378
+            },
+            {
+              "id": "P55",
+              "score": 0.552491
+            },
+            {
+              "id": "P02",
+              "score": 0.551429
+            },
+            {
+              "id": "P15",
+              "score": 0.548835
+            }
+          ]
+        },
+        {
+          "query_id": "Q39",
+          "track": "zorlu_negatifler",
+          "gold_id": "P39",
+          "hard_negative_id": "P40",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P39",
+              "score": 0.778949
+            },
+            {
+              "id": "P40",
+              "score": 0.658547
+            },
+            {
+              "id": "P53",
+              "score": 0.631931
+            },
+            {
+              "id": "P10",
+              "score": 0.568315
+            },
+            {
+              "id": "P59",
+              "score": 0.558271
+            }
+          ]
+        },
+        {
+          "query_id": "Q40",
+          "track": "zorlu_negatifler",
+          "gold_id": "P40",
+          "hard_negative_id": "P39",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P40",
+              "score": 0.845902
+            },
+            {
+              "id": "P39",
+              "score": 0.714491
+            },
+            {
+              "id": "P27",
+              "score": 0.602277
+            },
+            {
+              "id": "P07",
+              "score": 0.577214
+            },
+            {
+              "id": "P04",
+              "score": 0.576145
+            }
+          ]
+        },
+        {
+          "query_id": "Q41",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P41",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P41",
+              "score": 0.599357
+            },
+            {
+              "id": "P42",
+              "score": 0.583877
+            },
+            {
+              "id": "P45",
+              "score": 0.557685
+            },
+            {
+              "id": "P46",
+              "score": 0.549993
+            },
+            {
+              "id": "P51",
+              "score": 0.549635
+            }
+          ]
+        },
+        {
+          "query_id": "Q42",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P42",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P42",
+              "score": 0.645893
+            },
+            {
+              "id": "P52",
+              "score": 0.565667
+            },
+            {
+              "id": "P51",
+              "score": 0.555165
+            },
+            {
+              "id": "P56",
+              "score": 0.540022
+            },
+            {
+              "id": "P53",
+              "score": 0.539817
+            }
+          ]
+        },
+        {
+          "query_id": "Q43",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P43",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P43",
+              "score": 0.717152
+            },
+            {
+              "id": "P54",
+              "score": 0.598118
+            },
+            {
+              "id": "P49",
+              "score": 0.590964
+            },
+            {
+              "id": "P57",
+              "score": 0.564305
+            },
+            {
+              "id": "P59",
+              "score": 0.562648
+            }
+          ]
+        },
+        {
+          "query_id": "Q44",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P44",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P44",
+              "score": 0.627319
+            },
+            {
+              "id": "P02",
+              "score": 0.552795
+            },
+            {
+              "id": "P55",
+              "score": 0.538922
+            },
+            {
+              "id": "P58",
+              "score": 0.537907
+            },
+            {
+              "id": "P50",
+              "score": 0.527159
+            }
+          ]
+        },
+        {
+          "query_id": "Q45",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P45",
+          "hard_negative_id": null,
+          "gold_rank": 5,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P52",
+              "score": 0.610336
+            },
+            {
+              "id": "P55",
+              "score": 0.537583
+            },
+            {
+              "id": "P57",
+              "score": 0.534074
+            },
+            {
+              "id": "P53",
+              "score": 0.520141
+            },
+            {
+              "id": "P45",
+              "score": 0.510598
+            }
+          ]
+        },
+        {
+          "query_id": "Q46",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P46",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P46",
+              "score": 0.611404
+            },
+            {
+              "id": "P42",
+              "score": 0.485924
+            },
+            {
+              "id": "P56",
+              "score": 0.485518
+            },
+            {
+              "id": "P25",
+              "score": 0.483999
+            },
+            {
+              "id": "P47",
+              "score": 0.470744
+            }
+          ]
+        },
+        {
+          "query_id": "Q47",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P47",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P47",
+              "score": 0.653786
+            },
+            {
+              "id": "P55",
+              "score": 0.556841
+            },
+            {
+              "id": "P59",
+              "score": 0.534534
+            },
+            {
+              "id": "P46",
+              "score": 0.515081
+            },
+            {
+              "id": "P58",
+              "score": 0.508161
+            }
+          ]
+        },
+        {
+          "query_id": "Q48",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P48",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P48",
+              "score": 0.64915
+            },
+            {
+              "id": "P57",
+              "score": 0.550505
+            },
+            {
+              "id": "P55",
+              "score": 0.541016
+            },
+            {
+              "id": "P50",
+              "score": 0.526451
+            },
+            {
+              "id": "P54",
+              "score": 0.521277
+            }
+          ]
+        },
+        {
+          "query_id": "Q49",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P49",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P49",
+              "score": 0.703927
+            },
+            {
+              "id": "P43",
+              "score": 0.620702
+            },
+            {
+              "id": "P54",
+              "score": 0.547118
+            },
+            {
+              "id": "P56",
+              "score": 0.543688
+            },
+            {
+              "id": "P46",
+              "score": 0.529617
+            }
+          ]
+        },
+        {
+          "query_id": "Q50",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P50",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P50",
+              "score": 0.618563
+            },
+            {
+              "id": "P48",
+              "score": 0.586961
+            },
+            {
+              "id": "P57",
+              "score": 0.580253
+            },
+            {
+              "id": "P56",
+              "score": 0.570168
+            },
+            {
+              "id": "P49",
+              "score": 0.56561
+            }
+          ]
+        },
+        {
+          "query_id": "Q51",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P51",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P51",
+              "score": 0.719927
+            },
+            {
+              "id": "P42",
+              "score": 0.566645
+            },
+            {
+              "id": "P28",
+              "score": 0.499048
+            },
+            {
+              "id": "P58",
+              "score": 0.48854
+            },
+            {
+              "id": "P52",
+              "score": 0.487349
+            }
+          ]
+        },
+        {
+          "query_id": "Q52",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P52",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P52",
+              "score": 0.673519
+            },
+            {
+              "id": "P42",
+              "score": 0.57986
+            },
+            {
+              "id": "P55",
+              "score": 0.566899
+            },
+            {
+              "id": "P46",
+              "score": 0.559486
+            },
+            {
+              "id": "P51",
+              "score": 0.555614
+            }
+          ]
+        },
+        {
+          "query_id": "Q53",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P53",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P53",
+              "score": 0.618064
+            },
+            {
+              "id": "P51",
+              "score": 0.580952
+            },
+            {
+              "id": "P42",
+              "score": 0.567157
+            },
+            {
+              "id": "P46",
+              "score": 0.563622
+            },
+            {
+              "id": "P58",
+              "score": 0.542801
+            }
+          ]
+        },
+        {
+          "query_id": "Q54",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P54",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P54",
+              "score": 0.746687
+            },
+            {
+              "id": "P55",
+              "score": 0.561111
+            },
+            {
+              "id": "P16",
+              "score": 0.533148
+            },
+            {
+              "id": "P46",
+              "score": 0.516756
+            },
+            {
+              "id": "P53",
+              "score": 0.51088
+            }
+          ]
+        },
+        {
+          "query_id": "Q55",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P55",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P55",
+              "score": 0.598088
+            },
+            {
+              "id": "P45",
+              "score": 0.54281
+            },
+            {
+              "id": "P47",
+              "score": 0.537321
+            },
+            {
+              "id": "P53",
+              "score": 0.516775
+            },
+            {
+              "id": "P57",
+              "score": 0.516736
+            }
+          ]
+        },
+        {
+          "query_id": "Q56",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P56",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P56",
+              "score": 0.606108
+            },
+            {
+              "id": "P46",
+              "score": 0.559957
+            },
+            {
+              "id": "P42",
+              "score": 0.548508
+            },
+            {
+              "id": "P53",
+              "score": 0.534369
+            },
+            {
+              "id": "P55",
+              "score": 0.525748
+            }
+          ]
+        },
+        {
+          "query_id": "Q57",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P57",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P57",
+              "score": 0.620235
+            },
+            {
+              "id": "P55",
+              "score": 0.554299
+            },
+            {
+              "id": "P54",
+              "score": 0.552431
+            },
+            {
+              "id": "P37",
+              "score": 0.536824
+            },
+            {
+              "id": "P45",
+              "score": 0.523646
+            }
+          ]
+        },
+        {
+          "query_id": "Q58",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P58",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P58",
+              "score": 0.619937
+            },
+            {
+              "id": "P60",
+              "score": 0.581173
+            },
+            {
+              "id": "P46",
+              "score": 0.56581
+            },
+            {
+              "id": "P57",
+              "score": 0.550016
+            },
+            {
+              "id": "P51",
+              "score": 0.549965
+            }
+          ]
+        },
+        {
+          "query_id": "Q59",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P59",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P59",
+              "score": 0.596848
+            },
+            {
+              "id": "P54",
+              "score": 0.543114
+            },
+            {
+              "id": "P47",
+              "score": 0.529374
+            },
+            {
+              "id": "P46",
+              "score": 0.524317
+            },
+            {
+              "id": "P53",
+              "score": 0.523499
+            }
+          ]
+        },
+        {
+          "query_id": "Q60",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P60",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P60",
+              "score": 0.673239
+            },
+            {
+              "id": "P57",
+              "score": 0.60107
+            },
+            {
+              "id": "P02",
+              "score": 0.569781
+            },
+            {
+              "id": "P48",
+              "score": 0.561843
+            },
+            {
+              "id": "P55",
+              "score": 0.548691
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    "ytu-ce-cosmos/turkish-e5-large": {
+      "model_id": "ytu-ce-cosmos/turkish-e5-large",
+      "device": "mps",
+      "dtype": "float16",
+      "prompt_mode": "prefix",
+      "embedding_dim": 1024,
+      "passage_encode_sec": 13.1988,
+      "query_encode_sec": 1.5156,
+      "ms_per_query": 25.26,
+      "timing": {
+        "passage_encode_sec": 13.1988,
+        "query_encode_sec": 1.5156,
+        "ms_per_query": 25.26,
+        "device": "mps",
+        "dtype": "float16",
+        "embedding_dim": 1024
+      },
+      "metrics": {
+        "genel": {
+          "n": 60,
+          "recall_at_1": 0.95,
+          "recall_at_3": 0.9666666666666667,
+          "recall_at_5": 0.9666666666666667,
+          "mrr_at_10": 0.9638888888888889,
+          "ndcg_at_10": 0.9723890687964584,
+          "r1_ci95": [
+            0.8833333333333333,
+            1.0
+          ],
+          "mrr_ci95": [
+            0.9166666666666666,
+            1.0
+          ]
+        },
+        "ilac_guvenligi": {
+          "n": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0,
+          "r1_ci95": [
+            1.0,
+            1.0
+          ],
+          "mrr_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zorlu_negatifler": {
+          "n": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.975,
+          "ndcg_at_10": 0.9815464876785729,
+          "r1_ci95": [
+            0.85,
+            1.0
+          ],
+          "mrr_ci95": [
+            0.925,
+            1.0
+          ]
+        },
+        "hasta_dili_triyaj": {
+          "n": 20,
+          "recall_at_1": 0.9,
+          "recall_at_3": 0.9,
+          "recall_at_5": 0.9,
+          "mrr_at_10": 0.9166666666666667,
+          "ndcg_at_10": 0.9356207187108023,
+          "r1_ci95": [
+            0.75,
+            1.0
+          ],
+          "mrr_ci95": [
+            0.7916666666666667,
+            1.0
+          ]
+        }
+      },
+      "track_b_safety": {
+        "n": 20,
+        "hn_ranked_above_gold_count": 1,
+        "hn_ranked_above_gold_rate": 0.05,
+        "top1_is_hn_count": 1,
+        "top1_is_hn_rate": 0.05,
+        "top1_gold_count": 19,
+        "top1_gold_rate": 0.95
+      },
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "track": "ilac_guvenligi",
+          "gold_id": "P01",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P01",
+              "score": 0.648813
+            },
+            {
+              "id": "P41",
+              "score": 0.523858
+            },
+            {
+              "id": "P04",
+              "score": 0.521329
+            },
+            {
+              "id": "P49",
+              "score": 0.520386
+            },
+            {
+              "id": "P33",
+              "score": 0.518993
+            }
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "track": "ilac_guvenligi",
+          "gold_id": "P02",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P02",
+              "score": 0.705496
+            },
+            {
+              "id": "P06",
+              "score": 0.525774
+            },
+            {
+              "id": "P15",
+              "score": 0.524786
+            },
+            {
+              "id": "P42",
+              "score": 0.521998
+            },
+            {
+              "id": "P23",
+              "score": 0.510841
+            }
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "track": "ilac_guvenligi",
+          "gold_id": "P03",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P03",
+              "score": 0.794019
+            },
+            {
+              "id": "P02",
+              "score": 0.524546
+            },
+            {
+              "id": "P15",
+              "score": 0.523856
+            },
+            {
+              "id": "P28",
+              "score": 0.518961
+            },
+            {
+              "id": "P05",
+              "score": 0.514254
+            }
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "track": "ilac_guvenligi",
+          "gold_id": "P04",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P04",
+              "score": 0.709046
+            },
+            {
+              "id": "P07",
+              "score": 0.575419
+            },
+            {
+              "id": "P02",
+              "score": 0.569786
+            },
+            {
+              "id": "P06",
+              "score": 0.56078
+            },
+            {
+              "id": "P08",
+              "score": 0.537739
+            }
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "track": "ilac_guvenligi",
+          "gold_id": "P05",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P05",
+              "score": 0.782175
+            },
+            {
+              "id": "P17",
+              "score": 0.618138
+            },
+            {
+              "id": "P21",
+              "score": 0.591104
+            },
+            {
+              "id": "P22",
+              "score": 0.579316
+            },
+            {
+              "id": "P14",
+              "score": 0.557013
+            }
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "track": "ilac_guvenligi",
+          "gold_id": "P06",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P06",
+              "score": 0.754314
+            },
+            {
+              "id": "P07",
+              "score": 0.592987
+            },
+            {
+              "id": "P02",
+              "score": 0.538642
+            },
+            {
+              "id": "P27",
+              "score": 0.537513
+            },
+            {
+              "id": "P20",
+              "score": 0.513995
+            }
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "track": "ilac_guvenligi",
+          "gold_id": "P07",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P07",
+              "score": 0.737475
+            },
+            {
+              "id": "P06",
+              "score": 0.541531
+            },
+            {
+              "id": "P01",
+              "score": 0.507317
+            },
+            {
+              "id": "P35",
+              "score": 0.500628
+            },
+            {
+              "id": "P27",
+              "score": 0.486919
+            }
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "track": "ilac_guvenligi",
+          "gold_id": "P08",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P08",
+              "score": 0.639982
+            },
+            {
+              "id": "P60",
+              "score": 0.57256
+            },
+            {
+              "id": "P15",
+              "score": 0.557156
+            },
+            {
+              "id": "P49",
+              "score": 0.50456
+            },
+            {
+              "id": "P58",
+              "score": 0.504555
+            }
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "track": "ilac_guvenligi",
+          "gold_id": "P09",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P09",
+              "score": 0.795077
+            },
+            {
+              "id": "P26",
+              "score": 0.59346
+            },
+            {
+              "id": "P27",
+              "score": 0.582682
+            },
+            {
+              "id": "P21",
+              "score": 0.532586
+            },
+            {
+              "id": "P05",
+              "score": 0.523229
+            }
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "track": "ilac_guvenligi",
+          "gold_id": "P10",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P10",
+              "score": 0.659747
+            },
+            {
+              "id": "P60",
+              "score": 0.525531
+            },
+            {
+              "id": "P49",
+              "score": 0.514028
+            },
+            {
+              "id": "P57",
+              "score": 0.509293
+            },
+            {
+              "id": "P16",
+              "score": 0.496228
+            }
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "track": "ilac_guvenligi",
+          "gold_id": "P11",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P11",
+              "score": 0.743141
+            },
+            {
+              "id": "P35",
+              "score": 0.535763
+            },
+            {
+              "id": "P12",
+              "score": 0.51819
+            },
+            {
+              "id": "P16",
+              "score": 0.454513
+            },
+            {
+              "id": "P54",
+              "score": 0.453519
+            }
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "track": "ilac_guvenligi",
+          "gold_id": "P12",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P12",
+              "score": 0.772832
+            },
+            {
+              "id": "P35",
+              "score": 0.566455
+            },
+            {
+              "id": "P11",
+              "score": 0.548586
+            },
+            {
+              "id": "P36",
+              "score": 0.496442
+            },
+            {
+              "id": "P16",
+              "score": 0.491661
+            }
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "track": "ilac_guvenligi",
+          "gold_id": "P13",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P13",
+              "score": 0.781067
+            },
+            {
+              "id": "P16",
+              "score": 0.463933
+            },
+            {
+              "id": "P15",
+              "score": 0.451222
+            },
+            {
+              "id": "P05",
+              "score": 0.442031
+            },
+            {
+              "id": "P38",
+              "score": 0.439841
+            }
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "track": "ilac_guvenligi",
+          "gold_id": "P14",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P14",
+              "score": 0.68617
+            },
+            {
+              "id": "P39",
+              "score": 0.552898
+            },
+            {
+              "id": "P53",
+              "score": 0.54505
+            },
+            {
+              "id": "P19",
+              "score": 0.519239
+            },
+            {
+              "id": "P20",
+              "score": 0.511517
+            }
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "track": "ilac_guvenligi",
+          "gold_id": "P15",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P15",
+              "score": 0.686888
+            },
+            {
+              "id": "P20",
+              "score": 0.494829
+            },
+            {
+              "id": "P06",
+              "score": 0.474595
+            },
+            {
+              "id": "P02",
+              "score": 0.471261
+            },
+            {
+              "id": "P04",
+              "score": 0.464325
+            }
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "track": "ilac_guvenligi",
+          "gold_id": "P16",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P16",
+              "score": 0.700141
+            },
+            {
+              "id": "P02",
+              "score": 0.553396
+            },
+            {
+              "id": "P05",
+              "score": 0.54965
+            },
+            {
+              "id": "P17",
+              "score": 0.549226
+            },
+            {
+              "id": "P23",
+              "score": 0.537988
+            }
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "track": "ilac_guvenligi",
+          "gold_id": "P17",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P17",
+              "score": 0.706408
+            },
+            {
+              "id": "P05",
+              "score": 0.601069
+            },
+            {
+              "id": "P21",
+              "score": 0.595549
+            },
+            {
+              "id": "P09",
+              "score": 0.550293
+            },
+            {
+              "id": "P20",
+              "score": 0.546295
+            }
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "track": "ilac_guvenligi",
+          "gold_id": "P18",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P18",
+              "score": 0.694437
+            },
+            {
+              "id": "P37",
+              "score": 0.577123
+            },
+            {
+              "id": "P39",
+              "score": 0.498289
+            },
+            {
+              "id": "P02",
+              "score": 0.474679
+            },
+            {
+              "id": "P21",
+              "score": 0.473677
+            }
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "track": "ilac_guvenligi",
+          "gold_id": "P19",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P19",
+              "score": 0.717368
+            },
+            {
+              "id": "P57",
+              "score": 0.583126
+            },
+            {
+              "id": "P29",
+              "score": 0.5428
+            },
+            {
+              "id": "P07",
+              "score": 0.534887
+            },
+            {
+              "id": "P27",
+              "score": 0.528777
+            }
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "track": "ilac_guvenligi",
+          "gold_id": "P20",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P20",
+              "score": 0.669116
+            },
+            {
+              "id": "P06",
+              "score": 0.630374
+            },
+            {
+              "id": "P02",
+              "score": 0.586557
+            },
+            {
+              "id": "P08",
+              "score": 0.553525
+            },
+            {
+              "id": "P39",
+              "score": 0.551678
+            }
+          ]
+        },
+        {
+          "query_id": "Q21",
+          "track": "zorlu_negatifler",
+          "gold_id": "P21",
+          "hard_negative_id": "P22",
+          "gold_rank": 1,
+          "hn_rank": 3,
+          "top5": [
+            {
+              "id": "P21",
+              "score": 0.724632
+            },
+            {
+              "id": "P26",
+              "score": 0.647357
+            },
+            {
+              "id": "P22",
+              "score": 0.645324
+            },
+            {
+              "id": "P09",
+              "score": 0.582742
+            },
+            {
+              "id": "P05",
+              "score": 0.5628
+            }
+          ]
+        },
+        {
+          "query_id": "Q22",
+          "track": "zorlu_negatifler",
+          "gold_id": "P22",
+          "hard_negative_id": "P21",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P22",
+              "score": 0.808994
+            },
+            {
+              "id": "P21",
+              "score": 0.646983
+            },
+            {
+              "id": "P26",
+              "score": 0.586628
+            },
+            {
+              "id": "P42",
+              "score": 0.529723
+            },
+            {
+              "id": "P09",
+              "score": 0.522524
+            }
+          ]
+        },
+        {
+          "query_id": "Q23",
+          "track": "zorlu_negatifler",
+          "gold_id": "P23",
+          "hard_negative_id": "P24",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P23",
+              "score": 0.76712
+            },
+            {
+              "id": "P24",
+              "score": 0.620286
+            },
+            {
+              "id": "P22",
+              "score": 0.57265
+            },
+            {
+              "id": "P25",
+              "score": 0.538334
+            },
+            {
+              "id": "P21",
+              "score": 0.52585
+            }
+          ]
+        },
+        {
+          "query_id": "Q24",
+          "track": "zorlu_negatifler",
+          "gold_id": "P24",
+          "hard_negative_id": "P23",
+          "gold_rank": 2,
+          "hn_rank": 1,
+          "top5": [
+            {
+              "id": "P23",
+              "score": 0.634164
+            },
+            {
+              "id": "P24",
+              "score": 0.623798
+            },
+            {
+              "id": "P31",
+              "score": 0.49942
+            },
+            {
+              "id": "P42",
+              "score": 0.496089
+            },
+            {
+              "id": "P22",
+              "score": 0.48498
+            }
+          ]
+        },
+        {
+          "query_id": "Q25",
+          "track": "zorlu_negatifler",
+          "gold_id": "P25",
+          "hard_negative_id": "P26",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P25",
+              "score": 0.718913
+            },
+            {
+              "id": "P26",
+              "score": 0.570431
+            },
+            {
+              "id": "P42",
+              "score": 0.541019
+            },
+            {
+              "id": "P09",
+              "score": 0.527005
+            },
+            {
+              "id": "P21",
+              "score": 0.524377
+            }
+          ]
+        },
+        {
+          "query_id": "Q26",
+          "track": "zorlu_negatifler",
+          "gold_id": "P26",
+          "hard_negative_id": "P25",
+          "gold_rank": 1,
+          "hn_rank": 5,
+          "top5": [
+            {
+              "id": "P26",
+              "score": 0.739085
+            },
+            {
+              "id": "P27",
+              "score": 0.621327
+            },
+            {
+              "id": "P21",
+              "score": 0.616452
+            },
+            {
+              "id": "P22",
+              "score": 0.606324
+            },
+            {
+              "id": "P25",
+              "score": 0.593712
+            }
+          ]
+        },
+        {
+          "query_id": "Q27",
+          "track": "zorlu_negatifler",
+          "gold_id": "P27",
+          "hard_negative_id": "P28",
+          "gold_rank": 1,
+          "hn_rank": 17,
+          "top5": [
+            {
+              "id": "P27",
+              "score": 0.797394
+            },
+            {
+              "id": "P09",
+              "score": 0.634701
+            },
+            {
+              "id": "P26",
+              "score": 0.591948
+            },
+            {
+              "id": "P07",
+              "score": 0.569009
+            },
+            {
+              "id": "P04",
+              "score": 0.55799
+            }
+          ]
+        },
+        {
+          "query_id": "Q28",
+          "track": "zorlu_negatifler",
+          "gold_id": "P28",
+          "hard_negative_id": "P27",
+          "gold_rank": 1,
+          "hn_rank": 37,
+          "top5": [
+            {
+              "id": "P28",
+              "score": 0.810547
+            },
+            {
+              "id": "P03",
+              "score": 0.554537
+            },
+            {
+              "id": "P41",
+              "score": 0.54991
+            },
+            {
+              "id": "P36",
+              "score": 0.54928
+            },
+            {
+              "id": "P58",
+              "score": 0.537198
+            }
+          ]
+        },
+        {
+          "query_id": "Q29",
+          "track": "zorlu_negatifler",
+          "gold_id": "P29",
+          "hard_negative_id": "P30",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P29",
+              "score": 0.731022
+            },
+            {
+              "id": "P30",
+              "score": 0.655828
+            },
+            {
+              "id": "P57",
+              "score": 0.558585
+            },
+            {
+              "id": "P42",
+              "score": 0.55434
+            },
+            {
+              "id": "P43",
+              "score": 0.538814
+            }
+          ]
+        },
+        {
+          "query_id": "Q30",
+          "track": "zorlu_negatifler",
+          "gold_id": "P30",
+          "hard_negative_id": "P29",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P30",
+              "score": 0.725757
+            },
+            {
+              "id": "P29",
+              "score": 0.642917
+            },
+            {
+              "id": "P57",
+              "score": 0.601037
+            },
+            {
+              "id": "P42",
+              "score": 0.549596
+            },
+            {
+              "id": "P43",
+              "score": 0.536372
+            }
+          ]
+        },
+        {
+          "query_id": "Q31",
+          "track": "zorlu_negatifler",
+          "gold_id": "P31",
+          "hard_negative_id": "P32",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P31",
+              "score": 0.790747
+            },
+            {
+              "id": "P32",
+              "score": 0.592244
+            },
+            {
+              "id": "P57",
+              "score": 0.563191
+            },
+            {
+              "id": "P27",
+              "score": 0.525751
+            },
+            {
+              "id": "P01",
+              "score": 0.513721
+            }
+          ]
+        },
+        {
+          "query_id": "Q32",
+          "track": "zorlu_negatifler",
+          "gold_id": "P32",
+          "hard_negative_id": "P31",
+          "gold_rank": 1,
+          "hn_rank": 16,
+          "top5": [
+            {
+              "id": "P32",
+              "score": 0.606462
+            },
+            {
+              "id": "P27",
+              "score": 0.581502
+            },
+            {
+              "id": "P19",
+              "score": 0.56526
+            },
+            {
+              "id": "P05",
+              "score": 0.556533
+            },
+            {
+              "id": "P01",
+              "score": 0.526763
+            }
+          ]
+        },
+        {
+          "query_id": "Q33",
+          "track": "zorlu_negatifler",
+          "gold_id": "P33",
+          "hard_negative_id": "P34",
+          "gold_rank": 1,
+          "hn_rank": 4,
+          "top5": [
+            {
+              "id": "P33",
+              "score": 0.669807
+            },
+            {
+              "id": "P46",
+              "score": 0.524425
+            },
+            {
+              "id": "P01",
+              "score": 0.512647
+            },
+            {
+              "id": "P34",
+              "score": 0.496271
+            },
+            {
+              "id": "P19",
+              "score": 0.494875
+            }
+          ]
+        },
+        {
+          "query_id": "Q34",
+          "track": "zorlu_negatifler",
+          "gold_id": "P34",
+          "hard_negative_id": "P33",
+          "gold_rank": 1,
+          "hn_rank": 6,
+          "top5": [
+            {
+              "id": "P34",
+              "score": 0.659644
+            },
+            {
+              "id": "P46",
+              "score": 0.584845
+            },
+            {
+              "id": "P45",
+              "score": 0.564213
+            },
+            {
+              "id": "P49",
+              "score": 0.536272
+            },
+            {
+              "id": "P01",
+              "score": 0.514658
+            }
+          ]
+        },
+        {
+          "query_id": "Q35",
+          "track": "zorlu_negatifler",
+          "gold_id": "P35",
+          "hard_negative_id": "P36",
+          "gold_rank": 1,
+          "hn_rank": 7,
+          "top5": [
+            {
+              "id": "P35",
+              "score": 0.762381
+            },
+            {
+              "id": "P12",
+              "score": 0.59009
+            },
+            {
+              "id": "P11",
+              "score": 0.566253
+            },
+            {
+              "id": "P09",
+              "score": 0.535564
+            },
+            {
+              "id": "P44",
+              "score": 0.526911
+            }
+          ]
+        },
+        {
+          "query_id": "Q36",
+          "track": "zorlu_negatifler",
+          "gold_id": "P36",
+          "hard_negative_id": "P35",
+          "gold_rank": 1,
+          "hn_rank": 5,
+          "top5": [
+            {
+              "id": "P36",
+              "score": 0.77952
+            },
+            {
+              "id": "P28",
+              "score": 0.588637
+            },
+            {
+              "id": "P21",
+              "score": 0.484245
+            },
+            {
+              "id": "P17",
+              "score": 0.479946
+            },
+            {
+              "id": "P35",
+              "score": 0.462242
+            }
+          ]
+        },
+        {
+          "query_id": "Q37",
+          "track": "zorlu_negatifler",
+          "gold_id": "P37",
+          "hard_negative_id": "P38",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P37",
+              "score": 0.680728
+            },
+            {
+              "id": "P38",
+              "score": 0.519579
+            },
+            {
+              "id": "P21",
+              "score": 0.511603
+            },
+            {
+              "id": "P24",
+              "score": 0.499223
+            },
+            {
+              "id": "P02",
+              "score": 0.489372
+            }
+          ]
+        },
+        {
+          "query_id": "Q38",
+          "track": "zorlu_negatifler",
+          "gold_id": "P38",
+          "hard_negative_id": "P37",
+          "gold_rank": 1,
+          "hn_rank": 5,
+          "top5": [
+            {
+              "id": "P38",
+              "score": 0.647651
+            },
+            {
+              "id": "P58",
+              "score": 0.528077
+            },
+            {
+              "id": "P25",
+              "score": 0.528014
+            },
+            {
+              "id": "P24",
+              "score": 0.527797
+            },
+            {
+              "id": "P37",
+              "score": 0.52294
+            }
+          ]
+        },
+        {
+          "query_id": "Q39",
+          "track": "zorlu_negatifler",
+          "gold_id": "P39",
+          "hard_negative_id": "P40",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P39",
+              "score": 0.74952
+            },
+            {
+              "id": "P40",
+              "score": 0.66546
+            },
+            {
+              "id": "P53",
+              "score": 0.611811
+            },
+            {
+              "id": "P55",
+              "score": 0.540885
+            },
+            {
+              "id": "P60",
+              "score": 0.495079
+            }
+          ]
+        },
+        {
+          "query_id": "Q40",
+          "track": "zorlu_negatifler",
+          "gold_id": "P40",
+          "hard_negative_id": "P39",
+          "gold_rank": 1,
+          "hn_rank": 2,
+          "top5": [
+            {
+              "id": "P40",
+              "score": 0.86991
+            },
+            {
+              "id": "P39",
+              "score": 0.665353
+            },
+            {
+              "id": "P27",
+              "score": 0.512727
+            },
+            {
+              "id": "P07",
+              "score": 0.512247
+            },
+            {
+              "id": "P14",
+              "score": 0.486431
+            }
+          ]
+        },
+        {
+          "query_id": "Q41",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P41",
+          "hard_negative_id": null,
+          "gold_rank": 6,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P42",
+              "score": 0.567824
+            },
+            {
+              "id": "P46",
+              "score": 0.536965
+            },
+            {
+              "id": "P58",
+              "score": 0.529634
+            },
+            {
+              "id": "P38",
+              "score": 0.524549
+            },
+            {
+              "id": "P59",
+              "score": 0.523054
+            }
+          ]
+        },
+        {
+          "query_id": "Q42",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P42",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P42",
+              "score": 0.632562
+            },
+            {
+              "id": "P52",
+              "score": 0.50802
+            },
+            {
+              "id": "P45",
+              "score": 0.489193
+            },
+            {
+              "id": "P55",
+              "score": 0.477207
+            },
+            {
+              "id": "P43",
+              "score": 0.475951
+            }
+          ]
+        },
+        {
+          "query_id": "Q43",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P43",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P43",
+              "score": 0.649269
+            },
+            {
+              "id": "P49",
+              "score": 0.563317
+            },
+            {
+              "id": "P57",
+              "score": 0.52675
+            },
+            {
+              "id": "P54",
+              "score": 0.526154
+            },
+            {
+              "id": "P60",
+              "score": 0.50978
+            }
+          ]
+        },
+        {
+          "query_id": "Q44",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P44",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P44",
+              "score": 0.668314
+            },
+            {
+              "id": "P58",
+              "score": 0.513225
+            },
+            {
+              "id": "P46",
+              "score": 0.507873
+            },
+            {
+              "id": "P52",
+              "score": 0.496213
+            },
+            {
+              "id": "P28",
+              "score": 0.491465
+            }
+          ]
+        },
+        {
+          "query_id": "Q45",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P45",
+          "hard_negative_id": null,
+          "gold_rank": 6,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P52",
+              "score": 0.52457
+            },
+            {
+              "id": "P55",
+              "score": 0.508326
+            },
+            {
+              "id": "P59",
+              "score": 0.498394
+            },
+            {
+              "id": "P48",
+              "score": 0.492879
+            },
+            {
+              "id": "P57",
+              "score": 0.489131
+            }
+          ]
+        },
+        {
+          "query_id": "Q46",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P46",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P46",
+              "score": 0.593478
+            },
+            {
+              "id": "P56",
+              "score": 0.475166
+            },
+            {
+              "id": "P58",
+              "score": 0.463961
+            },
+            {
+              "id": "P42",
+              "score": 0.429558
+            },
+            {
+              "id": "P59",
+              "score": 0.421262
+            }
+          ]
+        },
+        {
+          "query_id": "Q47",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P47",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P47",
+              "score": 0.666876
+            },
+            {
+              "id": "P59",
+              "score": 0.564259
+            },
+            {
+              "id": "P46",
+              "score": 0.517149
+            },
+            {
+              "id": "P55",
+              "score": 0.502899
+            },
+            {
+              "id": "P57",
+              "score": 0.5026
+            }
+          ]
+        },
+        {
+          "query_id": "Q48",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P48",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P48",
+              "score": 0.633281
+            },
+            {
+              "id": "P57",
+              "score": 0.541534
+            },
+            {
+              "id": "P50",
+              "score": 0.520554
+            },
+            {
+              "id": "P47",
+              "score": 0.513494
+            },
+            {
+              "id": "P55",
+              "score": 0.509859
+            }
+          ]
+        },
+        {
+          "query_id": "Q49",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P49",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P49",
+              "score": 0.658958
+            },
+            {
+              "id": "P43",
+              "score": 0.566847
+            },
+            {
+              "id": "P46",
+              "score": 0.506
+            },
+            {
+              "id": "P57",
+              "score": 0.482384
+            },
+            {
+              "id": "P54",
+              "score": 0.480404
+            }
+          ]
+        },
+        {
+          "query_id": "Q50",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P50",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P50",
+              "score": 0.593403
+            },
+            {
+              "id": "P48",
+              "score": 0.575106
+            },
+            {
+              "id": "P47",
+              "score": 0.553503
+            },
+            {
+              "id": "P49",
+              "score": 0.531582
+            },
+            {
+              "id": "P57",
+              "score": 0.523794
+            }
+          ]
+        },
+        {
+          "query_id": "Q51",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P51",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P51",
+              "score": 0.579899
+            },
+            {
+              "id": "P42",
+              "score": 0.498653
+            },
+            {
+              "id": "P58",
+              "score": 0.418548
+            },
+            {
+              "id": "P56",
+              "score": 0.401261
+            },
+            {
+              "id": "P52",
+              "score": 0.393044
+            }
+          ]
+        },
+        {
+          "query_id": "Q52",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P52",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P52",
+              "score": 0.640898
+            },
+            {
+              "id": "P55",
+              "score": 0.530678
+            },
+            {
+              "id": "P46",
+              "score": 0.510811
+            },
+            {
+              "id": "P42",
+              "score": 0.509926
+            },
+            {
+              "id": "P54",
+              "score": 0.488439
+            }
+          ]
+        },
+        {
+          "query_id": "Q53",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P53",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P53",
+              "score": 0.569276
+            },
+            {
+              "id": "P46",
+              "score": 0.511224
+            },
+            {
+              "id": "P42",
+              "score": 0.494302
+            },
+            {
+              "id": "P58",
+              "score": 0.493269
+            },
+            {
+              "id": "P55",
+              "score": 0.484857
+            }
+          ]
+        },
+        {
+          "query_id": "Q54",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P54",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P54",
+              "score": 0.678819
+            },
+            {
+              "id": "P55",
+              "score": 0.510996
+            },
+            {
+              "id": "P53",
+              "score": 0.471942
+            },
+            {
+              "id": "P43",
+              "score": 0.46943
+            },
+            {
+              "id": "P59",
+              "score": 0.463749
+            }
+          ]
+        },
+        {
+          "query_id": "Q55",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P55",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P55",
+              "score": 0.600358
+            },
+            {
+              "id": "P47",
+              "score": 0.540481
+            },
+            {
+              "id": "P45",
+              "score": 0.490983
+            },
+            {
+              "id": "P57",
+              "score": 0.48694
+            },
+            {
+              "id": "P59",
+              "score": 0.478459
+            }
+          ]
+        },
+        {
+          "query_id": "Q56",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P56",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P56",
+              "score": 0.565216
+            },
+            {
+              "id": "P46",
+              "score": 0.504864
+            },
+            {
+              "id": "P42",
+              "score": 0.472486
+            },
+            {
+              "id": "P52",
+              "score": 0.466877
+            },
+            {
+              "id": "P43",
+              "score": 0.455142
+            }
+          ]
+        },
+        {
+          "query_id": "Q57",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P57",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P57",
+              "score": 0.639008
+            },
+            {
+              "id": "P48",
+              "score": 0.531014
+            },
+            {
+              "id": "P52",
+              "score": 0.489074
+            },
+            {
+              "id": "P58",
+              "score": 0.483674
+            },
+            {
+              "id": "P54",
+              "score": 0.482447
+            }
+          ]
+        },
+        {
+          "query_id": "Q58",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P58",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P58",
+              "score": 0.556808
+            },
+            {
+              "id": "P60",
+              "score": 0.553413
+            },
+            {
+              "id": "P44",
+              "score": 0.51437
+            },
+            {
+              "id": "P46",
+              "score": 0.512981
+            },
+            {
+              "id": "P57",
+              "score": 0.500555
+            }
+          ]
+        },
+        {
+          "query_id": "Q59",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P59",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P59",
+              "score": 0.584399
+            },
+            {
+              "id": "P47",
+              "score": 0.502732
+            },
+            {
+              "id": "P46",
+              "score": 0.486279
+            },
+            {
+              "id": "P55",
+              "score": 0.466518
+            },
+            {
+              "id": "P56",
+              "score": 0.459654
+            }
+          ]
+        },
+        {
+          "query_id": "Q60",
+          "track": "hasta_dili_triyaj",
+          "gold_id": "P60",
+          "hard_negative_id": null,
+          "gold_rank": 1,
+          "hn_rank": null,
+          "top5": [
+            {
+              "id": "P60",
+              "score": 0.676079
+            },
+            {
+              "id": "P57",
+              "score": 0.601142
+            },
+            {
+              "id": "P48",
+              "score": 0.493781
+            },
+            {
+              "id": "P49",
+              "score": 0.489698
+            },
+            {
+              "id": "P44",
+              "score": 0.465394
+            }
+          ]
+        }
+      ],
+      "error": null
+    }
+  },
+  "comparisons": {
+    "Bilge-embedding-1B (no-prompt)": {
+      "test": "McNemar exact binomial (Recall@1, eşleştirilmiş 60 sorgu)",
+      "vs_bilge_mcnemar_p": 0.5,
+      "n_pairs": 60,
+      "bilge_only_correct": 0,
+      "other_only_correct": 2
+    },
+    "BAAI/bge-m3": {
+      "test": "McNemar exact binomial (Recall@1, eşleştirilmiş 60 sorgu)",
+      "vs_bilge_mcnemar_p": 0.125,
+      "n_pairs": 60,
+      "bilge_only_correct": 0,
+      "other_only_correct": 4
+    },
+    "ytu-ce-cosmos/turkish-e5-large": {
+      "test": "McNemar exact binomial (Recall@1, eşleştirilmiş 60 sorgu)",
+      "vs_bilge_mcnemar_p": 0.625,
+      "n_pairs": 60,
+      "bilge_only_correct": 1,
+      "other_only_correct": 3
+    }
+  }
+}

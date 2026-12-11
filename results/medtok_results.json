@@ -1,0 +1,1279 @@
+{
+  "input": "/Users/goktugozkan/.gemini/antigravity/scratch/bilge-clinical-eval/data/tr_medtok_corpus.json",
+  "subset_order": [
+    "ilac_kub_kt",
+    "klinik_epikriz",
+    "tibbi_terimler",
+    "hasta_dili",
+    "genel_turkce",
+    "tibbi_ortalama"
+  ],
+  "medical_subsets": [
+    "ilac_kub_kt",
+    "klinik_epikriz",
+    "tibbi_terimler",
+    "hasta_dili"
+  ],
+  "terms": [
+    "hiperkalemi",
+    "nefrotoksisite",
+    "rabdomiyoliz",
+    "trombositopeni",
+    "kontrendikasyon",
+    "hiponatremi",
+    "böbrek yetmezliğinde",
+    "antikoagülasyon",
+    "elektrokardiyografi",
+    "agranülositoz",
+    "laktik asidoz",
+    "kreatinin klirensi"
+  ],
+  "tokenizers": {
+    "Bilge-embedding-1B": {
+      "source": "local",
+      "status": "ok",
+      "error": null,
+      "subsets": {
+        "ilac_kub_kt": {
+          "total_words": 354,
+          "total_chars": 3145,
+          "total_tokens": 589,
+          "tokens_per_word": 1.6638,
+          "chars_per_token": 5.3396,
+          "savings_vs_gpt4_pct": 49.44
+        },
+        "klinik_epikriz": {
+          "total_words": 394,
+          "total_chars": 3214,
+          "total_tokens": 596,
+          "tokens_per_word": 1.5127,
+          "chars_per_token": 5.3926,
+          "savings_vs_gpt4_pct": 51.23
+        },
+        "tibbi_terimler": {
+          "total_words": 217,
+          "total_chars": 1586,
+          "total_tokens": 465,
+          "tokens_per_word": 2.1429,
+          "chars_per_token": 3.4108,
+          "savings_vs_gpt4_pct": 34.51
+        },
+        "hasta_dili": {
+          "total_words": 302,
+          "total_chars": 2168,
+          "total_tokens": 458,
+          "tokens_per_word": 1.5166,
+          "chars_per_token": 4.7336,
+          "savings_vs_gpt4_pct": 50.65
+        },
+        "genel_turkce": {
+          "total_words": 305,
+          "total_chars": 2358,
+          "total_tokens": 382,
+          "tokens_per_word": 1.2525,
+          "chars_per_token": 6.1728,
+          "savings_vs_gpt4_pct": 59.14
+        },
+        "tibbi_ortalama": {
+          "total_words": 1267,
+          "total_chars": 10113,
+          "total_tokens": 2108,
+          "tokens_per_word": 1.6638,
+          "chars_per_token": 4.7974,
+          "savings_vs_gpt4_pct": 47.63
+        }
+      },
+      "term_splits": {
+        "hiperkalemi": {
+          "parts": 4,
+          "tokens": [
+            "hip",
+            "erk",
+            "al",
+            "emi"
+          ]
+        },
+        "nefrotoksisite": {
+          "parts": 5,
+          "tokens": [
+            "nef",
+            "rot",
+            "ok",
+            "sis",
+            "ite"
+          ]
+        },
+        "rabdomiyoliz": {
+          "parts": 4,
+          "tokens": [
+            "rab",
+            "dom",
+            "iy",
+            "oliz"
+          ]
+        },
+        "trombositopeni": {
+          "parts": 5,
+          "tokens": [
+            "t",
+            "romb",
+            "osit",
+            "op",
+            "eni"
+          ]
+        },
+        "kontrendikasyon": {
+          "parts": 4,
+          "tokens": [
+            "kon",
+            "tr",
+            "endik",
+            "asyon"
+          ]
+        },
+        "hiponatremi": {
+          "parts": 4,
+          "tokens": [
+            "hip",
+            "on",
+            "atre",
+            "mi"
+          ]
+        },
+        "böbrek yetmezliğinde": {
+          "parts": 4,
+          "tokens": [
+            "bö",
+            "brek",
+            "yetmez",
+            "liğinde"
+          ]
+        },
+        "antikoagülasyon": {
+          "parts": 4,
+          "tokens": [
+            "antik",
+            "o",
+            "ag",
+            "ülasyon"
+          ]
+        },
+        "elektrokardiyografi": {
+          "parts": 4,
+          "tokens": [
+            "elekt",
+            "rok",
+            "ardiy",
+            "ografi"
+          ]
+        },
+        "agranülositoz": {
+          "parts": 5,
+          "tokens": [
+            "ag",
+            "ran",
+            "ül",
+            "osit",
+            "oz"
+          ]
+        },
+        "laktik asidoz": {
+          "parts": 4,
+          "tokens": [
+            "lak",
+            "tik",
+            "asid",
+            "oz"
+          ]
+        },
+        "kreatinin klirensi": {
+          "parts": 6,
+          "tokens": [
+            "k",
+            "reat",
+            "inin",
+            "kl",
+            "ir",
+            "ensi"
+          ]
+        }
+      }
+    },
+    "Bilge-9B-base": {
+      "source": "risorc/risorc-Bilge-9B-MLX-4bit",
+      "status": "ok",
+      "error": null,
+      "subsets": {
+        "ilac_kub_kt": {
+          "total_words": 354,
+          "total_chars": 3145,
+          "total_tokens": 589,
+          "tokens_per_word": 1.6638,
+          "chars_per_token": 5.3396,
+          "savings_vs_gpt4_pct": 49.44
+        },
+        "klinik_epikriz": {
+          "total_words": 394,
+          "total_chars": 3214,
+          "total_tokens": 596,
+          "tokens_per_word": 1.5127,
+          "chars_per_token": 5.3926,
+          "savings_vs_gpt4_pct": 51.23
+        },
+        "tibbi_terimler": {
+          "total_words": 217,
+          "total_chars": 1586,
+          "total_tokens": 465,
+          "tokens_per_word": 2.1429,
+          "chars_per_token": 3.4108,
+          "savings_vs_gpt4_pct": 34.51
+        },
+        "hasta_dili": {
+          "total_words": 302,
+          "total_chars": 2168,
+          "total_tokens": 458,
+          "tokens_per_word": 1.5166,
+          "chars_per_token": 4.7336,
+          "savings_vs_gpt4_pct": 50.65
+        },
+        "genel_turkce": {
+          "total_words": 305,
+          "total_chars": 2358,
+          "total_tokens": 382,
+          "tokens_per_word": 1.2525,
+          "chars_per_token": 6.1728,
+          "savings_vs_gpt4_pct": 59.14
+        },
+        "tibbi_ortalama": {
+          "total_words": 1267,
+          "total_chars": 10113,
+          "total_tokens": 2108,
+          "tokens_per_word": 1.6638,
+          "chars_per_token": 4.7974,
+          "savings_vs_gpt4_pct": 47.63
+        }
+      },
+      "term_splits": {
+        "hiperkalemi": {
+          "parts": 4,
+          "tokens": [
+            "hip",
+            "erk",
+            "al",
+            "emi"
+          ]
+        },
+        "nefrotoksisite": {
+          "parts": 5,
+          "tokens": [
+            "nef",
+            "rot",
+            "ok",
+            "sis",
+            "ite"
+          ]
+        },
+        "rabdomiyoliz": {
+          "parts": 4,
+          "tokens": [
+            "rab",
+            "dom",
+            "iy",
+            "oliz"
+          ]
+        },
+        "trombositopeni": {
+          "parts": 5,
+          "tokens": [
+            "t",
+            "romb",
+            "osit",
+            "op",
+            "eni"
+          ]
+        },
+        "kontrendikasyon": {
+          "parts": 4,
+          "tokens": [
+            "kon",
+            "tr",
+            "endik",
+            "asyon"
+          ]
+        },
+        "hiponatremi": {
+          "parts": 4,
+          "tokens": [
+            "hip",
+            "on",
+            "atre",
+            "mi"
+          ]
+        },
+        "böbrek yetmezliğinde": {
+          "parts": 4,
+          "tokens": [
+            "bö",
+            "brek",
+            "yetmez",
+            "liğinde"
+          ]
+        },
+        "antikoagülasyon": {
+          "parts": 4,
+          "tokens": [
+            "antik",
+            "o",
+            "ag",
+            "ülasyon"
+          ]
+        },
+        "elektrokardiyografi": {
+          "parts": 4,
+          "tokens": [
+            "elekt",
+            "rok",
+            "ardiy",
+            "ografi"
+          ]
+        },
+        "agranülositoz": {
+          "parts": 5,
+          "tokens": [
+            "ag",
+            "ran",
+            "ül",
+            "osit",
+            "oz"
+          ]
+        },
+        "laktik asidoz": {
+          "parts": 4,
+          "tokens": [
+            "lak",
+            "tik",
+            "asid",
+            "oz"
+          ]
+        },
+        "kreatinin klirensi": {
+          "parts": 6,
+          "tokens": [
+            "k",
+            "reat",
+            "inin",
+            "kl",
+            "ir",
+            "ensi"
+          ]
+        }
+      }
+    },
+    "Gemma-3 (Bilge-27B ailesi)": {
+      "source": "unsloth/gemma-3-27b-it",
+      "status": "ok",
+      "error": null,
+      "subsets": {
+        "ilac_kub_kt": {
+          "total_words": 354,
+          "total_chars": 3145,
+          "total_tokens": 839,
+          "tokens_per_word": 2.3701,
+          "chars_per_token": 3.7485,
+          "savings_vs_gpt4_pct": 27.98
+        },
+        "klinik_epikriz": {
+          "total_words": 394,
+          "total_chars": 3214,
+          "total_tokens": 895,
+          "tokens_per_word": 2.2716,
+          "chars_per_token": 3.5911,
+          "savings_vs_gpt4_pct": 26.76
+        },
+        "tibbi_terimler": {
+          "total_words": 217,
+          "total_chars": 1586,
+          "total_tokens": 632,
+          "tokens_per_word": 2.9124,
+          "chars_per_token": 2.5095,
+          "savings_vs_gpt4_pct": 10.99
+        },
+        "hasta_dili": {
+          "total_words": 302,
+          "total_chars": 2168,
+          "total_tokens": 659,
+          "tokens_per_word": 2.1821,
+          "chars_per_token": 3.2898,
+          "savings_vs_gpt4_pct": 28.99
+        },
+        "genel_turkce": {
+          "total_words": 305,
+          "total_chars": 2358,
+          "total_tokens": 636,
+          "tokens_per_word": 2.0852,
+          "chars_per_token": 3.7075,
+          "savings_vs_gpt4_pct": 31.98
+        },
+        "tibbi_ortalama": {
+          "total_words": 1267,
+          "total_chars": 10113,
+          "total_tokens": 3025,
+          "tokens_per_word": 2.3875,
+          "chars_per_token": 3.3431,
+          "savings_vs_gpt4_pct": 24.84
+        }
+      },
+      "term_splits": {
+        "hiperkalemi": {
+          "parts": 4,
+          "tokens": [
+            "hi",
+            "per",
+            "kal",
+            "emi"
+          ]
+        },
+        "nefrotoksisite": {
+          "parts": 6,
+          "tokens": [
+            "ne",
+            "f",
+            "rot",
+            "ok",
+            "sis",
+            "ite"
+          ]
+        },
+        "rabdomiyoliz": {
+          "parts": 5,
+          "tokens": [
+            "rab",
+            "dom",
+            "iy",
+            "ol",
+            "iz"
+          ]
+        },
+        "trombositopeni": {
+          "parts": 5,
+          "tokens": [
+            "t",
+            "romb",
+            "osit",
+            "open",
+            "i"
+          ]
+        },
+        "kontrendikasyon": {
+          "parts": 4,
+          "tokens": [
+            "kont",
+            "rend",
+            "ik",
+            "asyon"
+          ]
+        },
+        "hiponatremi": {
+          "parts": 4,
+          "tokens": [
+            "hip",
+            "on",
+            "atre",
+            "mi"
+          ]
+        },
+        "böbrek yetmezliğinde": {
+          "parts": 7,
+          "tokens": [
+            "bö",
+            "bre",
+            "k",
+            "yet",
+            "mez",
+            "li",
+            "ğinde"
+          ]
+        },
+        "antikoagülasyon": {
+          "parts": 6,
+          "tokens": [
+            "ant",
+            "iko",
+            "ag",
+            "ü",
+            "las",
+            "yon"
+          ]
+        },
+        "elektrokardiyografi": {
+          "parts": 5,
+          "tokens": [
+            "elekt",
+            "rok",
+            "ard",
+            "iy",
+            "ografi"
+          ]
+        },
+        "agranülositoz": {
+          "parts": 5,
+          "tokens": [
+            "ag",
+            "ran",
+            "ül",
+            "osito",
+            "z"
+          ]
+        },
+        "laktik asidoz": {
+          "parts": 6,
+          "tokens": [
+            "l",
+            "akt",
+            "ik",
+            "as",
+            "ido",
+            "z"
+          ]
+        },
+        "kreatinin klirensi": {
+          "parts": 7,
+          "tokens": [
+            "k",
+            "reat",
+            "inin",
+            "kl",
+            "ire",
+            "ns",
+            "i"
+          ]
+        }
+      }
+    },
+    "Qwen3-8B": {
+      "source": "Qwen/Qwen3-8B-Base",
+      "status": "ok",
+      "error": null,
+      "subsets": {
+        "ilac_kub_kt": {
+          "total_words": 354,
+          "total_chars": 3145,
+          "total_tokens": 1032,
+          "tokens_per_word": 2.9153,
+          "chars_per_token": 3.0475,
+          "savings_vs_gpt4_pct": 11.42
+        },
+        "klinik_epikriz": {
+          "total_words": 394,
+          "total_chars": 3214,
+          "total_tokens": 1069,
+          "tokens_per_word": 2.7132,
+          "chars_per_token": 3.0065,
+          "savings_vs_gpt4_pct": 12.52
+        },
+        "tibbi_terimler": {
+          "total_words": 217,
+          "total_chars": 1586,
+          "total_tokens": 703,
+          "tokens_per_word": 3.2396,
+          "chars_per_token": 2.256,
+          "savings_vs_gpt4_pct": 0.99
+        },
+        "hasta_dili": {
+          "total_words": 302,
+          "total_chars": 2168,
+          "total_tokens": 786,
+          "tokens_per_word": 2.6026,
+          "chars_per_token": 2.7583,
+          "savings_vs_gpt4_pct": 15.3
+        },
+        "genel_turkce": {
+          "total_words": 305,
+          "total_chars": 2358,
+          "total_tokens": 775,
+          "tokens_per_word": 2.541,
+          "chars_per_token": 3.0426,
+          "savings_vs_gpt4_pct": 17.11
+        },
+        "tibbi_ortalama": {
+          "total_words": 1267,
+          "total_chars": 10113,
+          "total_tokens": 3590,
+          "tokens_per_word": 2.8335,
+          "chars_per_token": 2.817,
+          "savings_vs_gpt4_pct": 10.81
+        }
+      },
+      "term_splits": {
+        "hiperkalemi": {
+          "parts": 4,
+          "tokens": [
+            "hip",
+            "erk",
+            "ale",
+            "mi"
+          ]
+        },
+        "nefrotoksisite": {
+          "parts": 6,
+          "tokens": [
+            "ne",
+            "f",
+            "rot",
+            "ok",
+            "sis",
+            "ite"
+          ]
+        },
+        "rabdomiyoliz": {
+          "parts": 5,
+          "tokens": [
+            "rab",
+            "dom",
+            "iy",
+            "ol",
+            "iz"
+          ]
+        },
+        "trombositopeni": {
+          "parts": 6,
+          "tokens": [
+            "t",
+            "rom",
+            "b",
+            "osit",
+            "open",
+            "i"
+          ]
+        },
+        "kontrendikasyon": {
+          "parts": 5,
+          "tokens": [
+            "kont",
+            "rend",
+            "ik",
+            "asy",
+            "on"
+          ]
+        },
+        "hiponatremi": {
+          "parts": 5,
+          "tokens": [
+            "hip",
+            "on",
+            "at",
+            "rem",
+            "i"
+          ]
+        },
+        "böbrek yetmezliğinde": {
+          "parts": 6,
+          "tokens": [
+            "bö",
+            "bre",
+            "k",
+            "yet",
+            "mez",
+            "liğinde"
+          ]
+        },
+        "antikoagülasyon": {
+          "parts": 6,
+          "tokens": [
+            "ant",
+            "iko",
+            "ag",
+            "ül",
+            "asy",
+            "on"
+          ]
+        },
+        "elektrokardiyografi": {
+          "parts": 7,
+          "tokens": [
+            "ele",
+            "kt",
+            "rok",
+            "ard",
+            "iy",
+            "ogra",
+            "fi"
+          ]
+        },
+        "agranülositoz": {
+          "parts": 6,
+          "tokens": [
+            "ag",
+            "ran",
+            "ü",
+            "los",
+            "ito",
+            "z"
+          ]
+        },
+        "laktik asidoz": {
+          "parts": 6,
+          "tokens": [
+            "l",
+            "akt",
+            "ik",
+            "as",
+            "ido",
+            "z"
+          ]
+        },
+        "kreatinin klirensi": {
+          "parts": 7,
+          "tokens": [
+            "k",
+            "reat",
+            "inin",
+            "kl",
+            "ire",
+            "ns",
+            "i"
+          ]
+        }
+      }
+    },
+    "BGE-m3": {
+      "source": "BAAI/bge-m3",
+      "status": "ok",
+      "error": null,
+      "subsets": {
+        "ilac_kub_kt": {
+          "total_words": 354,
+          "total_chars": 3145,
+          "total_tokens": 787,
+          "tokens_per_word": 2.2232,
+          "chars_per_token": 3.9962,
+          "savings_vs_gpt4_pct": 32.45
+        },
+        "klinik_epikriz": {
+          "total_words": 394,
+          "total_chars": 3214,
+          "total_tokens": 823,
+          "tokens_per_word": 2.0888,
+          "chars_per_token": 3.9052,
+          "savings_vs_gpt4_pct": 32.65
+        },
+        "tibbi_terimler": {
+          "total_words": 217,
+          "total_chars": 1586,
+          "total_tokens": 548,
+          "tokens_per_word": 2.5253,
+          "chars_per_token": 2.8942,
+          "savings_vs_gpt4_pct": 22.82
+        },
+        "hasta_dili": {
+          "total_words": 302,
+          "total_chars": 2168,
+          "total_tokens": 593,
+          "tokens_per_word": 1.9636,
+          "chars_per_token": 3.656,
+          "savings_vs_gpt4_pct": 36.1
+        },
+        "genel_turkce": {
+          "total_words": 305,
+          "total_chars": 2358,
+          "total_tokens": 492,
+          "tokens_per_word": 1.6131,
+          "chars_per_token": 4.7927,
+          "savings_vs_gpt4_pct": 47.38
+        },
+        "tibbi_ortalama": {
+          "total_words": 1267,
+          "total_chars": 10113,
+          "total_tokens": 2751,
+          "tokens_per_word": 2.1713,
+          "chars_per_token": 3.6761,
+          "savings_vs_gpt4_pct": 31.65
+        }
+      },
+      "term_splits": {
+        "hiperkalemi": {
+          "parts": 3,
+          "tokens": [
+            "hiper",
+            "kale",
+            "mi"
+          ]
+        },
+        "nefrotoksisite": {
+          "parts": 4,
+          "tokens": [
+            "nef",
+            "rot",
+            "oksi",
+            "site"
+          ]
+        },
+        "rabdomiyoliz": {
+          "parts": 4,
+          "tokens": [
+            "rab",
+            "dom",
+            "iyo",
+            "liz"
+          ]
+        },
+        "trombositopeni": {
+          "parts": 4,
+          "tokens": [
+            "trombo",
+            "sit",
+            "open",
+            "i"
+          ]
+        },
+        "kontrendikasyon": {
+          "parts": 4,
+          "tokens": [
+            "kontr",
+            "en",
+            "dik",
+            "asyon"
+          ]
+        },
+        "hiponatremi": {
+          "parts": 4,
+          "tokens": [
+            "hipo",
+            "na",
+            "trem",
+            "i"
+          ]
+        },
+        "böbrek yetmezliğinde": {
+          "parts": 5,
+          "tokens": [
+            "bö",
+            "brek",
+            "yet",
+            "mez",
+            "liğinde"
+          ]
+        },
+        "antikoagülasyon": {
+          "parts": 4,
+          "tokens": [
+            "anti",
+            "koa",
+            "gül",
+            "asyon"
+          ]
+        },
+        "elektrokardiyografi": {
+          "parts": 4,
+          "tokens": [
+            "elektro",
+            "kar",
+            "diyo",
+            "grafi"
+          ]
+        },
+        "agranülositoz": {
+          "parts": 5,
+          "tokens": [
+            "agra",
+            "nü",
+            "los",
+            "ito",
+            "z"
+          ]
+        },
+        "laktik asidoz": {
+          "parts": 5,
+          "tokens": [
+            "lak",
+            "tik",
+            "as",
+            "ido",
+            "z"
+          ]
+        },
+        "kreatinin klirensi": {
+          "parts": 6,
+          "tokens": [
+            "krea",
+            "t",
+            "inin",
+            "kli",
+            "ren",
+            "si"
+          ]
+        }
+      }
+    },
+    "GPT-4o (o200k)": {
+      "source": "tiktoken:o200k_base",
+      "status": "ok",
+      "error": null,
+      "subsets": {
+        "ilac_kub_kt": {
+          "total_words": 354,
+          "total_chars": 3145,
+          "total_tokens": 886,
+          "tokens_per_word": 2.5028,
+          "chars_per_token": 3.5497,
+          "savings_vs_gpt4_pct": 23.95
+        },
+        "klinik_epikriz": {
+          "total_words": 394,
+          "total_chars": 3214,
+          "total_tokens": 940,
+          "tokens_per_word": 2.3858,
+          "chars_per_token": 3.4191,
+          "savings_vs_gpt4_pct": 23.08
+        },
+        "tibbi_terimler": {
+          "total_words": 217,
+          "total_chars": 1586,
+          "total_tokens": 627,
+          "tokens_per_word": 2.8894,
+          "chars_per_token": 2.5295,
+          "savings_vs_gpt4_pct": 11.69
+        },
+        "hasta_dili": {
+          "total_words": 302,
+          "total_chars": 2168,
+          "total_tokens": 685,
+          "tokens_per_word": 2.2682,
+          "chars_per_token": 3.165,
+          "savings_vs_gpt4_pct": 26.19
+        },
+        "genel_turkce": {
+          "total_words": 305,
+          "total_chars": 2358,
+          "total_tokens": 671,
+          "tokens_per_word": 2.2,
+          "chars_per_token": 3.5142,
+          "savings_vs_gpt4_pct": 28.24
+        },
+        "tibbi_ortalama": {
+          "total_words": 1267,
+          "total_chars": 10113,
+          "total_tokens": 3138,
+          "tokens_per_word": 2.4767,
+          "chars_per_token": 3.2228,
+          "savings_vs_gpt4_pct": 22.04
+        }
+      },
+      "term_splits": {
+        "hiperkalemi": {
+          "parts": 4,
+          "tokens": [
+            "hip",
+            "erk",
+            "al",
+            "emi"
+          ]
+        },
+        "nefrotoksisite": {
+          "parts": 4,
+          "tokens": [
+            "nef",
+            "rot",
+            "oks",
+            "isite"
+          ]
+        },
+        "rabdomiyoliz": {
+          "parts": 5,
+          "tokens": [
+            "rab",
+            "dom",
+            "iy",
+            "ol",
+            "iz"
+          ]
+        },
+        "trombositopeni": {
+          "parts": 5,
+          "tokens": [
+            "t",
+            "romb",
+            "osit",
+            "open",
+            "i"
+          ]
+        },
+        "kontrendikasyon": {
+          "parts": 4,
+          "tokens": [
+            "kon",
+            "trend",
+            "ik",
+            "asyon"
+          ]
+        },
+        "hiponatremi": {
+          "parts": 5,
+          "tokens": [
+            "hip",
+            "on",
+            "at",
+            "rem",
+            "i"
+          ]
+        },
+        "böbrek yetmezliğinde": {
+          "parts": 8,
+          "tokens": [
+            "b",
+            "ö",
+            "bre",
+            "k",
+            "yet",
+            "mez",
+            "li",
+            "ğinde"
+          ]
+        },
+        "antikoagülasyon": {
+          "parts": 5,
+          "tokens": [
+            "ant",
+            "iko",
+            "ag",
+            "ül",
+            "asyon"
+          ]
+        },
+        "elektrokardiyografi": {
+          "parts": 6,
+          "tokens": [
+            "ele",
+            "kt",
+            "rok",
+            "ard",
+            "iy",
+            "ografi"
+          ]
+        },
+        "agranülositoz": {
+          "parts": 6,
+          "tokens": [
+            "ag",
+            "ran",
+            "ü",
+            "los",
+            "ito",
+            "z"
+          ]
+        },
+        "laktik asidoz": {
+          "parts": 6,
+          "tokens": [
+            "l",
+            "akt",
+            "ik",
+            "as",
+            "ido",
+            "z"
+          ]
+        },
+        "kreatinin klirensi": {
+          "parts": 6,
+          "tokens": [
+            "k",
+            "reat",
+            "inin",
+            "kl",
+            "ir",
+            "ensi"
+          ]
+        }
+      }
+    },
+    "GPT-4 (cl100k)": {
+      "source": "tiktoken:cl100k_base",
+      "status": "ok",
+      "error": null,
+      "subsets": {
+        "ilac_kub_kt": {
+          "total_words": 354,
+          "total_chars": 3145,
+          "total_tokens": 1165,
+          "tokens_per_word": 3.291,
+          "chars_per_token": 2.6996,
+          "savings_vs_gpt4_pct": 0.0
+        },
+        "klinik_epikriz": {
+          "total_words": 394,
+          "total_chars": 3214,
+          "total_tokens": 1222,
+          "tokens_per_word": 3.1015,
+          "chars_per_token": 2.6301,
+          "savings_vs_gpt4_pct": 0.0
+        },
+        "tibbi_terimler": {
+          "total_words": 217,
+          "total_chars": 1586,
+          "total_tokens": 710,
+          "tokens_per_word": 3.2719,
+          "chars_per_token": 2.2338,
+          "savings_vs_gpt4_pct": 0.0
+        },
+        "hasta_dili": {
+          "total_words": 302,
+          "total_chars": 2168,
+          "total_tokens": 928,
+          "tokens_per_word": 3.0728,
+          "chars_per_token": 2.3362,
+          "savings_vs_gpt4_pct": 0.0
+        },
+        "genel_turkce": {
+          "total_words": 305,
+          "total_chars": 2358,
+          "total_tokens": 935,
+          "tokens_per_word": 3.0656,
+          "chars_per_token": 2.5219,
+          "savings_vs_gpt4_pct": 0.0
+        },
+        "tibbi_ortalama": {
+          "total_words": 1267,
+          "total_chars": 10113,
+          "total_tokens": 4025,
+          "tokens_per_word": 3.1768,
+          "chars_per_token": 2.5125,
+          "savings_vs_gpt4_pct": 0.0
+        }
+      },
+      "term_splits": {
+        "hiperkalemi": {
+          "parts": 4,
+          "tokens": [
+            "hip",
+            "erk",
+            "ale",
+            "mi"
+          ]
+        },
+        "nefrotoksisite": {
+          "parts": 6,
+          "tokens": [
+            "ne",
+            "f",
+            "rot",
+            "ok",
+            "sis",
+            "ite"
+          ]
+        },
+        "rabdomiyoliz": {
+          "parts": 5,
+          "tokens": [
+            "rab",
+            "dom",
+            "iy",
+            "ol",
+            "iz"
+          ]
+        },
+        "trombositopeni": {
+          "parts": 6,
+          "tokens": [
+            "t",
+            "rom",
+            "b",
+            "osit",
+            "open",
+            "i"
+          ]
+        },
+        "kontrendikasyon": {
+          "parts": 5,
+          "tokens": [
+            "kont",
+            "rend",
+            "ik",
+            "asy",
+            "on"
+          ]
+        },
+        "hiponatremi": {
+          "parts": 5,
+          "tokens": [
+            "hip",
+            "on",
+            "at",
+            "rem",
+            "i"
+          ]
+        },
+        "böbrek yetmezliğinde": {
+          "parts": 9,
+          "tokens": [
+            "b",
+            "ö",
+            "bre",
+            "k",
+            "yet",
+            "mez",
+            "li",
+            "ğ",
+            "inde"
+          ]
+        },
+        "antikoagülasyon": {
+          "parts": 6,
+          "tokens": [
+            "ant",
+            "iko",
+            "ag",
+            "ül",
+            "asy",
+            "on"
+          ]
+        },
+        "elektrokardiyografi": {
+          "parts": 7,
+          "tokens": [
+            "ele",
+            "kt",
+            "rok",
+            "ard",
+            "iy",
+            "ogra",
+            "fi"
+          ]
+        },
+        "agranülositoz": {
+          "parts": 6,
+          "tokens": [
+            "ag",
+            "ran",
+            "ü",
+            "los",
+            "ito",
+            "z"
+          ]
+        },
+        "laktik asidoz": {
+          "parts": 6,
+          "tokens": [
+            "l",
+            "akt",
+            "ik",
+            "as",
+            "ido",
+            "z"
+          ]
+        },
+        "kreatinin klirensi": {
+          "parts": 7,
+          "tokens": [
+            "k",
+            "reat",
+            "inin",
+            "kl",
+            "ire",
+            "ns",
+            "i"
+          ]
+        }
+      }
+    }
+  }
+}

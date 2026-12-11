@@ -1,0 +1,788 @@
+{
+  "version": "1.0",
+  "description": "Turkish Clinical & Pharmacovigilance Semantic Retrieval Benchmark (TR-ClinRAG-Bench)",
+  "passages": [
+    {
+      "id": "P01",
+      "track": "ilac_guvenligi",
+      "title": "Dabigatran: böbrek yetmezliğinde kullanım ve idarucizumab",
+      "text": "Dabigatran ağırlıklı olarak böbreklerden atılır; kreatinin klirensi 30 mL/dk altında kullanımı kontrendikedir ve orta düzey böbrek bozukluğunda doz azaltımı gerekir. Yaşamı tehdit eden kanamalarda veya acil cerrahi öncesinde spesifik geri döndürücü ajan olarak intravenöz idarucizumab uygulanır. P-glikoprotein inhibitörleri ile birlikte kullanım kanama riskini belirgin artırır."
+    },
+    {
+      "id": "P02",
+      "track": "ilac_guvenligi",
+      "title": "Lityum: serum düzeyi ve böbrek fonksiyonu",
+      "text": "Lityumun terapötik aralığı dardır ve toksisite sıklıkla serum düzeyinin hafif yükselmesiyle başlar. Tiazid diüretikler, NSAİİ ve ACE inhibitörleri/ARB ile birlikte kullanıldığında serum düzeyi yükselebileceğinden doz ve düzey izlemi sıklaştırılmalıdır. Böbrek fonksiyonu düştüğünde doz azaltılmalı, bulantı, tremor, ataksi gibi belirtiler varsa hemen değerlendirme yapılmalıdır."
+    },
+    {
+      "id": "P03",
+      "track": "ilac_guvenligi",
+      "title": "Amiodaron: QT uzaması ve ilaç etkileşimleri",
+      "text": "Amiodaron QT uzamasına ve torsades de pointes riskine yol açabileceğinden, QT uzatan diğer ilaçlarla birlikte kullanımda dikkatli olunmalı ve elektrokardiyografi takip edilmelidir. Digoksin, varfarin ve simvastatin gibi ilaçların düzeyini yükseltir, bu nedenle doz ayarı gerekebilir. Tiroid ve akciğer toksisitesi açısından uzun süreli izlem gereklidir."
+    },
+    {
+      "id": "P04",
+      "track": "ilac_guvenligi",
+      "title": "Digoksin: dar aralık ve böbrek fonksiyonu",
+      "text": "Digoksin dar terapötik aralıklı bir glikozid olup klirensi büyük ölçüde böbrekle ilişkilidir, bu nedenle eGFR düşük hastalarda doz azaltılmalıdır. Hipokalemi ve hipomagnezemi toksisiteyi artırır; amiodaron, verapamil ve kinidin gibi ilaçlar digoksin düzeyini yükseltebilir. Serum düzeyi ciddi toksisite ile ilişkili olduğundan düzey takibi önemlidir."
+    },
+    {
+      "id": "P05",
+      "track": "ilac_guvenligi",
+      "title": "Spironolakton ve ACE inhibitörü: hiperkalemi",
+      "text": "Spironolakton ile ACE inhibitörünün birlikte kullanımı ciddi hiperkalemi riskini artırır, özellikle böbrek fonksiyonu bozuksa ve potasyum takviyesi alınıyorsa risk belirgindir. Serum potasyumu 5.0 mmol/L üzerindeyse veya eGFR 30 altındaysa kombinasyon başlatılmamalıdır. Başlangıçta ve doz değişikliklerinde kısa aralıklarla potasyum ve kreatinin kontrolü yapılmalıdır."
+    },
+    {
+      "id": "P06",
+      "track": "ilac_guvenligi",
+      "title": "Vankomisin: trough veya AUC izlemi ve nefrotoksisite",
+      "text": "Vankomisin nefrotoksisite ve ototoksisite riski taşıdığından, dozlama böbrek fonksiyonuna göre ayarlanmalı ve klinik duruma göre trough düzeyi veya AUC bazlı izlem yapılmalıdır. Piperasilin-tazobaktam ile eşzamanlı kullanımda akut böbrek hasarı riski artar. Kreatinin yükselirse doz ve aralık yeniden değerlendirilmelidir."
+    },
+    {
+      "id": "P07",
+      "track": "ilac_guvenligi",
+      "title": "Gentamisin: aminoglikozid toksisitesi",
+      "text": "Gentamisin nefrotoksik ve ototoksik bir aminoglikozidir; tek doz uygulamasında bile böbrek fonksiyonu ve vücut ağırlığına göre dozlama yapılmalıdır. Düşük eGFR varlığında doz aralığı uzatılmalı, trough düzeyi izlenmeli ve loop diüretiklerle eşzamanlı kullanımdan kaçınılmalıdır. Vestibüler ve işitsel belirtiler erken dönemde sorgulanmalıdır."
+    },
+    {
+      "id": "P08",
+      "track": "ilac_guvenligi",
+      "title": "Kolşisin: CYP3A4 ve P-gp inhibitörleri ile ciddi toksisite",
+      "text": "Kolşisin, CYP3A4 ve P-gp ile metabolize edilen dar terapötik aralıklı bir ilaçtır. Klaritromisin, siklosporin ve ritonavir gibi güçlü CYP3A4 inhibitörleriyle birlikte kullanımda ölümcül toksisite bildirilmiştir, bu nedenle kombinasyon kontrendikedir veya doz ciddi biçimde azaltılmalıdır. Böbrek ve karaciğer yetmezliğinde de doz düşürülmelidir."
+    },
+    {
+      "id": "P09",
+      "track": "ilac_guvenligi",
+      "title": "SGLT2 inhibitörleri: euglisemik diyabetik ketoasidoz",
+      "text": "SGLT2 inhibitörleri kan şekeri normal veya hafif yüksek seyrederken ketoasidoz gelişimine yol açabilir; bu tablo euglisemik DKA olarak adlandırılır. Planlanmış cerrahi öncesinde ilaç en az 3 gün önce kesilmeli, açlık, kusma ve yüksek ateş durumlarında da ilaç geçici olarak durdurulmalıdır. Bulantı, nefes darlığı veya belirsiz halsizlik varlığında keton düzeyi ölçülmelidir."
+    },
+    {
+      "id": "P10",
+      "track": "ilac_guvenligi",
+      "title": "Klozapin: agranülositoz takibi",
+      "text": "Klozapin kullanan hastalarda ciddi nötropeni ve agranülositoz riski vardır; özellikle ilk 6 ay boyunca haftalık tam kan sayımı ile nötrofil takibi zorunludur. Nötrofil sayısı belirgin düşerse ilaç derhal kesilmeli ve hasta ateş gibi enfeksiyon belirtileri açısından değerlendirilmelidir. Takip sıklığı uzun süreli kullanımda kademeli olarak azaltılabilir."
+    },
+    {
+      "id": "P11",
+      "track": "ilac_guvenligi",
+      "title": "İzotretinoin: teratojenite ve gebelik önlemi",
+      "text": "İzotretinoin güçlü teratojen etkiye sahiptir ve gebelik sırasında kesinlikle kontrendikedir. Doğurganlık çağındaki kadınlarda tedaviye başlamadan önce negatif gebelik testi, etkili kontrasepsiyon ve düzenli takip sağlanmalı, tedavi bitiminden sonra da bir süre gebelikten kaçınılmalıdır."
+    },
+    {
+      "id": "P12",
+      "track": "ilac_guvenligi",
+      "title": "Valproat: gebelik ve nöral tüp defektleri",
+      "text": "Valproat gebelikte nöral tüp defektleri, bilişsel gelişim bozukluğu ve otizm spektrum bozukluğu riskini artırır. Doğurganlık çağındaki kadınlarda valproat, gebelik planlanmadığı sürece ve etkili kontrasepsiyon sağlanmadan reçete edilmemelidir. Gebelik planlanıyorsa alternatif antiepileptik tedavi değerlendirilmelidir."
+    },
+    {
+      "id": "P13",
+      "track": "ilac_guvenligi",
+      "title": "Linezolid ile SSRI kombinasyonu: serotonin sendromu",
+      "text": "Linezolid geri dönüşümlü bir MAO inhibitörüdür ve SSRI, SNRI veya trisiklik antidepresanlarla birlikte serotonin sendromu riskini artırır. Kombinasyon mümkünse kaçınılmalı, zorunluysa hasta yakından izlenmelidir. Ateş, kas sertliği, titreme, huzursuzluk ve kardiyovasküler instabilite erken belirtiler olarak değerlendirilmelidir."
+    },
+    {
+      "id": "P14",
+      "track": "ilac_guvenligi",
+      "title": "Allopurinol ile azatioprin etkileşimi",
+      "text": "Allopurinol ksantin oksidaz enzimini inhibe ederek azatioprinin metabolizmasını yavaşlatır ve miyelosupresyon riskini artırır. Bu kombinasyonda azatioprin dozu genellikle belirgin olarak azaltılmalı, tam kan sayımı sık aralıklarla izlenmelidir. Doz ayarı yapılmadan birlikte başlanmamalıdır."
+    },
+    {
+      "id": "P15",
+      "track": "ilac_guvenligi",
+      "title": "Klaritromisin ve statinler: rabdomiyoliz",
+      "text": "Klaritromisin güçlü bir CYP3A4 inhibitörü olduğundan simvastatin ve lovastatin ile birlikte kullanımda rabdomiyoliz riskini belirgin artırır ve bu kombinasyon kontrendikedir. Atorvastatin dozu sınırlanmalı, mümkünse pravastatin veya rosuvastatin gibi CYP3A4 ile daha az etkileşen statinler tercih edilmelidir. Kas ağrısı, güçsüzlük ve koyu idrar gelişirse CK düzeyi ölçülmelidir."
+    },
+    {
+      "id": "P16",
+      "track": "ilac_guvenligi",
+      "title": "Karbamazepin: SJS riski ve hiponatremi",
+      "text": "Karbamazepin özellikle HLA-B*15:02 taşıyan kişilerde Stevens-Johnson sendromu ve toksik epidermal nekroliz riskini artırır, bu nedenle başlamadan önce uygun genetik taramanın yapılması önerilir. Ayrıca SIADH benzeri tablo ile hiponatremiye yol açabilir, serum sodyumu ve tam kan sayımı tedavi sırasında izlenmelidir. Deri döküntüsü veya mukozal lezyon başlarsa ilaç hemen kesilmelidir."
+    },
+    {
+      "id": "P17",
+      "track": "ilac_guvenligi",
+      "title": "Trimetoprim-sülfametoksazol: hiperkalemi",
+      "text": "Trimetoprim epitelyal sodyum kanallarını bloke ederek potasyum atımını azaltır ve bu etki ACE inhibitörü, ARB, spironolakton veya potasyum içeren ilaçlarla birlikte hiperkalemiyi belirgin artırır. eGFR 30 altındaysa doz ayarı gerekir ve yüksek riskli hastalarda serum potasyumu tedavi sırasında kontrol edilmelidir. Kalp ritmi bozukluğu gelişebileceği için düzey yükselmesi ciddiye alınmalıdır."
+    },
+    {
+      "id": "P18",
+      "track": "ilac_guvenligi",
+      "title": "Propiltiyourasil: hepatotoksisite",
+      "text": "Propiltiyourasil ciddi ve bazen ölümcül karaciğer hasarına yol açabilen bir antitiroid ilaçtır; ağrı, sarılık, koyu idrar veya aşırı yorgunluk gibi belirtiler varsa karaciğer enzimleri hemen değerlendirilmelidir. Gebeliğin ilk trimesterinde metimazole göre tercih edilebilir, ancak sonraki dönemde karaciğer izlemi zorunludur. Agranülositoz riski nedeniyle ateşli enfeksiyon durumunda kan sayımı yapılmalıdır."
+    },
+    {
+      "id": "P19",
+      "track": "ilac_guvenligi",
+      "title": "Nitrofurantoin: düşük eGFR'de kontrendikasyon",
+      "text": "Nitrofurantoin, eGFR 30 mL/dk/1.73 m2 altında olan hastalarda kullanılmamalıdır çünkü yetersiz atılım nedeniyle periferik nöropati, pulmoner toksisite ve hepatotoksisite riski artar. Yalnızca alt üriner sistem enfeksiyonlarında kısa süreli kullanımı uygundur. Renal yetmezliği olan hastalarda alternatif antibiyotik seçilmelidir."
+    },
+    {
+      "id": "P20",
+      "track": "ilac_guvenligi",
+      "title": "Takrolimus: nefrotoksisite ve CYP3A4 etkileşimi",
+      "text": "Takrolimus CYP3A4 ve P-gp ile metabolize edilen dar terapötik aralıklı bir immünosupresandır; azol antifungaller, klaritromisin ve diltiazem gibi inhibitörler düzeyini yükseltir, indükleyiciler ise düşürür. Kalsinörin inhibisyonuna bağlı nefrotoksisite riski vardır, bu nedenle trough düzeyi ve kreatinin düzenli izlenmelidir. Doz değişikliklerinde düzey yeniden ölçülmelidir."
+    },
+    {
+      "id": "P21",
+      "track": "zorlu_negatifler",
+      "title": "Hiperkalemi acil",
+      "text": "Hiperkalemi acil yönetiminde potasyum 6,5 mmol/L üzerindeyse veya EKG değişiklikleri (sivri T dalgaları, QRS genişlemesi) varsa kalsiyum glukonat ile membran stabilizasyonu yapılır. İnsülin ve glukoz, salbutamol inhalasyonu ile potasyum hücre içine kaydırılır. Kalıcı uzaklaştırma için loop diüretik, bağlayıcı ajanlar veya diyaliz düşünülür."
+    },
+    {
+      "id": "P22",
+      "track": "zorlu_negatifler",
+      "title": "Hipokalemi acil",
+      "text": "Hipokalemi acil yönetiminde potasyum 2,5 mmol/L altındaysa, ciddi kas güçsüzlüğü, solunum yetmezliği veya ciddi aritmi varsa intravenöz potasyum replasmanı monitörizasyonla yapılır. Hızlı infüzyon (10-20 mEq/saat üzeri) aritmi riskini artırdığı için hız sınırlı tutulur. EKG'de U dalgası, ST çökmesi ve düzleşmiş T dalgaları görülebilir; eşlik eden hipomagnezemi düzeltilmeden potasyum yanıtı zayıf kalabilir."
+    },
+    {
+      "id": "P23",
+      "track": "zorlu_negatifler",
+      "title": "Hiponatremi hızlı düzeltme ve ODS",
+      "text": "Kronik hiponatremide serum sodyumunun 24 saatte 8 mEq/L üzerinde yükselmesi osmotik demiyelinizasyon sendromu riskini artırır. Risk grubunda hipokalemi, alkolizm, malnütrisyon ve ileri yaş bulunur. Hipertonik salin ile düzeltme hedefi genellikle ilk 24 saatte 4-8 mEq/L olarak belirlenir, sodyum sık izlenir ve düzeltme aşırı olursa desmopressin ile geri çevirme düşünülür."
+    },
+    {
+      "id": "P24",
+      "track": "zorlu_negatifler",
+      "title": "Hipernatremi serbest su açığı",
+      "text": "Hipernatremi çoğunlukla sodyum fazlasından değil serbest su açığından ortaya çıkar. Sık nedenler yetersiz su alımı, ishal, poliüri ve diyabetes insipidustur. Düzeltme hızı 24 saatte 10-12 mEq/L aşılmamalıdır, çünkü hızlı düzeltme beyin ödemi ve nöbet riskini artırır. Tedavide oral veya intravenöz 5% dekstroz ile serbest su verilir."
+    },
+    {
+      "id": "P25",
+      "track": "zorlu_negatifler",
+      "title": "Hipoglisemi acil",
+      "text": "Bilinç bulanıklığı, terleme, nöbet veya nörolojik defisit gibi belirtilerle birlikte kapiller glukoz 70 mg/dL altındaysa hipoglisemi acildir. Bilinci açık ve oral alabilen hastaya karbonhidrat verilir. Bilinci kapalı veya oral alamayan hastaya intravenöz %50 dekstroz veya glukagon uygulanır. Glukoz düzelse de tekrar düşme riski nedeniyle kontroller sürdürülür ve uzun etkili karbonhidratla izlem yapılır."
+    },
+    {
+      "id": "P26",
+      "track": "zorlu_negatifler",
+      "title": "Diyabetik ketoasidoz",
+      "text": "Diyabetik ketoasidozda glukoz genellikle 250 mg/dL üzerinde, kan pH 7,30 altında, bikarbonat 18 mEq/L altında ve ketonlar yüksektir. Tedavi intravenöz sıvı, insülin infüzyonu ve potasyum dahil elektrolit takibini içerir. Glukoz 250 mg/dL'ye indiğinde dekstroz eklenip insülin sürdürülür, çünkü insülin kesilirse ketoasidoz nüksedebilir. Potasyum 3,3 mEq/L altındaysa insülin başlanmadan önce replasman gerekir."
+    },
+    {
+      "id": "P27",
+      "track": "zorlu_negatifler",
+      "title": "Metformin laktik asidoz ve eGFR<30",
+      "text": "Metformin, eGFR 30 mL/dk/1,73 m² altındaki hastalarda başlanmamalıdır. eGFR 30-45 arasındaysa doz azaltılır veya yakın izlem yapılır, çünkü böbrek fonksiyonu bozulduğunda metformin birikir ve laktik asidoz riski artar. Akut dehidratasyon, sepsis, hipoksi ve iyotlu kontrast uygulaması öncesinde geçici olarak kesilmesi önerilir."
+    },
+    {
+      "id": "P28",
+      "track": "zorlu_negatifler",
+      "title": "Metoprolol bradikardi ve bronkospazm",
+      "text": "Metoprolol beta-1 seçici bir blokerdir ve bradikardi, AV blok ile hipotansiyon yapabilir. Yüksek dozlarda seçicilik azaldığından reaktif hava yolu hastalığında bronkospazm riski artar. Astım öyküsü olan hastada dikkatli kullanılır. Seçicilik bronkospazm riskini tamamen ortadan kaldırmaz, bu nedenle aşırı yavaş nabız veya belirgin hipotansiyonda doz azaltılır ya da kesilir."
+    },
+    {
+      "id": "P29",
+      "track": "zorlu_negatifler",
+      "title": "Nefrotik sendrom",
+      "text": "Nefrotik sendrom günde 3,5 g üzeri proteinüri, hipoalbüminemi, ödem ve hiperlipidemi ile karakterizedir. Glomerüler bazal membran geçirgenliği artmıştır, ancak belirgin inflamatuvar hücre infiltrasyonu genellikle yoktur. İdrarda eritrosit silindirleri çok az görülür. Tedavide renin-anjiyotensin blokajı, diüretik ve gerekirse immünsüpresif tedavi kullanılır. Tromboembolik risk yüksektir."
+    },
+    {
+      "id": "P30",
+      "track": "zorlu_negatifler",
+      "title": "Nefritik sendrom",
+      "text": "Nefritik sendrom makroskopik hematüri, eritrosit silindirleri, genellikle 3,5 g altında kalan proteinüri, oligüri, hipertansiyon ve azotemi ile seyreden inflamatuvar glomerülonefrit tablosudur. Akut poststreptokokal glomerülonefrit, IgA nefropatisi ve ANCA ilişkili vaskülitler bu gruba girer. Komplemanlar (C3, C4) ve serolojik testler tanıya yardımcı olur."
+    },
+    {
+      "id": "P31",
+      "track": "zorlu_negatifler",
+      "title": "Akut böbrek hasarı",
+      "text": "Akut böbrek hasarı saatler ila günler içinde kreatinin yükselmesi veya idrar çıkışında azalma ile tanımlanır. KDIGO'ya göre 48 saatte kreatinin 0,3 mg/dL artış veya 1,5 kat yükselme temel ölçüttür. Prerenal, intrinsik ve postrenal nedenler ayrılmalıdır. İdrar sodyumu, fraksiyone atılım ve sediment değerlendirmesi ayrımda yardımcı olur. Tedavi kaynağa yöneliktir ve nefrotoksik ilaçlar gözden geçirilir."
+    },
+    {
+      "id": "P32",
+      "track": "zorlu_negatifler",
+      "title": "Kronik böbrek hastalığı",
+      "text": "Kronik böbrek hastalığı en az üç ay süren glomerüler filtrasyon hızı azalması veya böbrek hasarı belirteçleri ile tanımlanır. Bozulma genellikle aylar boyunca yavaş ilerler; anemi ve kemik-mineral bozukluğu görülebilir. Evreleme eGFR ve albüminüri (ACR) birlikte yapılır. İlerlemeyi yavaşlatmak için kan basıncı kontrolü, SGLT2 inhibitörü ve RAA blokajı kullanılabilir."
+    },
+    {
+      "id": "P33",
+      "track": "zorlu_negatifler",
+      "title": "Varfarin yüksek INR ve kanama",
+      "text": "Varfarin tedavisinde INR hedefin üzerine çıktığında, özellikle INR 4,5 üzerinde kanama varsa varfarin durdurulur. Majör kanamada intravenöz K vitamini ve protrombin kompleks konsantresi (PKK) ile hızlı geri döndürme yapılır. Taze donmuş plazma hacim yükü nedeniyle PKK'ya göre daha az tercih edilir. İlaç etkileşimleri, beslenme değişikliği ve karaciğer bozukluğu INR yükselmesinin olası nedenleridir."
+    },
+    {
+      "id": "P34",
+      "track": "zorlu_negatifler",
+      "title": "HIT ve paradoksal tromboz",
+      "text": "Heparin ilişkili trombositopeni tip 2, heparin başlanmasından 5-10 gün sonra trombosit sayısının belirgin düşmesiyle ortaya çıkar. Antitrombosit faktör 4 antikorları trombin üretimini artırarak paradoksal arteriyel ve venöz tromboza yol açabilir. Heparin hemen kesilir, 4T skoru ile değerlendirme yapılır ve doğrudan trombin inhibitörü veya fondaparinux ile antikoagülasyon sürdürülür. Heparin içeren kateterler de gözden geçirilmelidir."
+    },
+    {
+      "id": "P35",
+      "track": "zorlu_negatifler",
+      "title": "Gebelikte kontrendike ACEi ve ARB",
+      "text": "Gebelikte ACE inhibitörleri ve anjiyotensin reseptör blokerleri, özellikle ikinci ve üçüncü trimesterde kullanıldığında fetal böbrek gelişimi bozuklukları, oligohidramnios, kafatası hipoplazisi ve fetal ölüm riskiyle ilişkilendirilmiştir. Gebelik planlayan kadınlarda bu ilaçlar kesilmeli veya güvenli alternatiflere geçilmelidir. Gebelik öğrenildiğinde ilaç mümkün olan en kısa sürede durdurulur."
+    },
+    {
+      "id": "P36",
+      "track": "zorlu_negatifler",
+      "title": "Gebelikte güvenli antihipertansifler",
+      "text": "Gebelikte kronik hipertansiyon tedavisinde metildopa, labetalol ve nifedipin uzun süredir güvenli kabul edilen ilaçlardır. Metildopa uzun kullanım deneyimiyle öne çıkar. Labetalol alfa ve beta blokaj sağlar, kalp hızını nifedipine göre daha az etkiler. Nifedipin ise dihidropiridin grubu bir kalsiyum kanal blokeridir. Preeklampsi ve ağır hipertansiyonda hedef kan basıncı obstetrik ekiple birlikte belirlenir."
+    },
+    {
+      "id": "P37",
+      "track": "zorlu_negatifler",
+      "title": "Tiroid fırtınası",
+      "text": "Tiroid fırtınası, ağır hipertiroidinin ateş, taşikardi, deliryum, kusma ve kardiyak dekompansasyon ile seyreden yaşamı tehdit eden tablosudur. Tedavide tiyonamid (propiltiourasil veya metimazol) ile hormon sentezi engellenir. Beta blokerler ve glukokortikoidler kullanılır. İyot, tiyonamidden en az bir saat sonra verilmelidir. Tanı Burch-Wartofsky skorlamasıyla desteklenir."
+    },
+    {
+      "id": "P38",
+      "track": "zorlu_negatifler",
+      "title": "Miksödem koması",
+      "text": "Miksödem koması, şiddetli hipotiroidinin hipotermi, bradikardi, hipoventilasyon, hiponatremi ve bilinç değişikliğiyle seyreden acil tablosudur. Tedavide intravenöz levotiroksin yükleme dozu ve gerekirse liyotironin verilir. Adrenal yetmezlik dışlanamadan glukokortikoid başlanır. Isıtma pasif yapılır, çünkü periferik vazodilatasyon hipotansiyona yol açabilir. Solunum desteği ve sıvı kısıtlaması gerekebilir."
+    },
+    {
+      "id": "P39",
+      "track": "zorlu_negatifler",
+      "title": "Haftalık metotreksat yanlış günlük alım",
+      "text": "Romatoid artrit gibi hastalıklarda haftada bir kez verilmesi gereken metotreksatın yanlışlıkla her gün alınması ciddi toksisiteye yol açabilir. Kemik iliği baskısı, mukozit, ishal ve hepatotoksisite görülebilir. Hasta fark edildiğinde ilaç hemen kesilir, tam kan sayımı, karaciğer testleri ve böbrek fonksiyonları izlenir. Yüksek risk durumunda folinik asit (lökovorin) kurtarma tedavisi gündeme gelebilir."
+    },
+    {
+      "id": "P40",
+      "track": "zorlu_negatifler",
+      "title": "Metotreksat ile folik asit destek protokolü",
+      "text": "Metotreksat kullanan hastalarda gastrointestinal yan etkiler ve hematolojik toksisiteyi azaltmak için günlük 1 mg folik asit takviyesi önerilebilir. Folik asit genellikle metotreksat dozundan sonraki gün alınır ve metotreksatın etkinliğini belirgin azaltmadığı kabul edilir. Protokol, hastaya haftanın hangi gününde folik asit alacağı açıkça anlatılarak uygulanmalıdır."
+    },
+    {
+      "id": "P41",
+      "track": "hasta_dili_triyaj",
+      "title": "Akut koroner sendrom ilk değerlendirme",
+      "text": "Göğüs ağrısı veya göğüste baskı hissi ile gelen hastada akut koroner sendrom şüphesi varsa ilk 10 dakika içinde 12 derivasyonlu EKG çekilmeli ve yorumlanmalıdır. ST segment yükselmesi veya yeni sol dal bloğu saptanırsa hasta reperfüzyon stratejisi için derhal değerlendirilmelidir. Kardiyak troponin tekrarlı ölçülmeli, ilk ölçüm normal olsa dahi tanı dışlanmadan hasta yüksek riskli kabul edilmelidir."
+    },
+    {
+      "id": "P42",
+      "track": "hasta_dili_triyaj",
+      "title": "Pitting ödem ile kalp ve böbrek yetmezliği değerlendirmesi",
+      "text": "Her iki alt ekstremitede basınçla çukur bırakan ödem, nefes darlığı ve yorgunluk birlikte olduğunda kalp yetmezliği ve böbrek fonksiyon bozukluğu açısından değerlendirme yapılmalıdır. Hastanın kilo takibi, idrar çıkışı, elektrolit ve kreatinin düzeyleri kontrol edilmelidir. Tuz kısıtlaması ve sıvı yönetimi, diüretik tedavinin dozu ile birlikte planlanmalıdır."
+    },
+    {
+      "id": "P43",
+      "track": "hasta_dili_triyaj",
+      "title": "Obstrüktif sarılık ve kolestaz yaklaşımı",
+      "text": "Deri ve göz beyazında sarılık, koyu renkli idrar ve açık renkli dışkı ile başvuran hastada obstrüktif kolestaz düşünülmelidir. Karaciğer enzimleri, direkt bilirubin ve alkalen fosfataz değerlendirilmeli, karın ultrasonografisi ile safra yollarında tıkanıklık aranmalıdır. Tıkanıklığın nedeni saptanana kadar hasta ayrıntılı biçimde izlenmelidir."
+    },
+    {
+      "id": "P44",
+      "track": "hasta_dili_triyaj",
+      "title": "Anjiyotensin dönüştürücü enzim inhibitörlerine bağlı öksürük",
+      "text": "Anjiyotensin dönüştürücü enzim inhibitörü kullanan hastada ortaya çıkan, balgam çıkarmayan inatçı kuru öksürük ilaca bağlı bir yan etki olarak değerlendirilmelidir. Bu durumda ilacın bırakılması ve anjiyotensin reseptör blokörü gibi alternatif bir sınıfa geçilmesi düşünülmelidir. Öksürüğün başka nedenlerinin dışlanması için solunum muayenesi yapılmalıdır."
+    },
+    {
+      "id": "P45",
+      "track": "hasta_dili_triyaj",
+      "title": "Derin ven trombozu olasılık sınıflandırması",
+      "text": "Tek bacakta şişlik, ağrı, ısı artışı ve kızarıklık olan hastada derin ven trombozu olasılığı Wells skoru ile sınıflandırılmalıdır. Yüksek olasılıkta D-dimer beklenmeden görüntüleme yapılmalı, düşük olasılıkta D-dimer negatifse ek test gerekmez. Tanı konulana kadar antikoagülan tedavi, tanı gecikeceğinde başlatılmayı değerlendirilmelidir."
+    },
+    {
+      "id": "P46",
+      "track": "hasta_dili_triyaj",
+      "title": "Akut inme hızlı ön değerlendirme ve FAST",
+      "text": "Ani başlayan yüz kayması, kol veya bacakta güçsüzlük ve konuşma bozukluğu ile başvuran hasta için FAST ya da benzeri hızlı ön değerlendirme uygulanmalı ve semptom başlangıç zamanı kaydedilmelidir. Hasta vakit kaybetmeden nöroloji ve görüntüleme ile değerlendirilmeli, kanama dışlandıktan sonra trombolitik ya da mekanik trombektomi kararı verilmelidir. Yüz, kol ve konuşma bulguları ayrı ayrı kaydedilmelidir."
+    },
+    {
+      "id": "P47",
+      "track": "hasta_dili_triyaj",
+      "title": "Subaraknoid kanama ve gök gürültüsü tipi baş ağrısı",
+      "text": "Hayatta daha önce görülmemiş, ani başlayan ve en şiddetli ağrı olarak tanımlanan patlayıcı baş ağrısında subaraknoid kanama dışlanmalıdır. Bilgisayarlı tomografi ilk saatlerde tanıda öncelikli yöntemdir, normal bulunursa lomber ponksiyon değerlendirmeye alınmalıdır. Ense sertliği, bilinç değişikliği ve nöbet varlığı ayrıca sorgulanmalıdır."
+    },
+    {
+      "id": "P48",
+      "track": "hasta_dili_triyaj",
+      "title": "Akut kolesistit değerlendirmesi",
+      "text": "Sağ üst karın ağrısı, ateş ve yemek sonrası artan bulantı ile başvuran hastada safra kesesi iltihabı açısından değerlendirme yapılmalıdır. Murphy bulgusu, lökosit yüksekliği ve karın ultrasonografisi tanıda yol gösterir. Sıvı desteği, ağrı yönetimi, antibiyotik başlanması ve cerrahi konsültasyon zamanlaması birlikte planlanmalıdır."
+    },
+    {
+      "id": "P49",
+      "track": "hasta_dili_triyaj",
+      "title": "Üst gastrointestinal kanama acil yönetimi",
+      "text": "Kusmukta kan veya kahve telvesi görünümü, siyah katran benzeri dışkı ile başvuran hastada üst gastrointestinal kanama açısından acil değerlendirme yapılmalıdır. Hemodinami, hemoglobin ve hematokrit izlenmeli, en az iki damar yolu açılmalıdır. Endoskopi ilk 24 saat içinde planlanmalı, antikoagülan ve antiagregan kullanım öyküsü ayrıca sorgulanmalıdır."
+    },
+    {
+      "id": "P50",
+      "track": "hasta_dili_triyaj",
+      "title": "Akut pankreatit klinik değerlendirme ve ilk yönetim",
+      "text": "Epigastrik bölgede başlayan, sırta kuşak tarzında yayılan ve öne eğilmekle hafifleyen şiddetli karın ağrısı ile eşlik eden bulantı-kusmada akut pankreatit düşünülmelidir. Tanı için serum lipaz düzeyinin üst sınırın üç katından fazla artışı ve safra taşı veya alkol etiyolojisinin araştırılması esastır. İlk yönetimde erken agresif olmayan kontrollü sıvı resüsitasyonu ve analjezi uygulanır."
+    },
+    {
+      "id": "P51",
+      "track": "hasta_dili_triyaj",
+      "title": "Ortopne ve paroksismal noktürnal dispne ile kalp yetmezliği",
+      "text": "Yatınca nefes darlığı artan, yastık sayısını artırmak zorunda kalan veya gece nefes darlığıyla uyanan hastada kalp yetmezliği bulguları aranmalıdır. Akciğer dinlemesi, periferik ödem, natriüretik peptid ve ekokardiyografi değerlendirmede önemlidir. Diüretik tedavinin yeniden düzenlenmesi ve sıvı alım kontrolü planlanmalıdır."
+    },
+    {
+      "id": "P52",
+      "track": "hasta_dili_triyaj",
+      "title": "Periferik arter hastalığı ve klodikasyo",
+      "text": "Yürürken baldırda ağrı ile başlayan, dinlenince geçen ve nabız muayenesinde azalma saptanan hastada periferik arter hastalığı düşünülmelidir. Ayak bileği brakiyal indeks ölçümü tanıda kullanılmalı, kardiyovasküler risk faktörlerinin kontrolü sağlanmalıdır. Egzersiz programı, sigara bırakma ve antiagregan tedavi birlikte değerlendirilmelidir."
+    },
+    {
+      "id": "P53",
+      "track": "hasta_dili_triyaj",
+      "title": "Romatoid artrit sabah tutukluğu ve erken tanı",
+      "text": "Sabah uyanınca eklemlerde bir saatten uzun süren tutukluk ve birden fazla küçük eklemde simetrik şişlik ile başvuran hastada romatoid artrit değerlendirilmelidir. Romatoid faktör, anti-siklik sitrüllü peptid ve eritrosit sedimentasyon hızı istenmelidir. Erken dönemde hastalık modifiye edici ilaçlarla tedaviye hızla başlanması eklem hasarını önlemek için önemlidir."
+    },
+    {
+      "id": "P54",
+      "track": "hasta_dili_triyaj",
+      "title": "Sistemik lupus eritematozus cilt ve sistem bulguları",
+      "text": "Burun köprüsü ve yanaklarda kelebek şeklinde, güneşe maruz kalınca artan kızarıklık ile birlikte eklem ağrısı ve yorgunluk varsa sistemik lupus eritematozus açısından antinükleer antikor ile tamamlayıcı testler istenmelidir. Böbrek, kan sayımı ve cilt bulguları ayrıca sorgulanmalıdır. Güneşten korunma ve uygun tedavi birlikte önerilmelidir."
+    },
+    {
+      "id": "P55",
+      "track": "hasta_dili_triyaj",
+      "title": "Akut gut artriti ve ayak başparmağı tutulumu",
+      "text": "Ani başlayan, kızarıklık, sıcaklık ve şiddetli ağrı ile seyreden tek eklem tutulumunda, özellikle birinci metatarsofalangeal eklemde, ürik asit birikimi akla gelmelidir. Eklem sıvısı aspirasyonu ile kristal incelemesi tanı için en değerli yöntemdir. Akut atak sırasında nonsteroid antiinflamatuvar ilaçlar, kolşisin veya kortikosteroid tedavisi uygulanmalıdır."
+    },
+    {
+      "id": "P56",
+      "track": "hasta_dili_triyaj",
+      "title": "Özofagus malignitesi alarm bulgusu olarak disfaji",
+      "text": "Yutkunurken önce katı gıdalarda başlayıp zamanla sıvılara da yayılan, kilo kaybı ve ilerleyici yutma güçlüğü ile görülen disfaji alarm bulgusudur. Hasta yaşına ve risk durumuna göre üst gastrointestinal endoskopi ile hızlı biçimde değerlendirilmelidir. Biyopsi alınarak patoloji incelemesi yapılmalı, kilo kaybı ve beslenme durumu eşzamanlı izlenmelidir."
+    },
+    {
+      "id": "P57",
+      "track": "hasta_dili_triyaj",
+      "title": "Akut piyelonefrit ampirik tedavi",
+      "text": "Yan ağrısı, yüksek ateş, titreme ve idrar yolu semptomlarıyla başvuran hastada üst idrar yolu enfeksiyonu düşünülmelidir. İdrar tahlili, idrar kültürü ve kan kültürü alınmalı, ampirik antibiyotik tedaviye hemen başlanmalıdır. Hastanın hidrasyonu sağlanmalı, yanıt ve böbrek fonksiyonları 48 ila 72 saat içinde yeniden değerlendirilmelidir."
+    },
+    {
+      "id": "P58",
+      "track": "hasta_dili_triyaj",
+      "title": "Anafilaksi acil tanıma ve intramüsküler adrenalin",
+      "text": "Alerjen, ilaç veya böcek sokması sonrasında dakikalar içinde gelişen ürtiker, dudak-dil anjiyoödemi, stridor, hırıltı veya hipotansiyon anafilaksi acilidir. İlk ve hayat kurtarıcı tedavi derhal uyluk anterolateral kasına intramüsküler adrenalin uygulanmasıdır; antihistaminikler ve steroidler adrenalinin yerini tutmaz. Hasta bifazik reaksiyon riski nedeniyle gözlem altında izlenmelidir."
+    },
+    {
+      "id": "P59",
+      "track": "hasta_dili_triyaj",
+      "title": "Dev hücreli arterit (temporal arterit) ve görme kaybı acili",
+      "text": "Elli yaş üzerindeki hastada yeni başlayan tek taraflı şakak ağrısı, çene klodikasyonu, saçlı deride hassasiyet ve ani görme bulanıklığında dev hücreli arterit acilen dışlanmalıdır. Kalıcı körlüğü önlemek için ESR ve CRP değerlendirmesi ile birlikte biyopsi sonucu beklenmeden yüksek doz sistemik kortikosteroid başlanır. Göz tutulumu varlığında acil intravenöz pulse steroid düşünülür."
+    },
+    {
+      "id": "P60",
+      "track": "hasta_dili_triyaj",
+      "title": "Clostridioides difficile ilişkili kolit değerlendirmesi",
+      "text": "Antibiyotik kullanımından sonra ortaya çıkan, sulu ve sık ishal, ateş ve karın ağrısıyla seyreden antibiyotik ilişkili kolitte toksin tabanlı tanı yapılmalıdır. Hafif olgularda ilk adım antibiyotiği kesmek ve gerekli durumda oral vankomisin ya da fidaksomisin kullanmaktır. Ağır olgularda lökosit, kreatinin ve laktat izlenmeli, şiddet kriterleri varsa hastaneye yatış planlanmalıdır."
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q01",
+      "track": "ilac_guvenligi",
+      "query": "Kreatinin klirensi 25 mL/dk olan atriyal fibrilasyonlu hastada dabigatran devam edilebilir mi, acil kanama olursa özgül panzehiri nedir?",
+      "gold_id": "P01",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q02",
+      "track": "ilac_guvenligi",
+      "query": "Lityum tedavisi alan hastaya tiazid diüretik eklemek güvenli mi, serum takibi nasıl yapılmalı?",
+      "gold_id": "P02",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q03",
+      "track": "ilac_guvenligi",
+      "query": "Amiodaron başlanan bir hastada QT uzaması ve diğer ilaçlarla etkileşim açısından nelere dikkat etmeliyiz?",
+      "gold_id": "P03",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q04",
+      "track": "ilac_guvenligi",
+      "query": "Böbrek fonksiyonu düşük yaşlı bir hastada digoksin dozunu nasıl ayarlarız, toksisiteyi hangi ilaçlar kolaylaştırır?",
+      "gold_id": "P04",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q05",
+      "track": "ilac_guvenligi",
+      "query": "Potasyumu yüksek seyreden kalp yetmezliği hastasına spironolakton ile ACE inhibitörünü birlikte başlamak uygun mu?",
+      "gold_id": "P05",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q06",
+      "track": "ilac_guvenligi",
+      "query": "Vankomisin tedavisinde böbrek hasarını önlemek için hangi izlem ve doz ayarlaması gerekir?",
+      "gold_id": "P06",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q07",
+      "track": "ilac_guvenligi",
+      "query": "Gentamisin uygulanacak hastada kulak ve böbrek yan etkilerini azaltmak için dozlama nasıl planlanır?",
+      "gold_id": "P07",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q08",
+      "track": "ilac_guvenligi",
+      "query": "Gut ataklarında kolşisin kullanan hastaya klaritromisin ya da siklosporin eklenirse ne yapmalıyız?",
+      "gold_id": "P08",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q09",
+      "track": "ilac_guvenligi",
+      "query": "Ameliyat öncesi SGLT2 inhibitörünü kesmek gerekir mi, euglisemik ketoasidoz riskini nasıl azaltırız?",
+      "gold_id": "P09",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q10",
+      "track": "ilac_guvenligi",
+      "query": "Klozapin kullanan hastada ateşli enfeksiyon gelişirse hangi kan takibi zorunludur?",
+      "gold_id": "P10",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q11",
+      "track": "ilac_guvenligi",
+      "query": "Akne için izotretinoin başlanacak genç kadında gebelik önlemi ve test süreci nasıl olmalı?",
+      "gold_id": "P11",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q12",
+      "track": "ilac_guvenligi",
+      "query": "Epilepsi tedavisinde valproat kullanan doğurganlık çağındaki kadında gebelik riski nasıl değerlendirilir?",
+      "gold_id": "P12",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q13",
+      "track": "ilac_guvenligi",
+      "query": "Linezolid ile sertralin birlikte verilebilir mi, hangi belirtiler serotonin sendromunu düşündürür?",
+      "gold_id": "P13",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q14",
+      "track": "ilac_guvenligi",
+      "query": "Allopurinol kullanan romatoid artrit hastasına azatioprin eklenirse doz ayarı gerekir mi?",
+      "gold_id": "P14",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q15",
+      "track": "ilac_guvenligi",
+      "query": "Klaritromisin alan hastada statin kullanmaya devam etmek güvenli mi, hangi statin tercih edilmeli?",
+      "gold_id": "P15",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q16",
+      "track": "ilac_guvenligi",
+      "query": "Karbamazepin başlanacak hastada ciddi deri reaksiyonu ve sodyum düşüklüğü riskini nasıl önleriz?",
+      "gold_id": "P16",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q17",
+      "track": "ilac_guvenligi",
+      "query": "Trimetoprim-sülfametoksazol sırasında hastanın potasyumu yükselirse hangi ilaçlar sorumlu olabilir?",
+      "gold_id": "P17",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q18",
+      "track": "ilac_guvenligi",
+      "query": "Hipertiroidide propiltiyourasil kullanan hastada karaciğer hasarı gelişirse ne yapılmalı?",
+      "gold_id": "P18",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q19",
+      "track": "ilac_guvenligi",
+      "query": "Glomerüler filtrasyonu düşük kadın hastada idrar yolu enfeksiyonu için nitrofurantoin verilebilir mi?",
+      "gold_id": "P19",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q20",
+      "track": "ilac_guvenligi",
+      "query": "Takrolimus kullanan transplant hastasında nefrotoksisite ve ilaç etkileşimi nasıl izlenmeli?",
+      "gold_id": "P20",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q21",
+      "track": "zorlu_negatifler",
+      "query": "Potasyumu 6,8 mmol/L ve EKG'de sivri T dalgaları olan hastada kalsiyum glukonatı insülinden önce mi vermeliyim, yoksa asıl hedefim potasyumu hücre içine kaydırmak mı?",
+      "gold_id": "P21",
+      "hard_negative_id": "P22"
+    },
+    {
+      "id": "Q22",
+      "track": "zorlu_negatifler",
+      "query": "Potasyumu 2,1 mmol/L, solunum kasları zayıf ve EKG'de U dalgası görülen hastaya hangi hızda intravenöz potasyum verilmeli ve monitörizasyon nasıl yapılmalı?",
+      "gold_id": "P22",
+      "hard_negative_id": "P21"
+    },
+    {
+      "id": "Q23",
+      "track": "zorlu_negatifler",
+      "query": "Üç gündür kronik hiponatremisi olan, malnütrisyonlu ve hipokalemik hastada sodyumu 24 saatte en fazla ne kadar yükseltmeliyim ki ozmotik demiyelinizasyon riski olmasın?",
+      "gold_id": "P23",
+      "hard_negative_id": "P24"
+    },
+    {
+      "id": "Q24",
+      "track": "zorlu_negatifler",
+      "query": "İshal ve yetersiz içmeden kaynaklanan serum sodyumu 158 olan hastada ilk 24 saatte sodyumu hangi sınırın üzerinde düzeltmemeliyim ve serbest su eksiğini nasıl hesaplarım?",
+      "gold_id": "P24",
+      "hard_negative_id": "P23"
+    },
+    {
+      "id": "Q25",
+      "track": "zorlu_negatifler",
+      "query": "Bilinci bulanık, terli ve glukozu 48 mg/dL olan hastada oral karbonhidrat mı verilmeli, yoksa damar yolu varken dekstroz mu tercih edilmeli?",
+      "gold_id": "P25",
+      "hard_negative_id": "P26"
+    },
+    {
+      "id": "Q26",
+      "track": "zorlu_negatifler",
+      "query": "Glukozu 380, pH 7,12 ve bikarbonatı 12 olan hastada insülin infüzyonunu ne zaman başlatmalıyım ve potasyum hangi değerin altındaysa insülinden önce replase etmeliyim?",
+      "gold_id": "P26",
+      "hard_negative_id": "P25"
+    },
+    {
+      "id": "Q27",
+      "track": "zorlu_negatifler",
+      "query": "eGFR'si 25 olan tip 2 diyabetli hastada metformini laktik asidoz riski nedeniyle kesmeli miyim, yoksa doz azaltarak devam edebilir miyim?",
+      "gold_id": "P27",
+      "hard_negative_id": "P28"
+    },
+    {
+      "id": "Q28",
+      "track": "zorlu_negatifler",
+      "query": "Astım öyküsü ve aritmisi olan hastada metoprolol bradikardi ve bronkospazm açısından nasıl dikkatle kullanılır, kardiyoselektif olması bu riski tamamen ortadan kaldırır mı?",
+      "gold_id": "P28",
+      "hard_negative_id": "P27"
+    },
+    {
+      "id": "Q29",
+      "track": "zorlu_negatifler",
+      "query": "Günde 4 g protein atan, ödemli, albümini 2,1 olan ve idrar sedimentinde eritrosit silindiri görülmeyen hastada tanı nefrotik sendrom mudur, hangi ayrımı yapmalıyım?",
+      "gold_id": "P29",
+      "hard_negative_id": "P30"
+    },
+    {
+      "id": "Q30",
+      "track": "zorlu_negatifler",
+      "query": "Makroskopik kanlı idrarı, oligürisi ve yeni başlayan hipertansiyonu olan hastada eritrosit silindirleri ve düşük C3 varsa nefritik tabloyu nasıl değerlendirmeliyim?",
+      "gold_id": "P30",
+      "hard_negative_id": "P29"
+    },
+    {
+      "id": "Q31",
+      "track": "zorlu_negatifler",
+      "query": "Kreatinini üç günde 0,6'dan 1,1'e çıkmış ve idrar çıkışı azalmış hastada bu tablo akut böbrek hasarı kriterini karşılıyor mu, prerenal ayrımı için hangi testlere bakmalıyım?",
+      "gold_id": "P31",
+      "hard_negative_id": "P32"
+    },
+    {
+      "id": "Q32",
+      "track": "zorlu_negatifler",
+      "query": "Kreatinini altı aydır 2,0 civarında seyreden, eGFR'si 35 olan ve albüminürisi bulunan hastada evreleme yapıp ilerlemeyi yavaşlatmak için hangi ilaçları eklemeliyim?",
+      "gold_id": "P32",
+      "hard_negative_id": "P31"
+    },
+    {
+      "id": "Q33",
+      "track": "zorlu_negatifler",
+      "query": "INR'si 6, burun kanaması olan ve hemoglobini düşen warfarin kullanan hastada geri döndürmek için FFP mi yoksa PKK mi tercih edilmeli?",
+      "gold_id": "P33",
+      "hard_negative_id": "P34"
+    },
+    {
+      "id": "Q34",
+      "track": "zorlu_negatifler",
+      "query": "Heparin başladıktan yedi gün sonra trombositleri yarıya düşmüş ve yeni bacak trombozu gelişen hastada heparini kesip hangi antikoagülanı seçmeliyim, kanama değil tromboz riski öncelikli mi?",
+      "gold_id": "P34",
+      "hard_negative_id": "P33"
+    },
+    {
+      "id": "Q35",
+      "track": "zorlu_negatifler",
+      "query": "Gebelik planlayan ve ACE inhibitörü kullanan kadında ilacı ne zaman kesmeliyim, gebelik ikinci trimesterde öğrenilirse ne yapmalıyım?",
+      "gold_id": "P35",
+      "hard_negative_id": "P36"
+    },
+    {
+      "id": "Q36",
+      "track": "zorlu_negatifler",
+      "query": "Kronik hipertansiyonu olan gebede ilk basamak ilaç olarak metildopa, labetalol ve nifedipinden hangisi tercih edilmeli, labetalolün kalp hızına etkisi nifedipinden nasıl ayrılır?",
+      "gold_id": "P36",
+      "hard_negative_id": "P35"
+    },
+    {
+      "id": "Q37",
+      "track": "zorlu_negatifler",
+      "query": "Ateşi 40, taşikardisi 150 ve deliryumu olan hipertiroidi hastasında iyot ne zaman verilmeli, tiyonamid ile arasında ne kadar süre bırakılmalı?",
+      "gold_id": "P37",
+      "hard_negative_id": "P38"
+    },
+    {
+      "id": "Q38",
+      "track": "zorlu_negatifler",
+      "query": "Hipotermik, bradikardik, hiponatremik ve bilinci kapalı hastada levotiroksin yükleme dozunu kortikosteroid eklemeden başlamalı mıyım, ısıtmayı agresif yapmalı mıyım?",
+      "gold_id": "P38",
+      "hard_negative_id": "P37"
+    },
+    {
+      "id": "Q39",
+      "track": "zorlu_negatifler",
+      "query": "Romatoid artritli hasta haftalık metotreksatı üç gündür her gün aldığını söylüyor; lökopeni veya mukozit var mı diye hangi testleri ne kadar hızlı yapmalıyım, folinik asit gerekir mi?",
+      "gold_id": "P39",
+      "hard_negative_id": "P40"
+    },
+    {
+      "id": "Q40",
+      "track": "zorlu_negatifler",
+      "query": "Metotreksat kullanan hastada gastrointestinal yan etkiyi azaltmak için folik asit ne kadar dozda ve haftanın hangi gününde verilmeli, metotreksatla aynı gün alınmalı mı?",
+      "gold_id": "P40",
+      "hard_negative_id": "P39"
+    },
+    {
+      "id": "Q41",
+      "track": "hasta_dili_triyaj",
+      "query": "Göğsümün ortası sıkışıyor gibi, sol koluma ve çeneme doğru vuruyor, terliyorum, nefes almakta zorlanıyorum.",
+      "gold_id": "P41",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q42",
+      "track": "hasta_dili_triyaj",
+      "query": "Ayaklarım ve bacaklarım şiş, bastırınca çukur kalıyor. Son günlerde iki kiloda artış var, idrarım da az çıkıyor.",
+      "gold_id": "P42",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q43",
+      "track": "hasta_dili_triyaj",
+      "query": "Gözlerimin beyazı sarardı, cildim de sarı oldu, idrarım koyu renk, dışkım açık renkli. Kaşıntı da var.",
+      "gold_id": "P43",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q44",
+      "track": "hasta_dili_triyaj",
+      "query": "Tansiyon ilacımı başladıktan sonra boğazım kaşınıyor ve sürekli kuru öksürüyorum, balgam da gelmiyor.",
+      "gold_id": "P44",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q45",
+      "track": "hasta_dili_triyaj",
+      "query": "Sol baldırım şişti, sıcak ve ağrılı, dokununca sızlıyor. Yürürken zorlanıyorum.",
+      "gold_id": "P45",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q46",
+      "track": "hasta_dili_triyaj",
+      "query": "Bir anda ağzım bir tarafa kaydı, sağ kolumda güç kalmadı ve konuşurken kelimeleri karıştırıyorum.",
+      "gold_id": "P46",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q47",
+      "track": "hasta_dili_triyaj",
+      "query": "Hayatımda hiç görmediğim kadar şiddetli, bir anda gelen baş ağrısı; ensem de tutuyor, ışığa bakamıyorum.",
+      "gold_id": "P47",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q48",
+      "track": "hasta_dili_triyaj",
+      "query": "Sağ tarafımda kaburganın altında keskin bir ağrı var, yemekten sonra artıyor, ateşim de çıktı.",
+      "gold_id": "P48",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q49",
+      "track": "hasta_dili_triyaj",
+      "query": "Dışkım simsiyah ve katran gibi yapışkan, bir de kusmuşum, kusmukta koyu kahverengi bir şey vardı. Başım dönüyor.",
+      "gold_id": "P49",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q50",
+      "track": "hasta_dili_triyaj",
+      "query": "Midemin üst kısmında çok şiddetli bir ağrı başladı, kemer gibi sırtıma vuruyor, öne doğru iki büklüm olunca biraz rahatlıyor, sürekli kusuyorum.",
+      "gold_id": "P50",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q51",
+      "track": "hasta_dili_triyaj",
+      "query": "Yatağa uzanınca nefesim daralıyor, bu yüzden üç yastıkla yatıyorum. Geceleri bazen oturup kalmam gerekiyor.",
+      "gold_id": "P51",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q52",
+      "track": "hasta_dili_triyaj",
+      "query": "Yürürken baldırım ağrıyıp kasılıyor, birkaç dakika durup dinlenince geçiyor. Ayağım da sürekli buz gibi üşüyor.",
+      "gold_id": "P52",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q53",
+      "track": "hasta_dili_triyaj",
+      "query": "Sabahları kalkınca ellerim o kadar tutuluyor ki yumruk yapamıyorum, bir saat kadar açılmıyor. Parmaklarım da şişti.",
+      "gold_id": "P53",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q54",
+      "track": "hasta_dili_triyaj",
+      "query": "Yüzümde burnumun üstünden yanaklarıma yayılan kelebek gibi kırmızı bir leke var, güneşe çıkınca daha da artıyor, eklemlerim de ağrıyor.",
+      "gold_id": "P54",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q55",
+      "track": "hasta_dili_triyaj",
+      "query": "Ayak başparmağım bir gecede şişti, dokunulamayacak kadar acıyor, kızarmış ve sıcak.",
+      "gold_id": "P55",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q56",
+      "track": "hasta_dili_triyaj",
+      "query": "Lokma yutarken takılıyor gibi oluyor, önce katı şeylerde başladı, şimdi suda da zorlanıyorum. Son aylarda da çok zayıfladım.",
+      "gold_id": "P56",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q57",
+      "track": "hasta_dili_triyaj",
+      "query": "Belimin yan tarafı çok ağrıyor, ateşim 39'u geçti, titriyorum, idrarım da yanıyor.",
+      "gold_id": "P57",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q58",
+      "track": "hasta_dili_triyaj",
+      "query": "Yeni antibiyotik hapını içtikten on dakika sonra dudaklarım ve dilim şişmeye başladı, vücudumda kabartılar çıktı, boğazım tıkanıyor ve başım dönüyor.",
+      "gold_id": "P58",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q59",
+      "track": "hasta_dili_triyaj",
+      "query": "Altmış beş yaşındayım, sağ şakağımda yeni başlayan zonklayıcı bir ağrı var, yemek çiğnerken çenem hemen yoruluyor ve bugün sağ gözüm aniden bulanıklaştı.",
+      "gold_id": "P59",
+      "hard_negative_id": null
+    },
+    {
+      "id": "Q60",
+      "track": "hasta_dili_triyaj",
+      "query": "Antibiyotiği bitirdikten sonra ishalim başladı, günde on kez falan tuvalete gidiyorum, karnım çok ağrıyor, ateşim var.",
+      "gold_id": "P60",
+      "hard_negative_id": null
+    }
+  ]
+}
